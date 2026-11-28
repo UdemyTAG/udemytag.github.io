@@ -37286,5 +37286,460 @@
       "rem": 3,
       "end": "2026-12-28T19:34:00Z"
     }
+  },
+  "hybrid-work-environments-master-your-hybrid-work-skills_FREE-NOV26": {
+    "subscribers": 6657,
+    "reviews": 27,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2026-12-28T20:45:00Z"
+    }
+  },
+  "edge-computing-essentials_FREE-NOV26": {
+    "subscribers": 7123,
+    "reviews": 41,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "safe-general-overview_FREE-NOV26": {
+    "subscribers": 4720,
+    "reviews": 37,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2026-12-28T20:45:00Z"
+    }
+  },
+  "ai-literacy-and-eu-ai-act-compliance_FREE-NOV26": {
+    "subscribers": 4562,
+    "reviews": 22,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2026-12-28T20:45:00Z"
+    }
+  },
+  "whistleblower-protection-legal-frameworks-ethics_FREE-NOV26": {
+    "subscribers": 1649,
+    "reviews": 3,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2026-12-28T20:45:00Z"
+    }
+  },
+  "time-productivity-management-the-2026-architect-advanced_FREE-NOV26": {
+    "subscribers": 1879,
+    "reviews": 7,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2026-12-28T20:45:00Z"
+    }
+  },
+  "eu-pay-transparency-what-employers-must-do_FREE-NOV26": {
+    "subscribers": 390,
+    "reviews": 5,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2026-12-28T20:45:00Z"
+    }
+  },
+  "conflict-resolution-in-cross-functional-ai-projects_FREE-NOV26": {
+    "subscribers": 642,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Learnsector LLP",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "quantum-computing-kitchen_NOVFREE01": {
+    "subscribers": 14564,
+    "reviews": 51,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2026-12-03T00:00:00Z"
+    }
+  },
+  "meta-ads-scaling_CA57B525D5422F249F94": {
+    "subscribers": 508,
+    "reviews": 18,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Prodip Kumer Aich",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2026-12-29T05:11:00Z"
+    }
+  },
+  "the-complete-canva-course-from-beginners-to-advanced_B221A05461C7E38D339D": {
+    "subscribers": 4527,
+    "reviews": 28,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "premiere-pro-masterclass-beginner-to-advanced-video-editing_1DB7B940EDCE71B20B62": {
+    "subscribers": 3105,
+    "reviews": 7,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2026-12-21T06:36:00Z"
+    }
+  },
+  "microsoft-excel-data-analysis-management-and-visualization_B2383C5BD93A7C447982": {
+    "subscribers": 3717,
+    "reviews": 22,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "php-codeigniter-4-for-2023-build-complete-job-portal_CIJOBPORTAL107": {
+    "subscribers": 18104,
+    "reviews": 62,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2026-12-29T06:49:00Z"
+    }
+  },
+  "php-laravel-2023-build-coffee-shop-management-system_LARAVECOFFEE74": {
+    "subscribers": 24254,
+    "reviews": 146,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2026-12-29T06:48:00Z"
+    }
+  },
+  "hands-on-r-programming-build-real-world-data-projects_B815722F218C6DB3FC13": {
+    "subscribers": 5619,
+    "reviews": 16,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "master-mongodb-cloud-based-nosql-database-management_70F38244BC6A5487A829": {
+    "subscribers": 8558,
+    "reviews": 45,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "the-ultimate-google-tag-manager-course-beginner-to-advanced_2C2F1BA8D957FD1B583A": {
+    "subscribers": 16393,
+    "reviews": 413,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2026-12-05T10:46:00Z"
+    }
+  },
+  "linkedin-ads-masterclass-2023-all-campaigns-features_8FA9B6062F2A9F1391A2": {
+    "subscribers": 27093,
+    "reviews": 703,
+    "rating": "4.8",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "the-ultimate-seo-course-2024-beginner-to-advanced-seo_9DCCF8DD47FF77E62EF0": {
+    "subscribers": 23914,
+    "reviews": 643,
+    "rating": "4.6",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "chatgpt-advanced-course-learn-chatgpt-gemini-more_1A67E9AF7398071581D7": {
+    "subscribers": 16275,
+    "reviews": 373,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "python-programming-build-a-strong-foundation-in-coding_B2BCE2B0D712AB98016A": {
+    "subscribers": 22790,
+    "reviews": 307,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Maria EduCare",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "mastering-mysql-database-creation-management-sql-queries_7D21B5CED0F691A5C321": {
+    "subscribers": 32621,
+    "reviews": 483,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Maria EduCare",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "ultimate-microsoft-excel-with-data-analysis-vba-macros_D1D48CD4F94CC94E0ECC": {
+    "subscribers": 14330,
+    "reviews": 135,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "master-c-language-c-programming-language-for-beginners_DCBAC09FFC1AA246DA34": {
+    "subscribers": 31432,
+    "reviews": 697,
+    "rating": "4.0",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "mastering-microsoft-powerpoint-create-stunning-presentation_7C1EE6DCD16B5CF13891": {
+    "subscribers": 11568,
+    "reviews": 81,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2026-12-23T03:13:00Z"
+    }
+  },
+  "social-media-video-editing-with-canva-capcut-premiere-pro_0D16A976D49D88976201": {
+    "subscribers": 13771,
+    "reviews": 67,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "complete-java-programming-bootcamp-learn-to-code-in-java_1FC605BF77A9BCFC123D": {
+    "subscribers": 24764,
+    "reviews": 394,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "gratitude-w_26THNOV26": {
+    "subscribers": 22821,
+    "reviews": 246,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2026-12-27T08:00:00Z"
+    }
+  },
+  "how-to-transform-your-life-practical-ways_26THNOV26": {
+    "subscribers": 33990,
+    "reviews": 121,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2026-12-27T08:00:00Z"
+    }
+  },
+  "leadership-leading-a-community_26THNOV26": {
+    "subscribers": 51635,
+    "reviews": 971,
+    "rating": "4.2",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2026-12-27T08:00:00Z"
+    }
+  },
+  "investing-in-africa-key-factors-for-investors-to-consider_26THNOV26": {
+    "subscribers": 23132,
+    "reviews": 38,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 90,
+      "end": "2026-12-27T08:00:00Z"
+    }
+  },
+  "personal-growth-affirmations-and-taking-action_26THNOV26": {
+    "subscribers": 34148,
+    "reviews": 165,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2026-12-27T08:00:00Z"
+    }
+  },
+  "purpose-driven-leadership-t_26THNOV26": {
+    "subscribers": 28776,
+    "reviews": 163,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2026-12-27T08:00:00Z"
+    }
+  },
+  "leadership-through-tough-times_26THNOV26": {
+    "subscribers": 28369,
+    "reviews": 217,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 86,
+      "end": "2026-12-27T08:00:00Z"
+    }
   }
 }
