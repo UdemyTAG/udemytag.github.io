@@ -38118,5 +38118,213 @@
       "rem": 43,
       "end": "2026-12-29T19:44:00Z"
     }
+  },
+  "procurementdiploma_279CEDC897B3AB51394A": {
+    "subscribers": 3834,
+    "reviews": 115,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2026-12-30T02:07:00Z"
+    }
+  },
+  "chatgpt-make-money-with-chatgpt-as-a-new-freelancer_1FCBCF5CFC216E3E4EE8": {
+    "subscribers": 55092,
+    "reviews": 733,
+    "rating": "4.0",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Web Oral",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "strategic-scm_84D541983369613458EB": {
+    "subscribers": 3893,
+    "reviews": 43,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "figma-for-user-interface-and-user-experience-uiux-design_705107FB3226DCAD785C": {
+    "subscribers": 42700,
+    "reviews": 845,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "excel-microsoft-excel-course-beginner-to-expert-2022_757FF96E02C07416C6AA": {
+    "subscribers": 86287,
+    "reviews": 2131,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Web Oral",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2026-12-30T03:39:00Z"
+    }
+  },
+  "mastering-microsoft-word-a-comprehensive-guide-to-boost-you_296200BA83331CA13ABE": {
+    "subscribers": 29149,
+    "reviews": 299,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "advanced-excel-course-with-shortcuts-tips-and-tricks-for-job_CEFA0D5AF7519514CECA": {
+    "subscribers": 51650,
+    "reviews": 537,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "ms-powerpoint-course-present-with-confidence-creativity_DEC10A7C6047209988D1": {
+    "subscribers": 3655,
+    "reviews": 10,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2026-12-21T06:39:00Z"
+    }
+  },
+  "learn-adobe-illustrator-from-scratch-design-like-a-pro_94D7B3480DFFB5B49334": {
+    "subscribers": 2932,
+    "reviews": 4,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2026-12-21T06:39:00Z"
+    }
+  },
+  "adobe-photoshop-masterclass-beginner-to-pro-photo-editor_8F965AC0282E2C5FC1EB": {
+    "subscribers": 3309,
+    "reviews": 13,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2026-12-21T06:39:00Z"
+    }
+  },
+  "the-ultimate-c-bootcamp-build-modern-web-api-apps_7660C6965FE629DFDD17": {
+    "subscribers": 6315,
+    "reviews": 30,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2026-12-07T06:14:00Z"
+    }
+  },
+  "the-modern-javascript-course-build-interactive-websites_920472335386D03FF919": {
+    "subscribers": 6472,
+    "reviews": 39,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "ai-governance-strategy-policy-responsible-deployment_NOVFREE01": {
+    "subscribers": 7169,
+    "reviews": 43,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2026-12-03T00:00:00Z"
+    }
+  },
+  "postgresql-for-developers-design-query-scale-databases_1EDC0A27C72D8444E3A6": {
+    "subscribers": 8246,
+    "reviews": 48,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "senior-executive-program-ai-robotics-and-systems_NOVFREE01": {
+    "subscribers": 8172,
+    "reviews": 29,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2026-12-03T00:00:00Z"
+    }
+  },
+  "data-literacy-for-product-owners_NOVFREE01": {
+    "subscribers": 1993,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2026-12-03T00:00:00Z"
+    }
   }
 }
