@@ -38326,5 +38326,1045 @@
       "rem": 12,
       "end": "2026-12-03T00:00:00Z"
     }
+  },
+  "numpy-pandas-python-for-data-analysis-a-complete-guide_0F8BD7A633316D8244D8": {
+    "subscribers": 30189,
+    "reviews": 417,
+    "rating": "3.9",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "python-java-master-backend-frontend-web-developments_AF22271C4815384FA4E8": {
+    "subscribers": 30718,
+    "reviews": 274,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "ai-for-program-managers-learnit_NOVEMBERFREE2026": {
+    "subscribers": 7514,
+    "reviews": 100,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "code-reviews-learnit_NOVEMBERFREE2026": {
+    "subscribers": 23408,
+    "reviews": 548,
+    "rating": "4.4",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "owasp-learnit_NOVEMBERFREE2026": {
+    "subscribers": 30605,
+    "reviews": 795,
+    "rating": "4.7",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "ai-for-customer-experience-learnit_NOVEMBERFREE2026": {
+    "subscribers": 5627,
+    "reviews": 37,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "java-best-practices-learnit_NOVEMBERFREE2026": {
+    "subscribers": 14360,
+    "reviews": 240,
+    "rating": "4.6",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "secure-code-java-spring-boot-learnit_NOVEMBERFREE2026": {
+    "subscribers": 12558,
+    "reviews": 86,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "language-learning-with-ai-learnit_NOVEMBERFREE2026": {
+    "subscribers": 6652,
+    "reviews": 41,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "ai-for-customer-success-learnit_NOVEMBERFREE2026": {
+    "subscribers": 4716,
+    "reviews": 24,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "ai-security-architecture-learnit_NOVEMBERFREE2026": {
+    "subscribers": 8063,
+    "reviews": 31,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "owasp-llm-security-learnit_NOVEMBERFREE2026": {
+    "subscribers": 11752,
+    "reviews": 264,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "customer-service-with-ai-learnit_NOVEMBERFREE2026": {
+    "subscribers": 6100,
+    "reviews": 197,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "openai-learnit_NOVEMBERFREE2026": {
+    "subscribers": 13086,
+    "reviews": 96,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "owasp-security-learnit_NOVEMBERFREE2026": {
+    "subscribers": 6431,
+    "reviews": 83,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "ai-for-business-analysts-learnit_NOVEMBERFREE2026": {
+    "subscribers": 6994,
+    "reviews": 172,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "soa-learnit_NOVEMBERFREE2026": {
+    "subscribers": 2295,
+    "reviews": 14,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "grasp-learnit_NOVEMBERFREE2026": {
+    "subscribers": 4095,
+    "reviews": 4,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "threat-modeling-for-agentic-ai-learnit_NOVEMBERFREE2026": {
+    "subscribers": 6125,
+    "reviews": 15,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "system-design-learnit_NOVEMBERFREE2026": {
+    "subscribers": 1304,
+    "reviews": 5,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "project-management-simulations-learnit_NOVEMBERFREE2026": {
+    "subscribers": 941,
+    "reviews": 8,
+    "rating": "4.9",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "master-any-language-with-chatgpt-boost-your-language-skills_NOVEMBERFREE2026": {
+    "subscribers": 55633,
+    "reviews": 558,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Ellen Chamilothoris",
+    "campaign": {
+      "max": 100,
+      "rem": 79,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "java-development-for-beginners-learnit_NOVEMBERFREE2026": {
+    "subscribers": 298707,
+    "reviews": 6455,
+    "rating": "4.6",
+    "price": "$99.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "12-factor-app-learnit_NOVEMBERFREE2026": {
+    "subscribers": 1381,
+    "reviews": 3,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "learn-python-programming-a-step-by-step-course-to-beginners_NOVEMBERFREE2026": {
+    "subscribers": 334615,
+    "reviews": 13731,
+    "rating": "4.5",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Ivan Lourenço Gomes, Learn IT University, Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "selenium-in-c-sharp-taf-for-beginners-learnit_NOVEMBERFREE2026": {
+    "subscribers": 92384,
+    "reviews": 526,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Tigran Ter-Karapetyants, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "improving-software-development-productivity_NOVEMBERFREE2026": {
+    "subscribers": 84492,
+    "reviews": 440,
+    "rating": "4.0",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "ANDRII SVIATOBATKO",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "mastering-idioms_NOVEMBERFREE2026": {
+    "subscribers": 49454,
+    "reviews": 414,
+    "rating": "4.6",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Ellen Chamilothoris, Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "customer-success-with-chatgpt-learnit_NOVEMBERFREE2026": {
+    "subscribers": 18279,
+    "reviews": 66,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "information-security-learnit_NOVEMBERFREE2026": {
+    "subscribers": 24461,
+    "reviews": 201,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 79,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "xp-techniques-learnit_NOVEMBERFREE2026": {
+    "subscribers": 13887,
+    "reviews": 43,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "functional-programming-learnit_NOVEMBERFREE2026": {
+    "subscribers": 133650,
+    "reviews": 354,
+    "rating": "4.1",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "java-collections-framework-learnit_NOVEMBERFREE2026": {
+    "subscribers": 186452,
+    "reviews": 1186,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "gof-design-patterns-learnit_NOVEMBERFREE2026": {
+    "subscribers": 96551,
+    "reviews": 632,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "customer-service-with-chatgpt-learnit_NOVEMBERFREE2026": {
+    "subscribers": 17565,
+    "reviews": 93,
+    "rating": "4.7",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "qa-metrics-kpis-learnit_NOVEMBERFREE2026": {
+    "subscribers": 12715,
+    "reviews": 66,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "databases-learnit_NOVEMBERFREE2026": {
+    "subscribers": 54739,
+    "reviews": 594,
+    "rating": "4.4",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "secure-coding-spring-boot-learnit_NOVEMBERFREE2026": {
+    "subscribers": 12505,
+    "reviews": 30,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "uml-learnit_NOVEMBERFREE2026": {
+    "subscribers": 25433,
+    "reviews": 104,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "agile-mindset-learnit_NOVEMBERFREE2026": {
+    "subscribers": 13481,
+    "reviews": 34,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "testing-for-developers_NOVEMBERFREE2026": {
+    "subscribers": 90013,
+    "reviews": 397,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "resilience-patterns-microservice-architecture-learnit_NOVEMBERFREE2026": {
+    "subscribers": 9763,
+    "reviews": 40,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "gpt-learnit_NOVEMBERFREE2026": {
+    "subscribers": 19807,
+    "reviews": 297,
+    "rating": "4.6",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "software-architecture-learnit_NOVEMBERFREE2026": {
+    "subscribers": 112541,
+    "reviews": 723,
+    "rating": "4.7",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "resilience4j-spring-boot-learnit_NOVEMBERFREE2026": {
+    "subscribers": 9466,
+    "reviews": 26,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 79,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "test-metrics-kpis-learnit_NOVEMBERFREE2026": {
+    "subscribers": 10521,
+    "reviews": 35,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "web-development-learnit_NOVEMBERFREE2026": {
+    "subscribers": 32147,
+    "reviews": 222,
+    "rating": "4.5",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "oop-learnit_NOVEMBERFREE2026": {
+    "subscribers": 209520,
+    "reviews": 2830,
+    "rating": "4.3",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha, Learn IT University",
+    "campaign": {
+      "max": 100,
+      "rem": 90,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "xp-programming-learnit_NOVEMBERFREE2026": {
+    "subscribers": 12637,
+    "reviews": 39,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "oracle-certification-java-21-learnit_NOVEMBERFREE2026": {
+    "subscribers": 21921,
+    "reviews": 416,
+    "rating": "4.4",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "secure-coding-web-apps-learnit_NOVEMBERFREE2026": {
+    "subscribers": 12651,
+    "reviews": 65,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "ai-cybersecurity-learnit_NOVEMBERFREE2026": {
+    "subscribers": 11975,
+    "reviews": 337,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "qa-qc-metrics-kpis-learnit_NOVEMBERFREE2026": {
+    "subscribers": 12092,
+    "reviews": 89,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "securing-ai-applications-learnit_NOVEMBERFREE2026": {
+    "subscribers": 7105,
+    "reviews": 21,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "oracle-java-17-ocp-certification-learnit_NOVEMBERFREE2026": {
+    "subscribers": 10972,
+    "reviews": 127,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "deepseek-ai-masterclassbuild-automate-monetize-like-a-pro_LEARNFREE1129": {
+    "subscribers": 13791,
+    "reviews": 34,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "ai-security-learnit_NOVEMBERFREE2026": {
+    "subscribers": 7369,
+    "reviews": 40,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Andrii Piatakha",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2026-12-30T14:24:00Z"
+    }
+  },
+  "ai-mastery-chatgpt-prompts-midjourney-image-creation_LEARNFREE1129": {
+    "subscribers": 14991,
+    "reviews": 44,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari, Arbaz Khan",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "mastering-advanced-chatgpt-prompt-engineering_LEARNFREE1129": {
+    "subscribers": 19730,
+    "reviews": 128,
+    "rating": "3.9",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "mastering-chatgpt-prompt-engineering-beginner-to-advanced_LEARNFREE1129": {
+    "subscribers": 21472,
+    "reviews": 345,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "heygen-video-mastery-create-proquality-ai-avatar-content_LEARNFREE1129": {
+    "subscribers": 8437,
+    "reviews": 35,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "go-viral-without-a-mic-elevenlabs-ai-for-social-media_LEARNFREE1129": {
+    "subscribers": 7608,
+    "reviews": 12,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "heygen-elevenlabs-create-viral-ai-videos-voiceovers_LEARNFREE1129": {
+    "subscribers": 7753,
+    "reviews": 21,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "master-notion-build-your-all-in-one-productivity-system_LEARNFREE1129": {
+    "subscribers": 16588,
+    "reviews": 155,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "ai-chatbots-247-appointment-booking-made-easy_LEARNFREE1129": {
+    "subscribers": 14864,
+    "reviews": 83,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "videoscribe-whiteboard-animations-masterclass-with-project_LEARNFREE1129": {
+    "subscribers": 96298,
+    "reviews": 443,
+    "rating": "4.5",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "google-veo-complete-mastery-from-text-to-cinema_A81023E56F7E3C9C5E3A": {
+    "subscribers": 1554,
+    "reviews": 11,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "uiux-design-with-figma-5-real-world-projects2022_LEARNFREE1129": {
+    "subscribers": 111248,
+    "reviews": 2997,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "best-online-video-editor-invideo-5-real-world-projects_LEARNFREE1129": {
+    "subscribers": 49429,
+    "reviews": 179,
+    "rating": "4.0",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "canva-masterclass-for-social-media-and-content-creation_LEARNFREE1129": {
+    "subscribers": 68335,
+    "reviews": 1246,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "chatgpt-masterclass-the-ultimate-beginners-guide_LEARNFREE1129": {
+    "subscribers": 60086,
+    "reviews": 570,
+    "rating": "3.7",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "the-complete-guide-to-chatgpt-ai-prompts-dall-e-more_LEARNFREE1129": {
+    "subscribers": 44330,
+    "reviews": 403,
+    "rating": "4.1",
+    "price": "$22.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "chatgpt-prompt-engineering-mastery_LEARNFREE1129": {
+    "subscribers": 48788,
+    "reviews": 1248,
+    "rating": "4.3",
+    "price": "$27.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "master-web-mobile-design-figma-uiux-essentials-more_LEARNFREE1129": {
+    "subscribers": 36893,
+    "reviews": 698,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "300-percent-productivity_518F99A7094C18A7C409": {
+    "subscribers": 13988,
+    "reviews": 491,
+    "rating": "4.6",
+    "price": "$84.99",
+    "isFree": false,
+    "instructors": "Sebastian Glöckner • 300.000+ Teilnehmer, Sebastian Glöckner Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "complete-sqlite-crash-course-from-zero-to-hero_9228E088F0F6E9792426": {
+    "subscribers": 12182,
+    "reviews": 98,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "brain-tumor-detection-using-yolov8-complete-project_F931FCCFD2E0145C9C13": {
+    "subscribers": 5765,
+    "reviews": 179,
+    "rating": "4.0",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2026-12-30T16:31:00Z"
+    }
+  },
+  "problem-solving-with-c-programming-language_DECE6337FD210EB70983": {
+    "subscribers": 16001,
+    "reviews": 228,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "put codes",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "the-chatgpt-prompt-engineering-mastery-course_LEARNFREE1129": {
+    "subscribers": 19995,
+    "reviews": 191,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2026-12-30T14:58:00Z"
+    }
+  },
+  "excel-ninja-tricks-for-business-secret-success-formulas_FCEF90B4B48F21D75951": {
+    "subscribers": 24650,
+    "reviews": 1604,
+    "rating": "4.6",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Sebastian Glöckner • 300.000+ Teilnehmer, Sebastian Glöckner Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
   }
 }
