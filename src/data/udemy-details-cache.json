@@ -37741,5 +37741,382 @@
       "rem": 86,
       "end": "2026-12-27T08:00:00Z"
     }
+  },
+  "complete-sql-crash-course-from-zero-to-hero_D88F6DFE7F5545B62547": {
+    "subscribers": 10090,
+    "reviews": 141,
+    "rating": "4.4",
+    "price": "$22.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "google-gemini-for-marketers-strategy-and-ai-thinking_CC49A21895662EB0D348": {
+    "subscribers": 2714,
+    "reviews": 32,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2026-12-29T20:00:00Z"
+    }
+  },
+  "supplychainmanagement_87503E9CA33DCC93F6A2": {
+    "subscribers": 2383,
+    "reviews": 218,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2026-12-29T18:46:00Z"
+    }
+  },
+  "google-analytics-ga4-gtm-for-beginners_152AE5C2E96D0BD00C0E": {
+    "subscribers": 147526,
+    "reviews": 1202,
+    "rating": "4.2",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Hanna Ivanova",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2026-12-29T20:00:00Z"
+    }
+  },
+  "pgd-fire-safety-management_FD77F7AF7529F51D27F2": {
+    "subscribers": 2309,
+    "reviews": 50,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2026-12-29T18:48:00Z"
+    }
+  },
+  "google-antigravity-for-beginners-ai-coding-crash-course_BB2671704869BB0D2CB1": {
+    "subscribers": 7087,
+    "reviews": 92,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Dmytro Vasyliev, Anton Voroniuk Support, Dmytro Vasyliev Support",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2026-12-29T19:58:00Z"
+    }
+  },
+  "google-ads-for-beginners-how-to-drive-sales-with-ppc_469AD0A449B80C7723EA": {
+    "subscribers": 95152,
+    "reviews": 791,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Burach Ivan",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2026-12-29T19:57:00Z"
+    }
+  },
+  "github-copilot-for-beginners-ai-coding-crash-course_5E5DAC919D88960B868B": {
+    "subscribers": 27749,
+    "reviews": 2476,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Dmytro Vasyliev, Anton Voroniuk Support, Dmytro Vasyliev Support",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2026-12-29T19:54:00Z"
+    }
+  },
+  "digital-marketing-strategy-from-scratch-course_1AA3680ED4B98134E343": {
+    "subscribers": 234768,
+    "reviews": 4283,
+    "rating": "4.6",
+    "price": "$79.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Vlad Bogutskiy, Oleksii Serhiienko, Artem Kolomiiets, Yuliiya Hubanova, Hanna Ivanova, Burach Ivan",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2026-12-29T19:53:00Z"
+    }
+  },
+  "generative-ai-for-sales_7C5AF774C8F3C09EF35C": {
+    "subscribers": 9871,
+    "reviews": 539,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Olena Kleiner",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2026-12-29T19:54:00Z"
+    }
+  },
+  "generative-ai-for-personal-productivity_C486FBCE5FC82967E3FA": {
+    "subscribers": 25528,
+    "reviews": 259,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Julia Wilder",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2026-12-29T19:51:00Z"
+    }
+  },
+  "generative-ai-in-customer-support_3C4107575AE97AB9BD39": {
+    "subscribers": 6807,
+    "reviews": 39,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2026-12-29T19:53:00Z"
+    }
+  },
+  "figjam-mastery-from-visual-brainstorms-to-product-launches_F7015DD46785FC7DA216": {
+    "subscribers": 7754,
+    "reviews": 45,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Skillademia Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2026-12-29T19:48:00Z"
+    }
+  },
+  "genai-for-content-creation-and-multimedia-campaigns_B5EA9F1473EC2FE69949": {
+    "subscribers": 11628,
+    "reviews": 110,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2026-12-29T19:52:00Z"
+    }
+  },
+  "facebook-marketing-course-for-beginners_C211C910AE2C601F8A06": {
+    "subscribers": 104817,
+    "reviews": 1164,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Vlad Bogutskiy, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2026-12-29T19:47:00Z"
+    }
+  },
+  "geo-generating-engine-optimization-how-to-rank-in-chatgpt_ADF4B66DDC3B9B41D571": {
+    "subscribers": 9521,
+    "reviews": 80,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2026-12-29T19:50:00Z"
+    }
+  },
+  "facebook-ads-run-your-first-ad-campaign_5A2B608AA3F3F60FEC96": {
+    "subscribers": 63872,
+    "reviews": 700,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2026-12-29T19:46:00Z"
+    }
+  },
+  "facebook-ads-improvement-make-your-ads-breathtaking_D95CDEB08E59EE1E76BF": {
+    "subscribers": 33157,
+    "reviews": 252,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Daryna Proshak, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2026-12-29T19:46:00Z"
+    }
+  },
+  "full-stack-development-for-beginner-react-nextjs-nodejs_DCA2BDD0B2814F65F818": {
+    "subscribers": 19000,
+    "reviews": 266,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Dmytro Vasyliev, Anton Voroniuk Support, Dmytro Vasyliev Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "from-prompt-to-photorealism-midjourney-image-creation-guide_5CCB84D37CF27CB9A77A": {
+    "subscribers": 13913,
+    "reviews": 102,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Anna Podvoiska",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2026-12-29T19:49:00Z"
+    }
+  },
+  "design-smarter-using-figma-ai-from-idea-to-handoff_EDC3592BBDD3D57631E9": {
+    "subscribers": 14969,
+    "reviews": 610,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Željko Milivojević",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2026-12-29T19:48:00Z"
+    }
+  },
+  "from-prompt-engineering-to-agent-engineering_661E6D4469D7A25A6EA3": {
+    "subscribers": 62307,
+    "reviews": 3945,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Eugene Vyborov, Thalita Milan | Marketing Automation & HubSpot expert, Diogo Alves de Resende",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2026-12-29T19:49:00Z"
+    }
+  },
+  "facebook-ads-launch-pro-advertising-campaigns_A3D27F17EF755D626136": {
+    "subscribers": 73672,
+    "reviews": 1231,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Vlad Bogutskiy, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2026-12-12T10:39:00Z"
+    }
+  },
+  "discover-google-gemini-for-marketing-success_D7491E360ED9F10DDB8E": {
+    "subscribers": 32437,
+    "reviews": 236,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2026-12-29T19:43:00Z"
+    }
+  },
+  "email-marketing-for-beginners-course_7F0D3F125DA87AC42A3F": {
+    "subscribers": 97383,
+    "reviews": 1343,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, SendPulse Academy, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2026-12-29T19:44:00Z"
+    }
+  },
+  "digital-retail-marketing-ai-data-growth_F1E51177D619CBD923B4": {
+    "subscribers": 2733,
+    "reviews": 49,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2026-12-29T19:42:00Z"
+    }
+  },
+  "effective-cold-email-outreach-from-strategy-to-execution_CE029DB5E9CA25843CB4": {
+    "subscribers": 15536,
+    "reviews": 121,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2026-12-29T19:43:00Z"
+    }
+  },
+  "etsy-promotion_061CA69904391EF0F566": {
+    "subscribers": 52800,
+    "reviews": 315,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Yuliiya Hubanova, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2026-12-29T19:45:00Z"
+    }
+  },
+  "email-sms-marketing-system-for-ecommerce_B97DED49A6AA66E96520": {
+    "subscribers": 838,
+    "reviews": 15,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2026-12-29T19:44:00Z"
+    }
   }
 }

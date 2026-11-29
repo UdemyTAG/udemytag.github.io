@@ -38,42 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Mastering Hybrid Work: Leadership and Collaboration Skills** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-hybrid-work-leadership-and-collaboration-skills/) |
-| 2 | **SAFe® Foundations: Scaled Agile Overview for Project Leaders** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-foundations-scaled-agile-overview-for-project-leaders/) |
-| 3 | **AI Literacy and EU AI Act Compliance** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-literacy-and-eu-ai-act-compliance/) |
-| 4 | **Whistleblower Protection: Legal Frameworks & Ethics** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/whistleblower-protection-legal-frameworks-ethics/) |
-| 5 | **Time & Productivity Management: The 2026 Architect Advanced** | `Business` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/time-productivity-management-the-2026-architect-advanced/) |
-| 6 | **EU Pay Transparency: What Employers Must Do** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/eu-pay-transparency-what-employers-must-do/) |
-| 7 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
-| 8 | **Meta Ads Creative Testing & Scaling - Facebook Ads Mastery** | `Marketing` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/meta-ads-creative-testing-scaling-facebook-ads-mastery/) |
-| 9 | **SoAI-Certified Professional: AI Infrastructure (NCP-AII)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/soai-certified-professional-ai-infrastructure-ncp-aii/) |
-| 10 | **Premiere Pro Masterclass: Beginner to Advanced Video Editing** | `Design` | ⭐ 3.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/premiere-pro-masterclass-beginner-to-advanced-video-editing/) |
-| 11 | **PHP CodeIgniter 4: Build Complete Job Portal** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-codeigniter-4-build-complete-job-portal/) |
-| 12 | **PHP Laravel 2023: Build Coffee Shop Management System** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-2023-build-coffee-shop-management-system/) |
-| 13 | **The Ultimate Google Tag Manager Course: Beginner to Advanced** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-google-tag-manager-course-beginner-to-advanced/) |
-| 14 | **Mastering Microsoft PowerPoint: Create Stunning Presentation** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-microsoft-powerpoint-create-stunning-presentation/) |
-| 15 | **Gratitude** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/gratitude/) |
-| 16 | **How to Transform Your Life - practical ways** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-transform-your-life-practical-ways/) |
-| 17 | **Leadership - Leading a Community** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-leading-a-community/) |
-| 18 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
-| 19 | **Personal Growth - Affirmations and Taking Action** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/personal-growth-affirmations-and-taking-action/) |
-| 20 | **Purpose Driven Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/purpose-driven-leadership/) |
-| 21 | **Leadership Through Tough Times** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-through-tough-times/) |
-| 22 | **Professional Diploma in Leadership** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-leadership/) |
-| 23 | **Edge Computing Essentials** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/edge-computing-essentials/) |
-| 24 | **Conflict Resolution in Cross-Functional AI Projects** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/conflict-resolution-in-cross-functional-ai-projects/) |
-| 25 | **The Complete Canva Course From Beginners to Advanced** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-canva-course-from-beginners-to-advanced/) |
-| 26 | **Microsoft Excel: Data Analysis, Management and Visualization** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-excel-data-analysis-management-and-visualization/) |
-| 27 | **Hands-On R Programming: Build Real World Data Projects** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/hands-on-r-programming-build-real-world-data-projects/) |
-| 28 | **Master MongoDB: Cloud Based NoSQL Database Management** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-mongodb-cloud-based-nosql-database-management/) |
-| 29 | **LinkedIn Ads MasterClass 2024 - All Campaigns & Features** | `Marketing` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/linkedin-ads-masterclass-2024-all-campaigns-features/) |
-| 30 | **The Ultimate SEO Course 2025: Beginner to Advanced SEO** | `Marketing` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-seo-course-2025-beginner-to-advanced-seo/) |
-| 31 | **ChatGPT Advanced Course: Learn ChatGPT, Gemini & More** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-advanced-course-learn-chatgpt-gemini-more/) |
-| 32 | **Python Programming: Build a Strong Foundation in Coding** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-programming-build-a-strong-foundation-in-coding/) |
-| 33 | **Mastering MYSQL: Database Creation, Management & SQL Queries** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-mysql-database-creation-management-sql-queries/) |
-| 34 | **Ultimate Microsoft Excel With Data Analysis & VBA Macros** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-microsoft-excel-with-data-analysis-vba-macros/) |
-| 35 | **Mastering C Language - C Programming For Beginners** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-c-language-c-programming-for-beginners/) |
-| 36 | **Social Media Video Editing with Canva, Capcut & Premiere Pro** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-media-video-editing-with-canva-capcut-premiere-pro/) |
-| 37 | **Complete Java Programming Bootcamp: Learn to Code in Java** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-java-programming-bootcamp-learn-to-code-in-java/) |
+| 1 | **Google Gemini for Marketers: Strategy and AI Thinking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-gemini-for-marketers-strategy-and-ai-thinking/) |
+| 2 | **Professional Diploma in Supply Chain Management** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-supply-chain-management/) |
+| 3 | **Google Analytics 4 (GA4): Become a Web Analytics Specialist!** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-analytics-4-ga4-become-a-web-analytics-specialist/) |
+| 4 | **Postgraduate Diploma in Fire Safety Management (PGDFSM)** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/postgraduate-diploma-in-fire-safety-management-pgdfsm/) |
+| 5 | **Google Antigravity for Beginners: AI Coding Crash Course** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-antigravity-for-beginners-ai-coding-crash-course/) |
+| 6 | **Google Ads 2025: How to Drive Sales With PPC!** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-ads-2025-how-to-drive-sales-with-ppc/) |
+| 7 | **GitHub Copilot for Beginners: AI Coding Crash Course** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/github-copilot-for-beginners-ai-coding-crash-course/) |
+| 8 | **AI-Powered Digital Marketer. ChatGPT & 80+ AI tools to grow** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-powered-digital-marketer-chatgpt-80-ai-tools-to-grow/) |
+| 9 | **Generative AI for Sales** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/generative-ai-for-sales/) |
+| 10 | **Generative AI for Personal Productivity: Get More Done** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/generative-ai-for-personal-productivity-get-more-done/) |
+| 11 | **Generative AI in Customer Support** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/generative-ai-in-customer-support/) |
+| 12 | **FigJam Mastery: From Visual Brainstorms to Product Launches** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/figjam-mastery-from-visual-brainstorms-to-product-launches/) |
+| 13 | **GenAI for Content Creation and Multimedia Campaigns** | `Marketing` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/genai-for-content-creation-and-multimedia-campaigns/) |
+| 14 | **Facebook Marketing 2024. Promote Your Business on Facebook!** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-marketing-2024-promote-your-business-on-facebook/) |
+| 15 | **GEO: Generating Engine Optimization. How to rank in ChatGPT** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/geo-generating-engine-optimization-how-to-rank-in-chatgpt/) |
+| 16 | **Facebook Ads: Run Your First Ad Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-run-your-first-ad-campaign/) |
+| 17 | **Facebook Ads Improvement: Make Your Ads Breathtaking** | `Marketing` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-improvement-make-your-ads-breathtaking/) |
+| 18 | **From Prompt to Photorealism: Midjourney Image Creation Guide** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/from-prompt-to-photorealism-midjourney-image-creation-guide/) |
+| 19 | **Figma AI Workflow: From Vision to Version** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/figma-ai-workflow-from-vision-to-version/) |
+| 20 | **From Prompt Engineering to Agent Engineering** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/from-prompt-engineering-to-agent-engineering/) |
+| 21 | **Facebook Ads 2025: Launch Your Best Advertising Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-2025-launch-your-best-advertising-campaign/) |
+| 22 | **Discover Google Gemini for Marketing Success** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/discover-google-gemini-for-marketing-success/) |
+| 23 | **Email Marketing. Increase Sales With Email Marketing!** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/email-marketing-increase-sales-with-email-marketing/) |
+| 24 | **Digital Retail Marketing: AI, Data & Growth** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/digital-retail-marketing-ai-data-growth/) |
+| 25 | **Effective Cold Email Outreach: From Strategy to Execution** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/effective-cold-email-outreach-from-strategy-to-execution/) |
+| 26 | **Etsy: The Ultimate Guide to Boosting Your Business** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/etsy-the-ultimate-guide-to-boosting-your-business/) |
+| 27 | **Email & SMS Marketing System for eCommerce** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/email-sms-marketing-system-for-ecommerce/) |
+| 28 | **Mastering Hybrid Work: Leadership and Collaboration Skills** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-hybrid-work-leadership-and-collaboration-skills/) |
+| 29 | **SAFe® Foundations: Scaled Agile Overview for Project Leaders** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-foundations-scaled-agile-overview-for-project-leaders/) |
+| 30 | **AI Literacy and EU AI Act Compliance** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-literacy-and-eu-ai-act-compliance/) |
+| 31 | **Whistleblower Protection: Legal Frameworks & Ethics** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/whistleblower-protection-legal-frameworks-ethics/) |
+| 32 | **Time & Productivity Management: The 2026 Architect Advanced** | `Business` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/time-productivity-management-the-2026-architect-advanced/) |
+| 33 | **EU Pay Transparency: What Employers Must Do** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/eu-pay-transparency-what-employers-must-do/) |
+| 34 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
+| 35 | **Meta Ads Creative Testing & Scaling - Facebook Ads Mastery** | `Marketing` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/meta-ads-creative-testing-scaling-facebook-ads-mastery/) |
+| 36 | **SoAI-Certified Professional: AI Infrastructure (NCP-AII)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/soai-certified-professional-ai-infrastructure-ncp-aii/) |
+| 37 | **Premiere Pro Masterclass: Beginner to Advanced Video Editing** | `Design` | ⭐ 3.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/premiere-pro-masterclass-beginner-to-advanced-video-editing/) |
+| 38 | **PHP CodeIgniter 4: Build Complete Job Portal** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-codeigniter-4-build-complete-job-portal/) |
+| 39 | **PHP Laravel 2023: Build Coffee Shop Management System** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-2023-build-coffee-shop-management-system/) |
+| 40 | **The Ultimate Google Tag Manager Course: Beginner to Advanced** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-google-tag-manager-course-beginner-to-advanced/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
