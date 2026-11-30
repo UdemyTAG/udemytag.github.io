@@ -39366,5 +39366,96 @@
       "rem": null,
       "end": "2026-12-01T08:00:00Z"
     }
+  },
+  "t-shirt-design-masterclass-in-photoshop-sell-your-t-shirt_80E3DCF9D5947F529EF7": {
+    "subscribers": 69290,
+    "reviews": 322,
+    "rating": "4.7",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 55,
+      "end": "2026-12-30T07:47:00Z"
+    }
+  },
+  "microsoft-office-excel-word-powerpoint-and-teams-for-pro_0FFBA149ABF166A44011": {
+    "subscribers": 14453,
+    "reviews": 174,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "adobe-illustrator-for-t-shirt-design-from-sketch-to-print_6CDA18FC094AEA1FDEFE": {
+    "subscribers": 23024,
+    "reviews": 111,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2026-12-30T07:18:00Z"
+    }
+  },
+  "c-c-php-java-complete-guide-to-modern-programming_DD43503AB5214093646F": {
+    "subscribers": 20491,
+    "reviews": 156,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "freelancingcareer_DCC319CF2DD958FD6D82": {
+    "subscribers": 11498,
+    "reviews": 94,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "bank-reconciliation-from-fundamentals-to-advanced-technique_FB180234FFF47E6494BB": {
+    "subscribers": 6327,
+    "reviews": 92,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Financial Analysts",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2026-12-24T22:21:00Z"
+    }
+  },
+  "diploma-in-office-management_96B22430D8F0C469474C": {
+    "subscribers": 2941,
+    "reviews": 27,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2026-12-30T18:08:00Z"
+    }
   }
 }
