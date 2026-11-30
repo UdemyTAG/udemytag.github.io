@@ -39457,5 +39457,214 @@
       "rem": 47,
       "end": "2026-12-30T18:08:00Z"
     }
+  },
+  "become-master-in-uipath-world_Novemberfree30": {
+    "subscribers": 3569,
+    "reviews": 31,
+    "rating": "4.6",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [117000+ Students Globally]",
+    "campaign": null
+  },
+  "procurementandscm_B536AE2F9C905414CAD0": {
+    "subscribers": 2663,
+    "reviews": 98,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2026-12-31T02:53:00Z"
+    }
+  },
+  "oddjobsdiploma_C394C6B7285BD3547B71": {
+    "subscribers": 2903,
+    "reviews": 83,
+    "rating": "5.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2026-12-31T02:50:00Z"
+    }
+  },
+  "excel-data-mastery-formulas-functions-charts-and-graphs_5E0F3603DB3B3E30FE6B": {
+    "subscribers": 7663,
+    "reviews": 55,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Bright Path",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2026-12-22T04:42:00Z"
+    }
+  },
+  "microsoft-excel-basic-to-advanced-ultimate-excel-mastery_59BEE7213FA9538C03A6": {
+    "subscribers": 7813,
+    "reviews": 107,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Bright Path",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2026-12-22T04:42:00Z"
+    }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_DAYHERE": {
+    "subscribers": 6176,
+    "reviews": 77,
+    "rating": "4.3",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [117000+ Students Globally]",
+    "campaign": null
+  },
+  "python-programming-python-bootcamp-for-beginners_BF0544E47A2814222ABB": {
+    "subscribers": 48624,
+    "reviews": 923,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "the-complete-mysql-bootcamp-go-from-beginner-to-expert_CDC2AD7C1CFA8518F0F7": {
+    "subscribers": 58951,
+    "reviews": 823,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2026-12-29T09:01:00Z"
+    }
+  },
+  "salesforce-fundamentals-a-complete-guide-for-beginners_558675BDE0E94A3CD279": {
+    "subscribers": 28253,
+    "reviews": 211,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "mastering-javascript-and-jquery-course-beginners-to-advanced_D1252A032FE14CB26177": {
+    "subscribers": 31360,
+    "reviews": 150,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "adobe-illustrator-for-graphic-designers-and-freelancers_4229508885CD4872FF67": {
+    "subscribers": 2623,
+    "reviews": 5,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "the-melody-of-english_REALDISCOUNTNOV26": {
+    "subscribers": 20835,
+    "reviews": 271,
+    "rating": "4.6",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Sheila Lebedenko",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "american-english-vowels-placement-for-all_REALDISCOUNTNOV26": {
+    "subscribers": 18048,
+    "reviews": 123,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sheila Lebedenko",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2026-12-31T07:07:00Z"
+    }
+  },
+  "aws-cloud-practitioner-new_832C38E222C0AD7E8980": {
+    "subscribers": 868,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Vedika Singh",
+    "campaign": null
+  },
+  "adobe-premiere-pro-for-content-creators-and-youtubers_600511A28A0D89E2E65C": {
+    "subscribers": 2530,
+    "reviews": 7,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "adobe-photoshop-ultimate-guide-to-photo-editing-and-design_7B410AD36102D73A2F34": {
+    "subscribers": 1842,
+    "reviews": 3,
+    "rating": "1.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
+  },
+  "graphics-design-and-video-editing-all-in-one-course_B458C11C056B29AFFBC1": {
+    "subscribers": 2065,
+    "reviews": 4,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-01T08:00:00Z"
+    }
   }
 }
