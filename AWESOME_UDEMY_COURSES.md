@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Mastering Procurement and Supply Chain Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-procurement-and-supply-chain-management/) |
-| 2 | **Professional Diploma in Odd Jobs: Skills for Every Situation** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-odd-jobs-skills-for-every-situation/) |
-| 3 | **Excel Data Mastery: Formulas, Functions, Charts, and Graphs** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-mastery-formulas-functions-charts-and-graphs/) |
-| 4 | **Microsoft Excel Basic to Advanced: Ultimate Excel Mastery** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-excel-basic-to-advanced-ultimate-excel-mastery/) |
-| 5 | **The Complete MySQL Bootcamp: Go from Beginner to Expert** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-mysql-bootcamp-go-from-beginner-to-expert/) |
-| 6 | **American English Vowels & Placement for All** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/american-english-vowels-placement-for-all/) |
-| 7 | **Bank Reconciliation: From Fundamentals to Advanced Technique** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/bank-reconciliation-from-fundamentals-to-advanced-technique/) |
-| 8 | **Professional Diploma in Office Management (PDOM)** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-office-management-pdom/) |
-| 9 | **AI for Customer Success: Transforming Customer Relationships** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-customer-success-transforming-customer-relationships/) |
-| 10 | **Enterprise AI Security Architecture: Protecting AI Apps** | `IT & Software` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/enterprise-ai-security-architecture-protecting-ai-apps/) |
-| 11 | **OWASP Top 10 LLM 2025: AI Security Essentials** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/owasp-top-10-llm-2025-ai-security-essentials/) |
-| 12 | **Customer Service with AI: Practical Skills and Automation** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/customer-service-with-ai-practical-skills-and-automation/) |
-| 13 | **OpenAI API (ChatGPT, Whisper, DALL-E) - Complete Course** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/openai-api-chatgpt-whisper-dall-e-complete-course/) |
-| 14 | **OWASP API Security Top 10 2023: Comprehensive Security Guide** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/owasp-api-security-top-10-2023-comprehensive-security-guide/) |
-| 15 | **AI for Business Analysts: Practical Workflow Automation** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-business-analysts-practical-workflow-automation/) |
-| 16 | **Service Oriented Architecture and Event Driven Systems** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/service-oriented-architecture-and-event-driven-systems/) |
-| 17 | **Mastering GRASP Principles in Object-Oriented Design** | `Design` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-grasp-principles-in-object-oriented-design/) |
-| 18 | **Threat Modeling for Agentic AI: Attacks, Risks, Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/threat-modeling-for-agentic-ai-attacks-risks-controls/) |
-| 19 | **Project Crisis Management: Real-World Simulations** | `Business` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-crisis-management-real-world-simulations/) |
-| 20 | **Master Any Language with ChatGPT: Boost Your Language Skills** | `Personal Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-any-language-with-chatgpt-boost-your-language-skills/) |
-| 21 | **Java from Zero to First Job, Practical Guide, 2000+ examples** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/java-from-zero-to-first-job-practical-guide-2000-examples/) |
-| 22 | **12 Factor App: From Monoliths to Cloud-Native** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/12-factor-app-from-monoliths-to-cloud-native/) |
-| 23 | **Learn to Code in Python 3: Programming beginner to advanced** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-to-code-in-python-3-programming-beginner-to-advanced/) |
-| 24 | **Selenium in C# - Setup Simple Test Automation Framework** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/selenium-in-c-setup-simple-test-automation-framework/) |
-| 25 | **Improving software development productivity** | `Personal Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/improving-software-development-productivity/) |
-| 26 | **Mastering English Idioms: Essential for ESL Communication** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-english-idioms-essential-for-esl-communication/) |
-| 27 | **Customer Success with ChatGPT(AI): Innovate Client Relations** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/customer-success-with-chatgpt-ai-innovate-client-relations/) |
-| 28 | **Information Security Crash Course: Quick Steps to Safety** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/information-security-crash-course-quick-steps-to-safety/) |
-| 29 | **TDD, CI/CD, Pair Programming & Other XP Practices for Devs** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/tdd-ci-cd-pair-programming-other-xp-practices-for-devs/) |
-| 30 | **Functional Programming + Lambdas, Method References, Streams** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/functional-programming-lambdas-method-references-streams/) |
-| 31 | **Java Collections Framework + Generics, Lambdas & Stream API** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/java-collections-framework-generics-lambdas-stream-api/) |
-| 32 | **GoF Design Patterns - Complete Course with Java Examples** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/gof-design-patterns-complete-course-with-java-examples/) |
-| 33 | **Customer Service with ChatGPT: AI-Driven Customer Care** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/customer-service-with-chatgpt-ai-driven-customer-care/) |
-| 34 | **QA Metrics & KPIs: Testing, Defect Tracking & Automation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/qa-metrics-kpis-testing-defect-tracking-automation/) |
-| 35 | **Relational Databases & SQL: Complete Guide for Developers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/relational-databases-sql-complete-guide-for-developers/) |
-| 36 | **Secure Coding in Spring Boot: Real-World Coding Guide** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/secure-coding-in-spring-boot-real-world-coding-guide/) |
-| 37 | **UML: The Most Complete Guide with Real-Life Examples** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/uml-the-most-complete-guide-with-real-life-examples/) |
-| 38 | **Agile Mindset & Adaptability: The Complete Guide to XP** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-mindset-adaptability-the-complete-guide-to-xp/) |
-| 39 | **JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/junit-5-mockito-powermock-tdd-bdd-attd/) |
-| 40 | **Resilience Patterns in Microservice Architecture: Hands-On** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/resilience-patterns-in-microservice-architecture-hands-on/) |
+| 1 | **Succession Planning & Talent Pools in Human Resources [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/succession-planning-talent-pools-in-human-resources-en/) |
+| 2 | **Performance Management with Generative AI [EN]** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-management-with-generative-ai-en/) |
+| 3 | **GPHR ⭑ The Global Professional in Human Resources HRCI  [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/gphr-the-global-professional-in-human-resources-hrci-en/) |
+| 4 | **Organizational Design: Build Agile Scalable Structures [EN]** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-design-build-agile-scalable-structures-en/) |
+| 5 | **HR Agile Project Management: Strategy, Speed, Results [EN]** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-agile-project-management-strategy-speed-results-en/) |
+| 6 | **Gen Z HR Mastery: Hire, Engage, Retain Zoomers  [EN]** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/gen-z-hr-mastery-hire-engage-retain-zoomers-en/) |
+| 7 | **Introduction to Financial Products & Services** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-products-services/) |
+| 8 | **Developing successful Professional Relationships** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/developing-successful-professional-relationships/) |
+| 9 | **Empathy and Emotional Intelligence for Project Managers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/) |
+| 10 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
+| 11 | **Financial Services: Introduction to ETFs** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-introduction-to-etfs/) |
+| 12 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
+| 13 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
+| 14 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
+| 15 | **Managing Social Anxiety in the Workplace** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/managing-social-anxiety-in-the-workplace/) |
+| 16 | **Workplace Productivity - Supporting Others Through Change** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/) |
+| 17 | **Mental Health for the Workplace** | `Personal Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/mental-health-for-the-workplace/) |
+| 18 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
+| 19 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
+| 20 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
+| 21 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
+| 22 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
+| 23 | **Financial Services - Understanding Interest Rates** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-understanding-interest-rates/) |
+| 24 | **Financial Services: Financial Wellbeing for Employees** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/) |
+| 25 | **Unleash Your Full Potential: Learn English Now!** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/unleash-your-full-potential-learn-english-now/) |
+| 26 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
+| 27 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 28 | **Mastering Procurement and Supply Chain Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-procurement-and-supply-chain-management/) |
+| 29 | **Professional Diploma in Odd Jobs: Skills for Every Situation** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-odd-jobs-skills-for-every-situation/) |
+| 30 | **Excel Data Mastery: Formulas, Functions, Charts, and Graphs** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-mastery-formulas-functions-charts-and-graphs/) |
+| 31 | **American English Vowels & Placement for All** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/american-english-vowels-placement-for-all/) |
+| 32 | **Forward Deployed Engineer (FDE) Crash course 2027-28** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/forward-deployed-engineer-fde-crash-course-2027-28/) |
+| 33 | **Video Editing Course Premiere Pro:  18 Project In 1 Course** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/video-editing-course-premiere-pro-18-project-in-1-course/) |
+| 34 | **AI HR Artificial Intelligence ChatGPT Human Resources [EN]** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-hr-artificial-intelligence-chatgpt-human-resources-en/) |
+| 35 | **HR Fundamentals: Essential Skills for HR Professionals [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-fundamentals-essential-skills-for-hr-professionals-en/) |
+| 36 | **Mentorship Training: Become a Skilled Trusted Mentor [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/mentorship-training-become-a-skilled-trusted-mentor-en/) |
+| 37 | **HR Consultant: Build, Audit, and Optimize HR Systems [EN]** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-consultant-build-audit-and-optimize-hr-systems-en/) |
+| 38 | **Leadership Skills: Servant Situational Leadership Style [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-skills-servant-situational-leadership-style-en/) |
+| 39 | **Professional Diploma in Supply Chain Management** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-supply-chain-management/) |
+| 40 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
