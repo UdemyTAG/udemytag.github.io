@@ -55,108 +55,92 @@
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Succession Planning &amp; Talent Pools in Human Resources [EN]</title>
-      <link>https://udemytag.github.io/course/succession-planning-talent-pools-in-human-resources-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/succession-planning-talent-pools-in-human-resources-en/</guid>
-      <description>Succession planning strategies | Talent pool development | AI tools for HR | Leadership pipeline | HR risk management Klaim gratis di UdemyTAG.</description>
+      <title>Harnessing AI and Machine Learning for Geospatial Analysis</title>
+      <link>https://udemytag.github.io/course/harnessing-ai-and-machine-learning-for-geospatial-analysis/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/harnessing-ai-and-machine-learning-for-geospatial-analysis/</guid>
+      <description>Master AI, Deep Learning and ML for Geospatial Analysis Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Performance Management with Generative AI [EN]</title>
-      <link>https://udemytag.github.io/course/performance-management-with-generative-ai-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/performance-management-with-generative-ai-en/</guid>
-      <description>OKR with AI | SMART Goals Automation | AI Performance Review | Generative AI in HR | Employee Evaluation Tools Klaim gratis di UdemyTAG.</description>
+      <title>Programming for Scientific Research with Python and R</title>
+      <link>https://udemytag.github.io/course/programming-for-scientific-research-with-python-and-r/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/programming-for-scientific-research-with-python-and-r/</guid>
+      <description>Mastering Python and R for Scientific Data Analysis Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>R for Researchers: From Basics to Advanced Analysis</title>
+      <link>https://udemytag.github.io/course/r-for-researchers-from-basics-to-advanced-analysis/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/r-for-researchers-from-basics-to-advanced-analysis/</guid>
+      <description>Use R Programming for Scientific Research Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Python for Scientific Research</title>
+      <link>https://udemytag.github.io/course/python-for-scientific-research/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/python-for-scientific-research/</guid>
+      <description>Master Python for Scientific Research with Practical Examples Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Essentials for PyQGIS: Python for Geospatial Automation</title>
+      <link>https://udemytag.github.io/course/essentials-for-pyqgis-python-for-geospatial-automation/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/essentials-for-pyqgis-python-for-geospatial-automation/</guid>
+      <description>Automate GIS Tasks with Python: Master PyQGIS for Vector, Raster, and Processing Workflows Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mastering Django: Build and Showcase Real-World Apps</title>
+      <link>https://udemytag.github.io/course/mastering-django-build-and-showcase-real-world-apps/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/mastering-django-build-and-showcase-real-world-apps/</guid>
+      <description>Learn Django by Building, Deploying, and Showcasing Real-World Web Applications Klaim gratis di UdemyTAG.</description>
+      <category>Design</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Essentials for ArcPy: Python for Geospatial Automation</title>
+      <link>https://udemytag.github.io/course/essentials-for-arcpy-python-for-geospatial-automation/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/essentials-for-arcpy-python-for-geospatial-automation/</guid>
+      <description>Automate GIS tasks, process raster and vector data, and develop custom tools. Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Python for GIS Automation and Geospatial Applications</title>
+      <link>https://udemytag.github.io/course/python-for-gis-automation-and-geospatial-applications/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/python-for-gis-automation-and-geospatial-applications/</guid>
+      <description>"Automate GIS Workflows and Build Real-World Geospatial Projects with ArcPy, PyQGIS, and Python. Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intentional Leadership</title>
+      <link>https://udemytag.github.io/course/intentional-leadership/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/intentional-leadership/</guid>
+      <description>To be intentional in everything you do as a leader, you need to understand how to be that way. Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Geospatial AI: Deep Learning for Satellite Imagery</title>
+      <link>https://udemytag.github.io/course/geospatial-ai-deep-learning-for-satellite-imagery/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/geospatial-ai-deep-learning-for-satellite-imagery/</guid>
+      <description>Build AI Models for Geospatial Data and Satellite Imagery Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Workplace Stress Management Strategies</title>
+      <link>https://udemytag.github.io/course/workplace-stress-management-strategies/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/workplace-stress-management-strategies/</guid>
+      <description>How empowerment, boundaries and alignment imbalances cause stress Klaim gratis di UdemyTAG.</description>
       <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPHR ⭑ The Global Professional in Human Resources HRCI  [EN]</title>
-      <link>https://udemytag.github.io/course/gphr-the-global-professional-in-human-resources-hrci-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/gphr-the-global-professional-in-human-resources-hrci-en/</guid>
-      <description>GPHR HRCI Exam Preparation course and Practice test | PHR • SPHR • PHRi • SHRM • CIPD • aPHRi • CPHR • aPHR • SPHRi MBA Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Organizational Design: Build Agile Scalable Structures [EN]</title>
-      <link>https://udemytag.github.io/course/organizational-design-build-agile-scalable-structures-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/organizational-design-build-agile-scalable-structures-en/</guid>
-      <description>Organizational Design | Company Structure | Star Model | Matrix Structure | Leadership Layers | Business Agility Klaim gratis di UdemyTAG.</description>
-      <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>HR Agile Project Management: Strategy, Speed, Results [EN]</title>
-      <link>https://udemytag.github.io/course/hr-agile-project-management-strategy-speed-results-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/hr-agile-project-management-strategy-speed-results-en/</guid>
-      <description>Agile for HR Professionals | Project Management in HR | Implementing Scrum, MVP, Backlog, and Sprints for HR Success Klaim gratis di UdemyTAG.</description>
-      <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gen Z HR Mastery: Hire, Engage, Retain Zoomers  [EN]</title>
-      <link>https://udemytag.github.io/course/gen-z-hr-mastery-hire-engage-retain-zoomers-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/gen-z-hr-mastery-hire-engage-retain-zoomers-en/</guid>
-      <description>Gen Z employees | HR for Zoomers | managing Gen Z | engaging young talent | Gen Z recruitment | digital natives nomads Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Introduction to Financial Products &amp; Services</title>
-      <link>https://udemytag.github.io/course/introduction-to-financial-products-services/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/introduction-to-financial-products-services/</guid>
-      <description>Learn about various Financial Services segments, products, services, definition, examples, risks and benefits Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Developing successful Professional Relationships</title>
-      <link>https://udemytag.github.io/course/developing-successful-professional-relationships/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/developing-successful-professional-relationships/</guid>
-      <description>Discover and build the essential skills that will help you develop sound professional relationships Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Empathy and Emotional Intelligence for Project Managers</title>
-      <link>https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/</guid>
-      <description>Build Emotional Intelligence (EQ), Empathy &amp; Soft Skills to Lead Project Teams Effectively Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>SMART Goals Parenting</title>
-      <link>https://udemytag.github.io/course/smart-goals-parenting/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/smart-goals-parenting/</guid>
-      <description>5 Skills to Parenting Healthier and Easier. Bye-Bye Power Struggles! Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Financial Services: Introduction to ETFs</title>
-      <link>https://udemytag.github.io/course/financial-services-introduction-to-etfs/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-introduction-to-etfs/</guid>
-      <description>An introduction to Exchange Traded Funds (ETF's). With simple, clear explanations, examples, constitution and more Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Financial Services - Overview of Central Banks</title>
-      <link>https://udemytag.github.io/course/financial-services-overview-of-central-banks/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-overview-of-central-banks/</guid>
-      <description>Get an understanding of How Central Banks work, services they provide, products they offer and ample examples Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Workplace Productivity-Coping with the Anxiety of Leadership</title>
-      <link>https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/</guid>
-      <description>Strategies, techniques and steps to succeed in a Leadership role - while effectively coping with associated expectations Klaim gratis di UdemyTAG.</description>
-      <category>Personal Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
       <title>Financial Services - Basics of Regulation &amp; Compliance</title>
@@ -164,39 +148,7 @@
       <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/</guid>
       <description>Get an Understanding of the Regulatory and Compliance environment in the Financial Services Sector Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Managing Social Anxiety in the Workplace</title>
-      <link>https://udemytag.github.io/course/managing-social-anxiety-in-the-workplace/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/managing-social-anxiety-in-the-workplace/</guid>
-      <description>Helping You and Your Organisation Understand and Manage Social Anxiety within Your Workplace Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Workplace Productivity - Supporting Others Through Change</title>
-      <link>https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/</guid>
-      <description>Understanding, Supporting Others, and Managing Change Anxiety in the Workplace Klaim gratis di UdemyTAG.</description>
-      <category>Personal Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mental Health for the Workplace</title>
-      <link>https://udemytag.github.io/course/mental-health-for-the-workplace/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/mental-health-for-the-workplace/</guid>
-      <description>A Comprehensive Course on Practical Workplace Mental Health practices - aimed at everyone in the Workplace Klaim gratis di UdemyTAG.</description>
-      <category>Personal Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Financial Services - Overview of Retail Banking</title>
-      <link>https://udemytag.github.io/course/financial-services-overview-of-retail-banking/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-overview-of-retail-banking/</guid>
-      <description>Get an understanding of Retail Banking, services they provide, products they offer with ample examples Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
       <title>Financial Stewardship for Decision Makers and Leaders</title>
@@ -204,23 +156,7 @@
       <guid isPermaLink="true">https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/</guid>
       <description>Long term management of financial resources, responsibility, integrity in all business interactions and decision making Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Financial Services - Basics of Business &amp; Corporate Banking</title>
-      <link>https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/</guid>
-      <description>Get an understanding of Business and Corporate Banking, services, products how they differ with ample examples Klaim gratis di UdemyTAG.</description>
-      <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Financial Services - Funds Flow Optimization Concepts</title>
-      <link>https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/</guid>
-      <description>Introductions to the Considerations/Theories for an Efficient (cost-effective) and Effective Funds Flow Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
       <title>Employee Wellbeing Toolkit</title>
@@ -228,191 +164,255 @@
       <guid isPermaLink="true">https://udemytag.github.io/course/employee-wellbeing-toolkit/</guid>
       <description>Build Resilience, Wellbeing, and Career Confidence Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Financial Services - Understanding Interest Rates</title>
-      <link>https://udemytag.github.io/course/financial-services-understanding-interest-rates/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-understanding-interest-rates/</guid>
-      <description>Get an understanding of Interest rates, what they are used for, products, services applications &amp; implications Klaim gratis di UdemyTAG.</description>
+      <title>Microsoft Power Automate Desktop - Zero to Expert : Part 2</title>
+      <link>https://udemytag.github.io/course/microsoft-power-automate-desktop-zero-to-expert-part-2/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/microsoft-power-automate-desktop-zero-to-expert-part-2/</guid>
+      <description>Automate repetitive task with Microsoft Power Automate Desktop step-by-step (Beginners , Intermediate &amp; Experts) Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Financial Services: Financial Wellbeing for Employees</title>
-      <link>https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/</guid>
-      <description>ALL You Need for to Master Your Finances Klaim gratis di UdemyTAG.</description>
+      <title>RPA:Microsoft Power Automate Desktop:Intelligent Automation</title>
+      <link>https://udemytag.github.io/course/rpa-microsoft-power-automate-desktop-intelligent-automation/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/rpa-microsoft-power-automate-desktop-intelligent-automation/</guid>
+      <description>Learn Intelligent Cognitive actions with Microsoft Power Automate Desktop Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Unleash Your Full Potential: Learn English Now!</title>
-      <link>https://udemytag.github.io/course/unleash-your-full-potential-learn-english-now/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/unleash-your-full-potential-learn-english-now/</guid>
-      <description>Your Journey to English Fluency Starts Here I Interchange Fifth Edition Unofficial Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quantum Kitchen: Cooking Up Concepts in Quantum Computing</title>
-      <link>https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/</guid>
-      <description>A beginner-friendly journey using food analogies to make qubits, gates, and quantum algorithms easy to digest Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quantum Computing for Decision Makers: Executive Essentials</title>
-      <link>https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/</guid>
-      <description>What Every Business Leader Needs to Know About Quantum Computing Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mastering Procurement and Supply Chain Management</title>
-      <link>https://udemytag.github.io/course/mastering-procurement-and-supply-chain-management/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/mastering-procurement-and-supply-chain-management/</guid>
-      <description>Mastering Procurement and Supply Chain Management: From Basics to Advanced Klaim gratis di UdemyTAG.</description>
-      <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Professional Diploma in Odd Jobs: Skills for Every Situation</title>
-      <link>https://udemytag.github.io/course/professional-diploma-in-odd-jobs-skills-for-every-situation/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/professional-diploma-in-odd-jobs-skills-for-every-situation/</guid>
-      <description>Master Essential Skills for Everyday Odd Jobs—From Basic Household Tasks to Advanced Service Industry Roles. Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Excel Data Mastery: Formulas, Functions, Charts, and Graphs</title>
-      <link>https://udemytag.github.io/course/excel-data-mastery-formulas-functions-charts-and-graphs/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/excel-data-mastery-formulas-functions-charts-and-graphs/</guid>
-      <description>Master Excel's data analysis and visualization tools: formulas, functions, charts, and graphs. Klaim gratis di UdemyTAG.</description>
-      <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>American English Vowels &amp; Placement for All</title>
-      <link>https://udemytag.github.io/course/american-english-vowels-placement-for-all/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/american-english-vowels-placement-for-all/</guid>
-      <description>Pronunciation and Accent Training for Advanced English Learners from All Language Backgrounds Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Forward Deployed Engineer (FDE) Crash course 2027-28</title>
-      <link>https://udemytag.github.io/course/forward-deployed-engineer-fde-crash-course-2027-28/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/forward-deployed-engineer-fde-crash-course-2027-28/</guid>
-      <description>Master Python, Generative AI, RAG, AI Agents, MCP, LangGraph, FastAPI, Docker and Enterprise AI Deployment Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Video Editing Course Premiere Pro:  18 Project In 1 Course</title>
-      <link>https://udemytag.github.io/course/video-editing-course-premiere-pro-18-project-in-1-course/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/video-editing-course-premiere-pro-18-project-in-1-course/</guid>
-      <description>Adobe Premiere Pro CC with Advanced Project and Motion Graphics. Earn Money by Video Editing and Sell Your Video Klaim gratis di UdemyTAG.</description>
+      <title>Advanced RPA - Microsoft Power Automate With AI Builder</title>
+      <link>https://udemytag.github.io/course/advanced-rpa-microsoft-power-automate-with-ai-builder/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/advanced-rpa-microsoft-power-automate-with-ai-builder/</guid>
+      <description>AI Builders Klaim gratis di UdemyTAG.</description>
       <category>Design</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>AI HR Artificial Intelligence ChatGPT Human Resources [EN]</title>
-      <link>https://udemytag.github.io/course/ai-hr-artificial-intelligence-chatgpt-human-resources-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/ai-hr-artificial-intelligence-chatgpt-human-resources-en/</guid>
-      <description>Automation | AIHR | ChatGPT | Grok | Midjourney | Deepseek | Gemini | Copilot | Llama | OpenAI | Tesla | Figure AI Robot Klaim gratis di UdemyTAG.</description>
+      <title>Learn PL-500 Power Automate RPA Developer Associate</title>
+      <link>https://udemytag.github.io/course/learn-pl-500-power-automate-rpa-developer-associate/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/learn-pl-500-power-automate-rpa-developer-associate/</guid>
+      <description>PL-500 Concepts with 100 + Q&amp;A theoretically &amp; Practically to Microsoft Power Automate RPA Developer Certification exam Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>HR Fundamentals: Essential Skills for HR Professionals [EN]</title>
-      <link>https://udemytag.github.io/course/hr-fundamentals-essential-skills-for-hr-professionals-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/hr-fundamentals-essential-skills-for-hr-professionals-en/</guid>
-      <description>HR Basics | Recruitment Tools | Talent Management | People Analytics | Team Building | HR Strategy | Learning Klaim gratis di UdemyTAG.</description>
+      <title>Blue Prism Foundation Course Step By Step</title>
+      <link>https://udemytag.github.io/course/blue-prism-foundation-course-step-by-step/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/blue-prism-foundation-course-step-by-step/</guid>
+      <description>Blue Prism is used to automate repetitive tasks &amp; manual processes to execute repetitive and mundane works Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Mentorship Training: Become a Skilled Trusted Mentor [EN]</title>
-      <link>https://udemytag.github.io/course/mentorship-training-become-a-skilled-trusted-mentor-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/mentorship-training-become-a-skilled-trusted-mentor-en/</guid>
-      <description>Mentorship | Mentor Training | Employee Growth | Coaching Skills | Career Development | HR Mentoring | Leadership Skills Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>HR Consultant: Build, Audit, and Optimize HR Systems [EN]</title>
-      <link>https://udemytag.github.io/course/hr-consultant-build-audit-and-optimize-hr-systems-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/hr-consultant-build-audit-and-optimize-hr-systems-en/</guid>
-      <description>HR Consulting | HR Audits | HR Strategy | Recruitment Consulting | Performance Management | Change Implementation Klaim gratis di UdemyTAG.</description>
-      <category>Design</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Leadership Skills: Servant Situational Leadership Style [EN]</title>
-      <link>https://udemytag.github.io/course/leadership-skills-servant-situational-leadership-style-en/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/leadership-skills-servant-situational-leadership-style-en/</guid>
-      <description>Training | Leadership Types | One Minute Manager | Ken Blanchard Theory | Adaptive Leadership | Coaching | Influence Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Professional Diploma in Supply Chain Management</title>
-      <link>https://udemytag.github.io/course/professional-diploma-in-supply-chain-management/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/professional-diploma-in-supply-chain-management/</guid>
-      <description>Master Supply Chain Management: Advanced Training in Procurement, Purchase, Sourcing, Logistics and Inventory Control Klaim gratis di UdemyTAG.</description>
+      <title>ChatGPT for Business Analysts</title>
+      <link>https://udemytag.github.io/course/chatgpt-for-business-analysts/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/chatgpt-for-business-analysts/</guid>
+      <description>Craft your draft Portfolio Product Management in less than a month using AI-Driven Strategies with ChatGPT Klaim gratis di UdemyTAG.</description>
       <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Audit Administration - Effective Communication in Audit</title>
-      <link>https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/</guid>
-      <description>This course provides a practical and comprehensive framework for effective communication across all stages of an audit Klaim gratis di UdemyTAG.</description>
+      <title>The Complete Claude Code Masterclass [2026]</title>
+      <link>https://udemytag.github.io/course/the-complete-claude-code-masterclass-2026/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/the-complete-claude-code-masterclass-2026/</guid>
+      <description>Learn Claude AI from Scratch → Build Real-World AI Apps,  Automate Workflows, and Become an AI Expert in 2026 Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Save Time and Create Smarter: AI Tools for Non-Tech Creators</title>
-      <link>https://udemytag.github.io/course/save-time-and-create-smarter-ai-tools-for-non-tech-creators/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/save-time-and-create-smarter-ai-tools-for-non-tech-creators/</guid>
-      <description>Boost Creativity and Productivity Using No-Code AI Tools — Perfect for Non-Tech Professionals and Content Creators Klaim gratis di UdemyTAG.</description>
+      <title>AB-620 : Microsoft Copilot Studio &amp; Power Automate Exam Prep</title>
+      <link>https://udemytag.github.io/course/ab-620-microsoft-copilot-studio-power-automate-exam-prep/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/ab-620-microsoft-copilot-studio-power-automate-exam-prep/</guid>
+      <description>Microsoft AB-620 Designing and Building Integrated AI Solutions In Copilot Studio Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>AI Governance: Strategy, Policy &amp; Responsible Deployment</title>
-      <link>https://udemytag.github.io/course/ai-governance-strategy-policy-responsible-deployment/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/ai-governance-strategy-policy-responsible-deployment/</guid>
-      <description>Ensure ethical, compliant, secure AI with governance, risk controls, transparency, fairness and regulatory best practice Klaim gratis di UdemyTAG.</description>
-      <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Professional Diploma in Procurement and Vendor Management</title>
-      <link>https://udemytag.github.io/course/professional-diploma-in-procurement-and-vendor-management/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/professional-diploma-in-procurement-and-vendor-management/</guid>
-      <description>Master Procurement, Purchasing &amp; Supplier Relationship Management with Proven StrategiesTotal: Klaim gratis di UdemyTAG.</description>
+      <title>AB-100: Microsoft Agentic AI Business Solutions Architect</title>
+      <link>https://udemytag.github.io/course/ab-100-microsoft-agentic-ai-business-solutions-architect/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/ab-100-microsoft-agentic-ai-business-solutions-architect/</guid>
+      <description>Build AI Agents, Automate Business Workflows &amp; Design Enterprise Agentic AI Solutions, Prepare for AB-100 CertificationTotal: Klaim gratis di UdemyTAG.</description>
       <category>Business</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>Become Master in UiPath World</title>
-      <link>https://udemytag.github.io/course/become-master-in-uipath-world/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/become-master-in-uipath-world/</guid>
-      <description>Learn RPA from Scratch with UiPath Projects ,Complete UiPath Guide for Beginners to Advanced Klaim gratis di UdemyTAG.</description>
+      <title>Complete Guide to RPA Solution Architecture</title>
+      <link>https://udemytag.github.io/course/complete-guide-to-rpa-solution-architecture/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/complete-guide-to-rpa-solution-architecture/</guid>
+      <description>Become RPA Solution Architect in 30 Days Klaim gratis di UdemyTAG.</description>
       <category>Design</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
     <item>
-      <title>MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)</title>
-      <link>https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/</link>
-      <guid isPermaLink="true">https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/</guid>
-      <description>Building AI Agents With Microsoft Copilot Studio , Microsoft Foundry , Microsoft Agent Framework  and Claude Code Klaim gratis di UdemyTAG.</description>
+      <title>Master Agile &amp; Scrum Basics</title>
+      <link>https://udemytag.github.io/course/master-agile-scrum-basics/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/master-agile-scrum-basics/</guid>
+      <description>Unlock the Path to Agile Excellence Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Master Scrum Basics</title>
+      <link>https://udemytag.github.io/course/master-scrum-basics/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/master-scrum-basics/</guid>
+      <description>Unlock the Path to Scrum Excellence Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Professional Diploma in Agile and Scrum</title>
+      <link>https://udemytag.github.io/course/professional-diploma-in-agile-and-scrum/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/professional-diploma-in-agile-and-scrum/</guid>
+      <description>Unlock the Path to Agile and Scrum Excellence Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT for Product Management</title>
+      <link>https://udemytag.github.io/course/chatgpt-for-product-management/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/chatgpt-for-product-management/</guid>
+      <description>ChatGPT for Product Leaders: Master ChatGPT for Dynamic Product Management Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT and Generative AI in Business, Management, Marketing</title>
+      <link>https://udemytag.github.io/course/chatgpt-and-generative-ai-in-business-management-marketing/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/chatgpt-and-generative-ai-in-business-management-marketing/</guid>
+      <description>ChatGPT and Generative AI in Business, Management, Marketing by MTF Institute Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agile Overview</title>
+      <link>https://udemytag.github.io/course/agile-overview/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/agile-overview/</guid>
+      <description>Unlock the Path to Agile Excellence Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT for Product Management &amp; Innovation</title>
+      <link>https://udemytag.github.io/course/chatgpt-for-product-management-innovation/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/chatgpt-for-product-management-innovation/</guid>
+      <description>ChatGPT for Product Management: Master ChatGPT for Dynamic Product Management and  Innovation Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Professional Certificate in Agile and SCRUM</title>
+      <link>https://udemytag.github.io/course/professional-certificate-in-agile-and-scrum/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/professional-certificate-in-agile-and-scrum/</guid>
+      <description>Professional Certificate in Agile and SCRUM by MTF Institute Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agile Fundamentals Certification</title>
+      <link>https://udemytag.github.io/course/agile-fundamentals-certification/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/agile-fundamentals-certification/</guid>
+      <description>Unlock the Path to Agile Excellence Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>A-CSM (Advanced Certified Scrum Master)</title>
+      <link>https://udemytag.github.io/course/a-csm-advanced-certified-scrum-master/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/a-csm-advanced-certified-scrum-master/</guid>
+      <description>A-CSM (Advanced Certified Scrum Master) by Agile Enterprise Coach Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Scrum Master Course</title>
+      <link>https://udemytag.github.io/course/scrum-master-course/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/scrum-master-course/</guid>
+      <description>Scrum Master Course by Agile Enterprise Coach, LondonTotal: Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Product Owner Certification</title>
+      <link>https://udemytag.github.io/course/product-owner-certification/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/product-owner-certification/</guid>
+      <description>Product Owner Certification by Agile Enterprise Coach and for preparation of Scrum exams by other institutes Klaim gratis di UdemyTAG.</description>
       <category>Development</category>
-      <pubDate>Tue, 01 Dec 2026 05:20:19 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agile Trainer Certification</title>
+      <link>https://udemytag.github.io/course/agile-trainer-certification/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/agile-trainer-certification/</guid>
+      <description>Agile Trainer Certification by Agile Enterprise Coach Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Presentations with ChatGPT</title>
+      <link>https://udemytag.github.io/course/presentations-with-chatgpt/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/presentations-with-chatgpt/</guid>
+      <description>Supercharge Your Presentations: ChatGPT-Generated Outlines, Automation, and Design Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>PowerPoint Business Presentations with ChatGPT Generative AI</title>
+      <link>https://udemytag.github.io/course/powerpoint-business-presentations-with-chatgpt-generative-ai/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/powerpoint-business-presentations-with-chatgpt-generative-ai/</guid>
+      <description>Usage of ChatGPT and Generative AI tools for preparing of Microsoft PowerPoint presentations and business pitch decks Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Presentation Expert: AI &amp; GPT, Pitch Decks, Business Speech</title>
+      <link>https://udemytag.github.io/course/presentation-expert-ai-gpt-pitch-decks-business-speech/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/presentation-expert-ai-gpt-pitch-decks-business-speech/</guid>
+      <description>AI and ChatGPT Usage in Business Presentations Preparing. Pitch Decks, Business Presenting, Management Communications Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agile Coach Certification</title>
+      <link>https://udemytag.github.io/course/agile-coach-certification/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/agile-coach-certification/</guid>
+      <description>Agile Coach Certification by Agile Enterprise Coach Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Interview Mastery: Land the Offer</title>
+      <link>https://udemytag.github.io/course/interview-mastery-land-the-offer/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/interview-mastery-land-the-offer/</guid>
+      <description>Interview preparation with STAR method, CV review, elevator pitch &amp; smart questions Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Complete CV Writing &amp; Tailoring Masterclass</title>
+      <link>https://udemytag.github.io/course/the-complete-cv-writing-tailoring-masterclass/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/the-complete-cv-writing-tailoring-masterclass/</guid>
+      <description>Write a Job-Winning Resume That Gets Noticed, Passes ATS, and Lands Interviews Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI for Product Management &amp; Innovation</title>
+      <link>https://udemytag.github.io/course/ai-for-product-management-innovation/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/ai-for-product-management-innovation/</guid>
+      <description>AI for Product Management: Master GENAI tools for Dynamic Product Management and  Innovation Klaim gratis di UdemyTAG.</description>
+      <category>Business</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Interview &amp; CV Mastery: From CV to Job Offer</title>
+      <link>https://udemytag.github.io/course/interview-cv-mastery-from-cv-to-job-offer/</link>
+      <guid isPermaLink="true">https://udemytag.github.io/course/interview-cv-mastery-from-cv-to-job-offer/</guid>
+      <description>Interview preparation &amp; CV writing—ATS-ready resume, STAR answers, elevator pitch, smart questions Klaim gratis di UdemyTAG.</description>
+      <category>Development</category>
+      <pubDate>Wed, 02 Dec 2026 00:47:31 GMT</pubDate>
     </item>
   </channel>
 </rss>
