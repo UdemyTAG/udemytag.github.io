@@ -40858,5 +40858,726 @@
       "rem": 41,
       "end": "2027-01-01T12:18:00Z"
     }
+  },
+  "burp-suite-mastery-from-beginner-to-advanced_57A691CF919EB45DFD22": {
+    "subscribers": 15147,
+    "reviews": 195,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Disha Saini, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "linkedin-ua_PAPAHR_DEC_893535": {
+    "subscribers": 749,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "sqlmap-from-scratch-for-ethical-hackers_EF7410AC9F6249D78C27": {
+    "subscribers": 32825,
+    "reviews": 379,
+    "rating": "4.3",
+    "price": "$27.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "corporate-finance-course-dcf-valuation-wacc-npv-irr-ai_PAPAHR_DEC_948236": {
+    "subscribers": 200,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "mentorship-training-become-a-skilled-and-trusted-mentor_PAPAHR_DEC_544393": {
+    "subscribers": 9464,
+    "reviews": 216,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "performance-rewards-kpi-based-recognition-system-design_PAPAHR_DEC_995978": {
+    "subscribers": 9110,
+    "reviews": 24,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "sales-mastery-new_PAPAHR_DEC_554189": {
+    "subscribers": 3210,
+    "reviews": 9,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "hacking-the-human-mind-social-engineering-fundamentals_881DF03DFCC3DA6CCE62": {
+    "subscribers": 28452,
+    "reviews": 316,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-02T08:48:00Z"
+    }
+  },
+  "designing-candidate-experience-for-better-recruitment_PAPAHR_DEC_345183": {
+    "subscribers": 3799,
+    "reviews": 21,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "org-design_PAPAHR_DEC_901064": {
+    "subscribers": 3084,
+    "reviews": 7,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "become-a-hydra-expert-advanced-brute-forcing-techniques_F84679F86246653160DE": {
+    "subscribers": 26137,
+    "reviews": 279,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ai-hr-agents-no-code-hr-automation-on-chatgpt-and-more-en_PAPAHR_DEC_338263": {
+    "subscribers": 4077,
+    "reviews": 13,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 51,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "ic-ua-rk_PAPAHR_DEC_556703": {
+    "subscribers": 532,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "learn-ai-python-machine-learning-data-science-big-data_5BFD29F51F549A40A21F": {
+    "subscribers": 3723,
+    "reviews": 15,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-02T06:27:00Z"
+    }
+  },
+  "python-for-excel-automation-master-data-processing-reporting_28403B046B6DFE1C7FFF": {
+    "subscribers": 3760,
+    "reviews": 12,
+    "rating": "3.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-02T06:27:00Z"
+    }
+  },
+  "python-programming-for-pcep-beginner-to-certified_26EBCB5221986E439C22": {
+    "subscribers": 3849,
+    "reviews": 23,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-02T06:27:00Z"
+    }
+  },
+  "complete-artificial-intelligence-and-python-developer-course_3DB0ABD7E0EDF3DBF69E": {
+    "subscribers": 6836,
+    "reviews": 51,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-02T06:27:00Z"
+    }
+  },
+  "python-automation-mastery-automate-boring-tasks-like-a-pro_CDEB7344D6073E10A74B": {
+    "subscribers": 9959,
+    "reviews": 32,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-02T06:27:00Z"
+    }
+  },
+  "master-python-for-data-science-machine-learning-automation_03382DCE1498F042F6D1": {
+    "subscribers": 9984,
+    "reviews": 74,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-02T06:27:00Z"
+    }
+  },
+  "advanced-instagram-marketing-blueprint-complete-guide_833537609AD48DF9FA88": {
+    "subscribers": 17592,
+    "reviews": 97,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 55,
+      "end": "2027-01-02T06:47:00Z"
+    }
+  },
+  "programming-bootcamp-with-web-and-application-development_240210CF19A60B4E8428": {
+    "subscribers": 15705,
+    "reviews": 131,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-02T06:47:00Z"
+    }
+  },
+  "python-django-full-stack-development-build-modern-web-app_A71DD972C6A053429CDC": {
+    "subscribers": 20189,
+    "reviews": 229,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-02T06:47:00Z"
+    }
+  },
+  "mastering-c-learn-building-games-application-softwares_04789E99E66F4B0A501E": {
+    "subscribers": 21811,
+    "reviews": 162,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-02T06:47:00Z"
+    }
+  },
+  "canva-social-media-masterclass-graphic-design-video-editing_54FF7BB58BF4770E5A3A": {
+    "subscribers": 21026,
+    "reviews": 262,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2027-01-02T06:47:00Z"
+    }
+  },
+  "corporate-management_4DD66BD2279A9E131191": {
+    "subscribers": 426,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "MTF INSTITUTE SCHOOL OF PROFESSIONAL EDUCATION",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "office-administration-management_49504C6E0ADCF2DB5DE1": {
+    "subscribers": 427,
+    "reviews": 1,
+    "rating": "4.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "MTF INSTITUTE SCHOOL OF PROFESSIONAL EDUCATION",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "certified-e-course-creation-masterclass-for-coaches_04B2F5012E308D77EC4C": {
+    "subscribers": 8895,
+    "reviews": 22,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T13:15:00Z"
+    }
+  },
+  "bestseller-udemy-course-creation-masterclass-unofficial_2B115973CC948E2B74DF": {
+    "subscribers": 8546,
+    "reviews": 15,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-02T13:14:00Z"
+    }
+  },
+  "marketing-analytics-for-beginners_EB4FF90A09BB8E717958": {
+    "subscribers": 9129,
+    "reviews": 47,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-02T13:13:00Z"
+    }
+  },
+  "google-analytics-4-fundamentals_A964DB0C996668F9417C": {
+    "subscribers": 8496,
+    "reviews": 31,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2027-01-02T13:12:00Z"
+    }
+  },
+  "digital-marketing-foundations-for-beginners_9EA9E2CE28315444D10A": {
+    "subscribers": 6849,
+    "reviews": 41,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "digital-marketing-mastery-20_39160E315B4E97833EC4": {
+    "subscribers": 6011,
+    "reviews": 15,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "senior-recruiter-ru_PAPAHR_DEC_266576": {
+    "subscribers": 3086,
+    "reviews": 8,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "hr-it-ua_PAPAHR_DEC_912114": {
+    "subscribers": 1470,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-02T08:05:00Z"
+    }
+  },
+  "regulatory-compliance-in-global-wealth-management_FEC250789664518AEAED": {
+    "subscribers": 320,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "MTF INSTITUTE SCHOOL OF PROFESSIONAL EDUCATION",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ai-for-customer-experience-voc-journeys-personalization_092EE7B999058F7FE9D5": {
+    "subscribers": 321,
+    "reviews": 1,
+    "rating": "3.0",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "MTF INSTITUTE SCHOOL OF PROFESSIONAL EDUCATION",
+    "campaign": null
+  },
+  "act-prep-maths_FREE100": {
+    "subscribers": 7020,
+    "reviews": 17,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Devaki subbalakshmi",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ab-620-microsoft-copilot-studio-power-automate-exam-prep_DECFREE01": {
+    "subscribers": 1629,
+    "reviews": 16,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "accredited-neuromarketing-consumer-psychology-masterclass_27D55F27440B8A9F51F7": {
+    "subscribers": 312,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": null
+  },
+  "sat-prep-maths_FREE100": {
+    "subscribers": 3206,
+    "reviews": 20,
+    "rating": "4.1",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Devaki subbalakshmi",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ux-design-fundamentals_3F36AD13E76603949625": {
+    "subscribers": 6402,
+    "reviews": 194,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Richard Tamunotonye",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-02T13:48:00Z"
+    }
+  },
+  "master-your-brain-to-achieve-your-desired-success_DEC2026FREE1": {
+    "subscribers": 84464,
+    "reviews": 637,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Dr. Vijender Goel, Susmita Dutta, Ash Akshay Goel",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-01-02T14:14:00Z"
+    }
+  },
+  "mastering-ai-agents-architecture-strategy_9A20C5AC0C1F0FC16AA1": {
+    "subscribers": 311,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "claude-certified-associate-foundations-ccao-f-exam-prep_DECFREE01": {
+    "subscribers": 5073,
+    "reviews": 246,
+    "rating": "4.7",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ab-100-microsoft-agentic-ai-business-solutions-architect-i_DECFREE03": {
+    "subscribers": 1770,
+    "reviews": 9,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "pl-500-microsoft-power-automate-rpa-developer-bootcamp_DECFREE03": {
+    "subscribers": 5911,
+    "reviews": 613,
+    "rating": "4.3",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "microsoft-power-automate-with-ai-builder_DECFREE02": {
+    "subscribers": 15704,
+    "reviews": 184,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "mastering-microsoft-copilot-studio-future-of-ai-agents_DECFREE03": {
+    "subscribers": 3046,
+    "reviews": 143,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "microsoft-power-automate-desktop-tutorials-for-beginners_DECFREE02": {
+    "subscribers": 18711,
+    "reviews": 2611,
+    "rating": "4.4",
+    "price": "$84.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "become-rpa-solution-architect-in-30-days_DECFREE03": {
+    "subscribers": 6896,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 89,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "learn-rpa-microsoft-power-automate-step-by-step_DECFREE03": {
+    "subscribers": 3973,
+    "reviews": 205,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "blue-prism-beginners-course-step-by-step_DECFREE02": {
+    "subscribers": 10550,
+    "reviews": 70,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 96,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "power-automate-desktop-course-intelligent-automation_DECFREE02": {
+    "subscribers": 11513,
+    "reviews": 384,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "microsoft-power-automate-desktop-course-zero-to-expert-2_DECFREE02": {
+    "subscribers": 14727,
+    "reviews": 303,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "pl-500-microsoft-power-automate-rpa-developer-certification_NOVFREE02": {
+    "subscribers": 1095,
+    "reviews": 5,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Happy Bots Future of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2026-12-26T04:16:00Z"
+    }
+  },
+  "become-master-in-uipath-world_455DD728BFA5B2E2C1CF": {
+    "subscribers": 3612,
+    "reviews": 31,
+    "rating": "4.6",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "forward-deployed-engineer-crash-course_C59810997DCC16CFA760": {
+    "subscribers": 993,
+    "reviews": 12,
+    "rating": "4.8",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
   }
 }
