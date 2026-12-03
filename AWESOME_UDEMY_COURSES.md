@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Harnessing AI and Machine Learning for Geospatial Analysis** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/harnessing-ai-and-machine-learning-for-geospatial-analysis/) |
-| 2 | **Programming for Scientific Research with Python and R** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/programming-for-scientific-research-with-python-and-r/) |
-| 3 | **R for Researchers: From Basics to Advanced Analysis** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/r-for-researchers-from-basics-to-advanced-analysis/) |
-| 4 | **Python for Scientific Research** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-for-scientific-research/) |
-| 5 | **Essentials for PyQGIS: Python for Geospatial Automation** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/essentials-for-pyqgis-python-for-geospatial-automation/) |
-| 6 | **Mastering Django: Build and Showcase Real-World Apps** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-django-build-and-showcase-real-world-apps/) |
-| 7 | **Essentials for ArcPy: Python for Geospatial Automation** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/essentials-for-arcpy-python-for-geospatial-automation/) |
-| 8 | **Python for GIS Automation and Geospatial Applications** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-for-gis-automation-and-geospatial-applications/) |
-| 9 | **Intentional Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/intentional-leadership/) |
-| 10 | **Geospatial AI: Deep Learning for Satellite Imagery** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/geospatial-ai-deep-learning-for-satellite-imagery/) |
-| 11 | **Workplace Stress Management Strategies** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-stress-management-strategies/) |
-| 12 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
-| 13 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
-| 14 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
-| 15 | **Microsoft Power Automate Desktop - Zero to Expert : Part 2** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-power-automate-desktop-zero-to-expert-part-2/) |
-| 16 | **RPA:Microsoft Power Automate Desktop:Intelligent Automation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/rpa-microsoft-power-automate-desktop-intelligent-automation/) |
-| 17 | **Advanced RPA - Microsoft Power Automate With AI Builder** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-rpa-microsoft-power-automate-with-ai-builder/) |
-| 18 | **Learn PL-500 Power Automate RPA Developer Associate** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-pl-500-power-automate-rpa-developer-associate/) |
-| 19 | **Blue Prism Foundation Course Step By Step** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/blue-prism-foundation-course-step-by-step/) |
-| 20 | **ChatGPT for Business Analysts** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-for-business-analysts/) |
-| 21 | **The Complete Claude Code Masterclass [2026]** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-claude-code-masterclass-2026/) |
-| 22 | **AB-620 : Microsoft Copilot Studio & Power Automate Exam Prep** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ab-620-microsoft-copilot-studio-power-automate-exam-prep/) |
-| 23 | **AB-100: Microsoft Agentic AI Business Solutions Architect** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ab-100-microsoft-agentic-ai-business-solutions-architect/) |
-| 24 | **Complete Guide to RPA Solution Architecture** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-guide-to-rpa-solution-architecture/) |
-| 25 | **Master Agile & Scrum Basics** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-agile-scrum-basics/) |
-| 26 | **Master Scrum Basics** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-scrum-basics/) |
-| 27 | **Professional Diploma in Agile and Scrum** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-agile-and-scrum/) |
-| 28 | **ChatGPT for Product Management** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-for-product-management/) |
-| 29 | **ChatGPT and Generative AI in Business, Management, Marketing** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-and-generative-ai-in-business-management-marketing/) |
-| 30 | **Agile Overview** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-overview/) |
-| 31 | **ChatGPT for Product Management & Innovation** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-for-product-management-innovation/) |
-| 32 | **Professional Certificate in Agile and SCRUM** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-certificate-in-agile-and-scrum/) |
-| 33 | **Agile Fundamentals Certification** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-fundamentals-certification/) |
-| 34 | **A-CSM (Advanced Certified Scrum Master)** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/a-csm-advanced-certified-scrum-master/) |
-| 35 | **Scrum Master Course** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/scrum-master-course/) |
-| 36 | **Product Owner Certification** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/product-owner-certification/) |
-| 37 | **Agile Trainer Certification** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-trainer-certification/) |
-| 38 | **Presentations with ChatGPT** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/presentations-with-chatgpt/) |
-| 39 | **PowerPoint Business Presentations with ChatGPT Generative AI** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/powerpoint-business-presentations-with-chatgpt-generative-ai/) |
-| 40 | **Presentation Expert: AI & GPT, Pitch Decks, Business Speech** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/presentation-expert-ai-gpt-pitch-decks-business-speech/) |
+| 1 | **Strategic Networking: Relationships That Reply, 330+ Tools** | `IT & Software` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-networking-relationships-that-reply-330-tools/) |
+| 2 | **Mentorship Training: Become a Skilled Trusted Mentor [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/mentorship-training-become-a-skilled-trusted-mentor-en/) |
+| 3 | **Leading with KPIs: Team Leadership, Performance 130+ Tools** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/leading-with-kpis-team-leadership-performance-130-tools/) |
+| 4 | **Coaching Business: Brand, Marketing, Clients, 460 Tools** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/coaching-business-brand-marketing-clients-460-tools/) |
+| 5 | **Ethically Hack Human Mind: Social Engineering Fundamentals** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ethically-hack-human-mind-social-engineering-fundamentals/) |
+| 6 | **Designing Candidate Experience for Better Recruitment [EN]** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/designing-candidate-experience-for-better-recruitment-en/) |
+| 7 | **Target Operating Model: Structure, Process, KPIs, 370+ Tools** | `Development` | ⭐ 3.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/target-operating-model-structure-process-kpis-370-tools/) |
+| 8 | **AI HR agents: no-code HR automation on ChatGPT and more [EN]** | `Development` | ⭐ 3.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-hr-agents-no-code-hr-automation-on-chatgpt-and-more-en/) |
+| 9 | **VP of Sales Course: Sales Director, Pipeline, 50+ Tools** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/vp-of-sales-course-sales-director-pipeline-50-tools/) |
+| 10 | **Learn AI Python Machine Learning Data Science Big Data** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-ai-python-machine-learning-data-science-big-data/) |
+| 11 | **Python for Excel Automation Master Data Processing Reporting** | `Development` | ⭐ 3.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-for-excel-automation-master-data-processing-reporting/) |
+| 12 | **Python Programming for PCEP Beginner to Certified** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-programming-for-pcep-beginner-to-certified/) |
+| 13 | **Complete Artificial Intelligence and Python Developer Course** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-artificial-intelligence-and-python-developer-course/) |
+| 14 | **Python Automation Mastery Automate Boring Tasks Like a Pro** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-automation-mastery-automate-boring-tasks-like-a-pro/) |
+| 15 | **Master Python for Data Science, Machine Learning, Automation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-python-for-data-science-machine-learning-automation/) |
+| 16 | **Advanced Instagram Marketing Blueprint Complete Guide** | `Business` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-instagram-marketing-blueprint-complete-guide/) |
+| 17 | **Programming Bootcamp with Python, JavaScript, C++, PHP MySql** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/programming-bootcamp-with-python-javascript-c-php-mysql/) |
+| 18 | **Python Django Full Stack Development: Build Modern Web App** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-django-full-stack-development-build-modern-web-app/) |
+| 19 | **Mastering C# Learn Building Games, Application, Softwares** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-c-learn-building-games-application-softwares/) |
+| 20 | **Canva Social Media Masterclass Graphic Design Video Editing** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/canva-social-media-masterclass-graphic-design-video-editing/) |
+| 21 | **Certified E-Course Creation Masterclass for Coaches** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-e-course-creation-masterclass-for-coaches/) |
+| 22 | **Bestseller Udemy Course Creation  Masterclass (Unofficial)** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/bestseller-udemy-course-creation-masterclass-unofficial/) |
+| 23 | **Marketing Analytics for Beginners** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/marketing-analytics-for-beginners/) |
+| 24 | **Google Analytics 4 Fundamentals** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-analytics-4-fundamentals/) |
+| 25 | **Recruitment Agency Sales: Win Clients, Fill Roles 480+ Tools** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitment-agency-sales-win-clients-fill-roles-480-tools/) |
+| 26 | **Remote Project Management: Plans That Travel, 300+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/remote-project-management-plans-that-travel-300-tools/) |
+| 27 | **UX Research Fundamentals: Unveiling User Insights** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ux-research-fundamentals-unveiling-user-insights/) |
+| 28 | **Control Your Subconscious Mind: Neuroscience Hidden Secrets** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/control-your-subconscious-mind-neuroscience-hidden-secrets/) |
+| 29 | **AB-100: Microsoft Agentic AI Business Solutions Architect** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ab-100-microsoft-agentic-ai-business-solutions-architect/) |
+| 30 | **Learn PL-500 Power Automate RPA Developer Associate** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-pl-500-power-automate-rpa-developer-associate/) |
+| 31 | **Advanced RPA - Microsoft Power Automate With AI Builder** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-rpa-microsoft-power-automate-with-ai-builder/) |
+| 32 | **Microsoft Copilot Studio : Future of AI Agents [2026]** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-copilot-studio-future-of-ai-agents-2026/) |
+| 33 | **Become RPA Master in Microsoft Power Automate Desktop** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-rpa-master-in-microsoft-power-automate-desktop/) |
+| 34 | **Complete Guide to RPA Solution Architecture** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-guide-to-rpa-solution-architecture/) |
+| 35 | **Become Master in Microsoft Power Automate for Cloud** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-master-in-microsoft-power-automate-for-cloud/) |
+| 36 | **Blue Prism Foundation Course Step By Step** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/blue-prism-foundation-course-step-by-step/) |
+| 37 | **RPA:Microsoft Power Automate Desktop:Intelligent Automation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/rpa-microsoft-power-automate-desktop-intelligent-automation/) |
+| 38 | **Microsoft Power Automate Desktop - Zero to Expert : Part 2** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-power-automate-desktop-zero-to-expert-part-2/) |
+| 39 | **PL-500 Microsoft Power Automate RPA Developer certification** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/pl-500-microsoft-power-automate-rpa-developer-certification/) |
+| 40 | **Strategic Partnerships and Collaborations** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-partnerships-and-collaborations/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
