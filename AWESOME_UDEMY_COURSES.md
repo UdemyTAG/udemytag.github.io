@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Ethically Hack the Planet Part 3** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/ethically-hack-the-planet-part-3/) |
-| 2 | **Master JavaScript, HTML, and CSS with 30 Projects in 30 Days** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-javascript-html-and-css-with-30-projects-in-30-days/) |
-| 3 | **20 Web Projects build 20 HTML, CSS and JavaScript projects** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/20-web-projects-build-20-html-css-and-javascript-projects/) |
-| 4 | **Build 20 JavaScript Projects in 20 Day with HTML, CSS  & JS** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-20-javascript-projects-in-20-day-with-html-css-js/) |
-| 5 | **JavaScript 20 Projects In 20 Days HTML, CSS & JavaScript** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/javascript-20-projects-in-20-days-html-css-javascript/) |
-| 6 | **Build a Quiz App with Java on Android Studio Beginner Course** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-a-quiz-app-with-java-on-android-studio-beginner-course/) |
-| 7 | **JavaScript 10 Projects in 10 Days Course for Beginners** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/javascript-10-projects-in-10-days-course-for-beginners/) |
-| 8 | **Master Android by Building 3 Applications in Kotlin Language** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-android-by-building-3-applications-in-kotlin-language/) |
-| 9 | **Android Course Build 3 Applications from Scratch with Java** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/android-course-build-3-applications-from-scratch-with-java/) |
-| 10 | **Hands-On JavaScript, Crafting 10 Projects from Scratch** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/hands-on-javascript-crafting-10-projects-from-scratch/) |
-| 11 | **Learn JavaScript by Creating 10 Practical Projects** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-javascript-by-creating-10-practical-projects/) |
-| 12 | **Master Android Application Build 3 Applications from Scratch** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-android-application-build-3-applications-from-scratch/) |
-| 13 | **Android App's Development Masterclass - Build 2 Apps - Java** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/android-app-s-development-masterclass-build-2-apps-java/) |
-| 14 | **Retail Management 101** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/retail-management-101/) |
-| 15 | **Certification in Global Human Resources Professional** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/certification-in-global-human-resources-professional/) |
-| 16 | **Vision Board Blueprint: Unlock the Law of Attraction** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/vision-board-blueprint-unlock-the-law-of-attraction/) |
-| 17 | **Exploring Navisworks: BIM Tutorials from Basics to Advanced** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/exploring-navisworks-bim-tutorials-from-basics-to-advanced/) |
-| 18 | **Mastering SOLIDWORKS (2024-25): A Complete Course** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-solidworks-2024-25-a-complete-course/) |
-| 19 | **3D Modeling with Fusion 360 (Tutorial Videos)** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/3d-modeling-with-fusion-360-tutorial-videos/) |
-| 20 | **AutoCAD Electrical 2024: A Tutorial Series** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/autocad-electrical-2024-a-tutorial-series/) |
-| 21 | **Complete Course in AutoCAD Electrical 2022** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-course-in-autocad-electrical-2022/) |
-| 22 | **Creating Smart P&IDs using Plant 3D** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/creating-smart-p-ids-using-plant-3d/) |
-| 23 | **AutoCAD Electrical 2026: Tutorials, Exercises, and Projects** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/autocad-electrical-2026-tutorials-exercises-and-projects/) |
-| 24 | **Autodesk Inventor: A Complete Step-by-Step Tutorial Guide** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/autodesk-inventor-a-complete-step-by-step-tutorial-guide/) |
-| 25 | **Language Learning with AI: Your Personal Language Partner** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/language-learning-with-ai-your-personal-language-partner/) |
-| 26 | **PL-500 Microsoft Power Automate RPA Developer certification** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/pl-500-microsoft-power-automate-rpa-developer-certification/) |
-| 27 | **AB-100: Microsoft Agentic AI Business Solutions Architect** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ab-100-microsoft-agentic-ai-business-solutions-architect/) |
-| 28 | **Learn PL-500 Power Automate RPA Developer Associate** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-pl-500-power-automate-rpa-developer-associate/) |
-| 29 | **Advanced RPA - Microsoft Power Automate With AI Builder** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-rpa-microsoft-power-automate-with-ai-builder/) |
-| 30 | **Microsoft Copilot Studio : Future of AI Agents [2026]** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-copilot-studio-future-of-ai-agents-2026/) |
-| 31 | **Become RPA Master in Microsoft Power Automate Desktop** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-rpa-master-in-microsoft-power-automate-desktop/) |
-| 32 | **Complete Guide to RPA Solution Architecture** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-guide-to-rpa-solution-architecture/) |
-| 33 | **Become Master in Microsoft Power Automate for Cloud** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-master-in-microsoft-power-automate-for-cloud/) |
-| 34 | **Blue Prism Foundation Course Step By Step** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/blue-prism-foundation-course-step-by-step/) |
-| 35 | **Microsoft Power Automate Desktop - Zero to Expert : Part 2** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-power-automate-desktop-zero-to-expert-part-2/) |
-| 36 | **Windows Command Mastery for Ethical Hackers** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/windows-command-mastery-for-ethical-hackers/) |
-| 37 | **Mastering Kali Linux for Ethical Hackers** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-kali-linux-for-ethical-hackers/) |
-| 38 | **Ethically Hack the Planet Part 4** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/ethically-hack-the-planet-part-4/) |
-| 39 | **Ethically Hack the Planet Part 2** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ethically-hack-the-planet-part-2/) |
-| 40 | **Ethically Hack the Planet Part 1** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/ethically-hack-the-planet-part-1/) |
+| 1 | **Mastering LLM Evaluation: Build Reliable Scalable AI Systems** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-llm-evaluation-build-reliable-scalable-ai-systems/) |
+| 2 | **Data Engineer Foundations: Build Modern Data Systems** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-engineer-foundations-build-modern-data-systems/) |
+| 3 | **Machine Learning & AI Foundations Course** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/machine-learning-ai-foundations-course/) |
+| 4 | **Deep Learning Specialization: Advanced AI, Hands on Lab** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/deep-learning-specialization-advanced-ai-hands-on-lab/) |
+| 5 | **Generative AI & LLMs Foundations: From Basics to Application** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/generative-ai-llms-foundations-from-basics-to-application/) |
+| 6 | **Data Science & AI Mastery: 100 Days to Career Success** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-science-ai-mastery-100-days-to-career-success/) |
+| 7 | **The Startup Founder’s Roadmap: From Zero to Market** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-startup-founder-s-roadmap-from-zero-to-market/) |
+| 8 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
+| 9 | **Data Science & AI Mastery: From Basics to Deployment** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-science-ai-mastery-from-basics-to-deployment/) |
+| 10 | **School of AI Certified Cloud Practitioner (Foundational)** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-cloud-practitioner-foundational/) |
+| 11 | **AI-Powered Microservices with Vibe Coding & Software 3.0** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-powered-microservices-with-vibe-coding-software-3-0/) |
+| 12 | **Certified Generative AI Architect with Knowledge Graphs** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-generative-ai-architect-with-knowledge-graphs/) |
+| 13 | **Agentic AI: Building the Next Generation of Smart Agents** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/agentic-ai-building-the-next-generation-of-smart-agents/) |
+| 14 | **Mastering AI on AWS: Training AWS Certified AI-Practitioner** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-ai-on-aws-training-aws-certified-ai-practitioner/) |
+| 15 | **Mastering Context Design for Intelligent AI Agents** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-context-design-for-intelligent-ai-agents/) |
+| 16 | **7 Days of Hands-On AI Development Bootcamp and Certification** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/7-days-of-hands-on-ai-development-bootcamp-and-certification/) |
+| 17 | **AI Agents for Everyone & AI Bootcamp with 100 Hands-on Labs** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-agents-for-everyone-ai-bootcamp-with-100-hands-on-labs/) |
+| 18 | **Rust Programming Bootcamp - 100 Projects in 100 Days** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/rust-programming-bootcamp-100-projects-in-100-days/) |
+| 19 | **Python Mastery: 100 Days, 100 Projects** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-mastery-100-days-100-projects/) |
+| 20 | **Create, Publish & Monetize GPTs on ChatGPT** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/create-publish-monetize-gpts-on-chatgpt/) |
+| 21 | **Mastering DeepScaleR: Build & Deploy AI Models with Ollama** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-deepscaler-build-deploy-ai-models-with-ollama/) |
+| 22 | **Full-Stack AI with Ollama: Llama, Deepseek, Mistral, QwQ** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/full-stack-ai-with-ollama-llama-deepseek-mistral-qwq/) |
+| 23 | **Mastering AI Agents Bootcamp: Build Smart Chatbots & Tools** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-ai-agents-bootcamp-build-smart-chatbots-tools/) |
+| 24 | **AI & Quantum Computing Mastery: From Zero to Expert Bootcamp** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-quantum-computing-mastery-from-zero-to-expert-bootcamp/) |
+| 25 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
+| 26 | **From Recipe to Chef: Become an LLM Engineer 100+ Projects** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/from-recipe-to-chef-become-an-llm-engineer-100-projects/) |
+| 27 | **SoAI-Certified Professional: AI Infrastructure (NCP-AII)** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/soai-certified-professional-ai-infrastructure-ncp-aii/) |
+| 28 | **Generative AI for Business Leaders and Executives** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/generative-ai-for-business-leaders-and-executives/) |
+| 29 | **PHP with MySQL: Build 5 PHP and MySQL Projects** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-with-mysql-build-5-php-and-mysql-projects/) |
+| 30 | **AI HR Artificial Intelligence ChatGPT Human Resources [EN]** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-hr-artificial-intelligence-chatgpt-human-resources-en/) |
+| 31 | **Succession Planning & Talent Pools in Human Resources [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/succession-planning-talent-pools-in-human-resources-en/) |
+| 32 | **Sourcer-Recruiter Course: AI Boolean Search, ATS, 260+ Tools** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/sourcer-recruiter-course-ai-boolean-search-ats-260-tools/) |
+| 33 | **HR Audit: Find What's Broken, 729-Point Checklist, 350 Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-audit-find-what-s-broken-729-point-checklist-350-tools/) |
+| 34 | **Brand Architecture: Why Every Unit Wants a Logo, 420+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/brand-architecture-why-every-unit-wants-a-logo-420-tools/) |
+| 35 | **Defense Tech Recruiting: Security Clearance, ITAR, 90+ Tools** | `Design` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/defense-tech-recruiting-security-clearance-itar-90-tools/) |
+| 36 | **Go-to-Market Strategy: Product Marketing and Revenue** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/go-to-market-strategy-product-marketing-and-revenue/) |
+| 37 | **Business Continuity Management: ISO 22301, BIA, 150+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/business-continuity-management-iso-22301-bia-150-tools/) |
+| 38 | **Project Prioritization and Resource Management [EN]** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-prioritization-and-resource-management-en/) |
+| 39 | **Cost Leadership: Run Lean Without Panic Cuts, 390+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/cost-leadership-run-lean-without-panic-cuts-390-tools/) |
+| 40 | **PDP Master: 70-20-10 Development Plans That Work, 320+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/pdp-master-70-20-10-development-plans-that-work-320-tools/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*

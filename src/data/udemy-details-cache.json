@@ -42249,5 +42249,738 @@
       "rem": null,
       "end": "2026-12-04T08:00:00Z"
     }
+  },
+  "certified-data-analyst-foundations-course_DECFREE02": {
+    "subscribers": 19503,
+    "reviews": 673,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": null
+  },
+  "mastering-llm-evaluation-build-reliable-scalable-ai-systems_DECFREE02": {
+    "subscribers": 13442,
+    "reviews": 69,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified-data-engineering-foundation-course_DECFREE02": {
+    "subscribers": 14954,
+    "reviews": 275,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "machine-learning-ai-foundations-course_DECFREE02": {
+    "subscribers": 17147,
+    "reviews": 224,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "deep-learning-specialization-advanced-ai-architectures_DECFREE02": {
+    "subscribers": 16918,
+    "reviews": 159,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "generative-ai-llms-foundations-from-basics-to-application_DECFREE02": {
+    "subscribers": 11789,
+    "reviews": 70,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "data-science-ai-mastery-100-days-to-career-success_DECFREE02": {
+    "subscribers": 12249,
+    "reviews": 45,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "startup-founders-roadmap-from-zero-to-market_DECFREE02": {
+    "subscribers": 11437,
+    "reviews": 67,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-in-60-minutes_DECFREE02": {
+    "subscribers": 9494,
+    "reviews": 119,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "data-science-ai-mastery-from-basics-to-deployment_DECFREE01": {
+    "subscribers": 12241,
+    "reviews": 121,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "school-of-ai-certified-cloud-practitioner-foundational_DECFREE02": {
+    "subscribers": 11700,
+    "reviews": 94,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai_powered_microservices_with_vibe_coding_DECFREE02": {
+    "subscribers": 22670,
+    "reviews": 186,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified_generative_ai_architect_with_knowledge_graphs_DECFREE02": {
+    "subscribers": 19881,
+    "reviews": 107,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "agentic-ai-building-the-next-generation-of-smart-agents_DECFREE02": {
+    "subscribers": 12275,
+    "reviews": 71,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-ai-on-aws-training-aws-certified-ai-practitioner_DECFREE02": {
+    "subscribers": 49267,
+    "reviews": 861,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-context-design-for-intelligent-ai-agents_DECFREE02": {
+    "subscribers": 24953,
+    "reviews": 220,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "7-days-of-hands-on-ai-development-bootcamp_DECFREE02": {
+    "subscribers": 44045,
+    "reviews": 436,
+    "rating": "4.6",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "School of AI, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-agents-for-everyone-and-artificial-intelligence-bootcamp_DECFREE02": {
+    "subscribers": 43811,
+    "reviews": 670,
+    "rating": "4.3",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "School of AI, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "rust-programming-bootcamp_DECFREE02": {
+    "subscribers": 26658,
+    "reviews": 144,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "python-mastery-100-days-100-projects_DECFREE02": {
+    "subscribers": 38641,
+    "reviews": 539,
+    "rating": "4.5",
+    "price": "$79.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "custom-chatgpt-publishing-ai-bootcamp-masterclass_DECFREE02": {
+    "subscribers": 34284,
+    "reviews": 237,
+    "rating": "4.5",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-deepscaler-build-deploy-ai-models-with-ollama_DECFREE02": {
+    "subscribers": 22920,
+    "reviews": 113,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "full-stack-ai-with-ollama-llama-deepseek-mistral-phi_DECFREE02": {
+    "subscribers": 31639,
+    "reviews": 266,
+    "rating": "4.6",
+    "price": "$22.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-ai-agents-bootcamp-build-smart-chatbots-tools_DECFREE02": {
+    "subscribers": 37801,
+    "reviews": 1606,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-quantum-computing-mastery-from-zero-to-expert-bootcamp_DECFREE01": {
+    "subscribers": 30529,
+    "reviews": 263,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "quantum-computing-kitchen_DECFREE02": {
+    "subscribers": 14665,
+    "reviews": 51,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "llm-engineer_DECFREE02": {
+    "subscribers": 22458,
+    "reviews": 88,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ncp-aii-nvidia-certified-professional-ai-infrastructure_DECFREE02": {
+    "subscribers": 10745,
+    "reviews": 123,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 90,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "nmap-mastery-ultimate-guide-to-network-scanning_DB1688CE80A70139A880": {
+    "subscribers": 32147,
+    "reviews": 520,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "the-ultimate-python-developer-course-learn-step-by-step_86B8330844D77CA5A1F8": {
+    "subscribers": 8701,
+    "reviews": 55,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "generative-ai-for-business-leaders-and-executives_DECFREE02": {
+    "subscribers": 12832,
+    "reviews": 105,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "tensorflow-course-basic-to-advanced-neural-network-beyond_59C1D53FCDE18E22D2F7": {
+    "subscribers": 9556,
+    "reviews": 29,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "low-level-design-opp-solid-principles-and-design-patterns_1F234D1346FB6037EF57": {
+    "subscribers": 110,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "MK Code Club",
+    "campaign": null
+  },
+  "machine-learning-python-data-science-for-business-and-ai_24CF70E6238CAA5F7133": {
+    "subscribers": 10369,
+    "reviews": 59,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "the-complete-bootstrap-5-course-modern-layouts-made-easy_D5D2878E9B1099D0D038": {
+    "subscribers": 6871,
+    "reviews": 15,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "php-with-mysql-2022-build-5-php-and-mysql-projects_PHPWITHMYSQL84": {
+    "subscribers": 49548,
+    "reviews": 281,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-04T07:43:00Z"
+    }
+  },
+  "master-java-python-c-c-all-in-one-programming-course_930742CDEFFE8F7C89D5": {
+    "subscribers": 29033,
+    "reviews": 341,
+    "rating": "4.0",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Knowledge Nest",
+    "campaign": null
+  },
+  "ai-art-generation_92D6680E0D78FAF9C47D": {
+    "subscribers": 28223,
+    "reviews": 195,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Riad Almadani • 70,000+ Students",
+    "campaign": null
+  },
+  "python-mastery-the-complete-web-programming-course_9BFC53E82ABD23CEF6C9": {
+    "subscribers": 27525,
+    "reviews": 284,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Knowledge Nest",
+    "campaign": null
+  },
+  "php-bootcamp-the-complete-programming-course-with-mysql_C074B597D8500545E4A4": {
+    "subscribers": 20909,
+    "reviews": 120,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Knowledge Nest",
+    "campaign": null
+  },
+  "ai-hr-become-master-of-ai-in-hr-world-learn-100-ai-tools_PAPAHR_DEC_254520": {
+    "subscribers": 19239,
+    "reviews": 479,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "succession-planning-talent-pools-in-human-resources_PAPAHR_DEC_060988": {
+    "subscribers": 3664,
+    "reviews": 54,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "sourcer-recruiter-ai-boolean-search-talent-sourcing-en_PAPAHR_DEC_087528": {
+    "subscribers": 2728,
+    "reviews": 33,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "hr-audit-guide-and-checklist-with-729-point-xlsx-en_PAPAHR_DEC_633797": {
+    "subscribers": 814,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "hrbp-claude-ru_PAPAHR_DEC_984012": {
+    "subscribers": 297,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "defense-tech-recruiting-security-clearance-itar-veterans_PAPAHR_DEC_721132": {
+    "subscribers": 300,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "chief-sales-officer-b2b-b2c_PAPAHR_DEC_946264": {
+    "subscribers": 3238,
+    "reviews": 7,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "business-continuity-management-iso-22301-bcp-program_PAPAHR_DEC_925124": {
+    "subscribers": 303,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "performance-review_PAPAHR_DEC_591138": {
+    "subscribers": 3042,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "ai-coaching-for-managers-personalized-coaching-with-ai_PAPAHR_DEC_204378": {
+    "subscribers": 201,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "claude-ai-cb-total-rewards-hr-ru_PAPAHR_DEC_265546": {
+    "subscribers": 527,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "pdp-master-70-20-10-employee-development-plan-en_PAPAHR_DEC_656197": {
+    "subscribers": 709,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "selling-into-finance-companies-banks-insurers-190-tools_PAPAHR_DEC_927902": {
+    "subscribers": 200,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "learn-html-certification-course-for-beginners_HTMLDEC26": {
+    "subscribers": 2629,
+    "reviews": 32,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Creative Online School",
+    "campaign": null
+  },
+  "mongodb-ai-masterclass-build-intelligent-apps-vector-search-llms_AIDEC26": {
+    "subscribers": 4005,
+    "reviews": 7,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Creative Online School",
+    "campaign": null
+  },
+  "international-culture-ru_PAPAHR_DEC_723109": {
+    "subscribers": 3168,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "employee-bonus-system_PAPAHR_DEC_724448": {
+    "subscribers": 3110,
+    "reviews": 6,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "caio-academy-chief-ai-officer-implementation-strategy-en_PAPAHR_DEC_724705": {
+    "subscribers": 655,
+    "reviews": 2,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "headhunting-and-executive-search-for-recruiters_PAPAHR_DEC_229183": {
+    "subscribers": 7034,
+    "reviews": 48,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "okr-for-hr-and-leaders_PAPAHR_DEC_404405": {
+    "subscribers": 3093,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "impostor-syndrome-build-confidence-market-value-en_PAPAHR_DEC_061686": {
+    "subscribers": 399,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
   }
 }
