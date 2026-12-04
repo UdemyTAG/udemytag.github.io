@@ -42982,5 +42982,124 @@
     "isFree": false,
     "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
     "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree04": {
+    "subscribers": 6322,
+    "reviews": 79,
+    "rating": "4.3",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree04": {
+    "subscribers": 3634,
+    "reviews": 32,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "pl-500-microsoft-power-automate-rpa-developer-certification_DECFREE02": {
+    "subscribers": 1191,
+    "reviews": 5,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Happy Bots Future of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "healthy-living-simple-daily-habits-for-a-healthier-life_GIFT4U1": {
+    "subscribers": 99,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "LifeWise Academy",
+    "campaign": null
+  },
+  "psql-fundamentals_374C529342076C9C9198": {
+    "subscribers": 110,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Martijn Vissers",
+    "campaign": null
+  },
+  "marriage-compatibility-choosing-the-right-life-partner_GIFT4U1": {
+    "subscribers": 401,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "LifeWise Academy",
+    "campaign": null
+  },
+  "omnichannel-sales-service-management_E5020B4D77DC5C404676": {
+    "subscribers": 5198,
+    "reviews": 12,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2026-12-31T16:41:00Z"
+    }
+  },
+  "consonants-for-advanced-chinese-learners-of-american-english_REALDISCDEC26": {
+    "subscribers": 12131,
+    "reviews": 28,
+    "rating": "4.7",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Sheila Lebedenko",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-04T19:44:00Z"
+    }
+  },
+  "love-after-baby_92EA8A5CBD9A51D82E3A": {
+    "subscribers": 2783,
+    "reviews": 4,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2026-12-31T16:38:00Z"
+    }
+  },
+  "ai-for-image-video-and-music-creation_24557332542E13570191": {
+    "subscribers": 7608,
+    "reviews": 48,
+    "rating": "3.7",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2026-12-31T16:43:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF49E69": {
+    "subscribers": 9223,
+    "reviews": 195,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
   }
 }
