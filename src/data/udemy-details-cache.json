@@ -41579,5 +41579,675 @@
     "isFree": false,
     "instructors": "Learning Technologies [120000+ Students Globally]",
     "campaign": null
+  },
+  "windows-command-mastery-for-ethical-hackers_8FEB378D313E38B0A572": {
+    "subscribers": 56027,
+    "reviews": 1148,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "mastering-kali-linux-for-ethical-hackers_D3DC47E58B8AC6263AAB": {
+    "subscribers": 69054,
+    "reviews": 1006,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ethically-hack-the-planet-part-4_AB2C07EA01F015E7F400": {
+    "subscribers": 54589,
+    "reviews": 208,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ethically-hack-the-planet-part-3_9D92DB30CC2C6416584E": {
+    "subscribers": 55196,
+    "reviews": 278,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2027-01-03T08:18:00Z"
+    }
+  },
+  "ethically-hack-the-planet-part-2_113F6EF7B463FB4BA55E": {
+    "subscribers": 56737,
+    "reviews": 294,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ethically-hack-the-planet-part-1_95FD76EB06688B785E0F": {
+    "subscribers": 68204,
+    "reviews": 772,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "html-the-complete-guide-to-html-zero-to-hero_7640B310D9DD5C9B9EBA": {
+    "subscribers": 35722,
+    "reviews": 868,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "javascript-programming-course-build-100-projects-in-100-days_CC6B4DD1202E0097C612": {
+    "subscribers": 4885,
+    "reviews": 26,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "javascript-30-projects-in-30-days-course-for-beginners_83DF10C79EE763764CA2": {
+    "subscribers": 48402,
+    "reviews": 542,
+    "rating": "4.1",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-03T11:05:00Z"
+    }
+  },
+  "30-html-css-javascript-projects-a-beginners-guide-to-js_E5CA5B07CFAF31AB5F5B": {
+    "subscribers": 56380,
+    "reviews": 683,
+    "rating": "4.6",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "boost-your-portfolio-with-20-html-css-javascript-projects_2AD648C9D6EC224701C9": {
+    "subscribers": 60784,
+    "reviews": 511,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-03T11:04:00Z"
+    }
+  },
+  "20-web-projects-with-html-css-and-javascript-master-js_09904E166F7CBCA14FD8": {
+    "subscribers": 56320,
+    "reviews": 370,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-03T11:03:00Z"
+    }
+  },
+  "javascript-20-projects-in-20-days-html-css-javascript_43170286331DEF92259E": {
+    "subscribers": 53223,
+    "reviews": 398,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-03T11:02:00Z"
+    }
+  },
+  "build-a-quiz-app-with-java-on-android-studio-beginner-course_9945CA484C678159CCC5": {
+    "subscribers": 38637,
+    "reviews": 73,
+    "rating": "4.0",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-03T11:02:00Z"
+    }
+  },
+  "javascript-projects-course-build-20-projects-in-20-days_B6526A2CECB0E5733B12": {
+    "subscribers": 60732,
+    "reviews": 408,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "javascript-10-projects-in-10-days-course-for-beginners_4BD219F25ABFFEA0840C": {
+    "subscribers": 60229,
+    "reviews": 416,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 67,
+      "end": "2027-01-03T11:01:00Z"
+    }
+  },
+  "master-android-by-building-3-applications-in-kotlin-language_93E48F79BA54CFE89D9F": {
+    "subscribers": 48874,
+    "reviews": 101,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-03T10:59:00Z"
+    }
+  },
+  "android-course-build-3-applications-from-scratch-with-java_D5DD9EFC2B918D18A8CE": {
+    "subscribers": 53051,
+    "reviews": 147,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-03T10:59:00Z"
+    }
+  },
+  "mastering-javascript-by-building-10-projects-from-scratch_FA716CA7CB43D9D8BBCB": {
+    "subscribers": 63381,
+    "reviews": 343,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-03T10:58:00Z"
+    }
+  },
+  "learn-javascript-by-creating-10-practical-projects_9EAF21825DBC55F65EE9": {
+    "subscribers": 64263,
+    "reviews": 424,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 10,
+      "end": "2027-01-03T10:58:00Z"
+    }
+  },
+  "master-android-application-build-3-applications-from-scratch_106A9F36F64557F61B26": {
+    "subscribers": 57542,
+    "reviews": 118,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2027-01-03T10:57:00Z"
+    }
+  },
+  "android-apps-development-masterclass-build-2-apps-java_22A05EA5FBD2690D948D": {
+    "subscribers": 73168,
+    "reviews": 274,
+    "rating": "4.7",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Vijay Kumar",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-03T10:56:00Z"
+    }
+  },
+  "mental-health-first-aid_B64F9FFBD88320810A82": {
+    "subscribers": 2954,
+    "reviews": 260,
+    "rating": "4.0",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "Edutainment UK",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "retail-management-101_2448E2B6A9D6AD0824CD": {
+    "subscribers": 7761,
+    "reviews": 61,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Academy of Genius Graduates",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-03T11:32:00Z"
+    }
+  },
+  "global-human-resource_4C842A434651A4D42668": {
+    "subscribers": 7734,
+    "reviews": 150,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Academy of Genius Graduates",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-03T11:33:00Z"
+    }
+  },
+  "google-sheets-beginners-guide-2025-learn-fast-easy_65BE4FDB3C2A62E9070F": {
+    "subscribers": 10979,
+    "reviews": 116,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Amadur Rahman, Academy of Genius Graduates",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "vision-board-blueprint-unlock-the-law-of-attraction_0B6FAB877BEAFAEFFC4D": {
+    "subscribers": 6117,
+    "reviews": 24,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Academy of Genius Graduates",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-03T11:34:00Z"
+    }
+  },
+  "exploring-navisworks-bim-tutorials-from-basics-to-advanced_NAV_BIM_DEC": {
+    "subscribers": 8796,
+    "reviews": 82,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-03T11:45:00Z"
+    }
+  },
+  "solidworks-mastery-bike-parts-assembly-and-drafting_SOLID_BIKE_DEC": {
+    "subscribers": 12850,
+    "reviews": 197,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-03T11:45:00Z"
+    }
+  },
+  "3d-modeling-with-fusion-360tutorial-videos_FUSION360_DEC": {
+    "subscribers": 10256,
+    "reviews": 51,
+    "rating": "4.2",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-03T11:44:00Z"
+    }
+  },
+  "autocad-electrical-2024-a-tutorial-series_ACADE24_DEC": {
+    "subscribers": 19188,
+    "reviews": 577,
+    "rating": "4.4",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-03T11:43:00Z"
+    }
+  },
+  "complete-course-in-autocad-electrical-2022_ACADE22_DEC": {
+    "subscribers": 23694,
+    "reviews": 559,
+    "rating": "4.1",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-03T11:42:00Z"
+    }
+  },
+  "creating-smart-pids-using-plant-3d_PID_DEC": {
+    "subscribers": 10509,
+    "reviews": 163,
+    "rating": "4.1",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-03T11:42:00Z"
+    }
+  },
+  "autocad-electrical-2026-tutorials-exercises-and-projects_ACADE26_DEC": {
+    "subscribers": 5099,
+    "reviews": 192,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-03T11:41:00Z"
+    }
+  },
+  "autocad-2020-for-designers-a-problem-solving-approach_ACAD_FULL": {
+    "subscribers": 185895,
+    "reviews": 5698,
+    "rating": "4.5",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "autodesk-inventor-a-complete-step-by-step-tutorial-guide_INV_12_DEC": {
+    "subscribers": 7288,
+    "reviews": 49,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-03T11:40:00Z"
+    }
+  },
+  "solid-edge-2026-3d-cad-with-tutorials-exercises-projects_SEDGE_26_DEC": {
+    "subscribers": 744,
+    "reviews": 7,
+    "rating": "4.3",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "CADCIM Technologies",
+    "campaign": null
+  },
+  "sap-abap-on-hana-j_ABAPHANA": {
+    "subscribers": 10794,
+    "reviews": 529,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ZK Tutorials",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "creo-parametric-12-3d-cad-tutorials-exercises-projects_CREO_12_DEC": {
+    "subscribers": 400,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101195CF49E67": {
+    "subscribers": 9218,
+    "reviews": 194,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "flipkart-review-sentiment-analysis-spam-comments-detection_5B5386EC7EBA890B51EF": {
+    "subscribers": 5750,
+    "reviews": 18,
+    "rating": "4.0",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "whatsapp-chat-sentiment-analysis-using-machine-learning_C945F1ABDD7B5A1FFB85": {
+    "subscribers": 7328,
+    "reviews": 53,
+    "rating": "3.9",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "windows-server-2016-with-powershell-working-with-pipeline-2_E02FD236F478FF9F2A3F": {
+    "subscribers": 7360,
+    "reviews": 12,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Vitalii Shumylo",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "agentic-architecture-ai-agent-design-patterns-in-python_2C5954BE30291ABFA999": {
+    "subscribers": 214,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Laurentiu Raducu",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "claude-architecture-for-the-enterprise_18AE91757DAC00F00B54": {
+    "subscribers": 170,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Laurentiu Raducu",
+    "campaign": null
+  },
+  "language-learning-with-ai-your-personal-language-partner_7C4F6D6B954252163CBB": {
+    "subscribers": 246,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Laurentiu Raducu",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-03T14:10:00Z"
+    }
+  },
+  "scrum-certification_031226_FREE": {
+    "subscribers": 321114,
+    "reviews": 45151,
+    "rating": "4.5",
+    "price": "$139.99",
+    "isFree": false,
+    "instructors": "Paul Ashun",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ai-for-business-analysts-requirements-models-and-data_344653464B59870D453A": {
+    "subscribers": 167,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Laurentiu Raducu",
+    "campaign": null
+  },
+  "create-and-sell-udemy-courses_D4E1BF8FFE12B8B1980A": {
+    "subscribers": 216,
+    "reviews": 30,
+    "rating": "4.9",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Lahcen Bouya",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree03": {
+    "subscribers": 6307,
+    "reviews": 79,
+    "rating": "4.3",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree03": {
+    "subscribers": 3625,
+    "reviews": 32,
+    "rating": "4.6",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "pl-500-microsoft-power-automate-rpa-developer-certification_Decfree03": {
+    "subscribers": 1145,
+    "reviews": 5,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Happy Bots Future of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "power-automate-desktop-course-intelligent-automation_DECFREE01": {
+    "subscribers": 11557,
+    "reviews": 387,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
+  },
+  "smartphone-photography-pro-photos-zero-gear_SMARTFREE2026": {
+    "subscribers": 637,
+    "reviews": 4,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Pop Claudiu",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-04T08:00:00Z"
+    }
   }
 }
