@@ -43978,5 +43978,158 @@
     "isFree": false,
     "instructors": "School of AI, Arjun Vaid",
     "campaign": null
+  },
+  "certified-nvidia-ai-expert_DECFREE03": {
+    "subscribers": 13614,
+    "reviews": 234,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-your-career-with-google-bard-your-ai-career-coach_PMCFREE-CAREER-DEC26": {
+    "subscribers": 3859,
+    "reviews": 10,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PMC Edge",
+    "campaign": null
+  },
+  "mastering-seo-from-beginner-to-pro-in-digital-marketing_DECFREE2": {
+    "subscribers": 12468,
+    "reviews": 86,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "servicenow-catalog-item-and-record-producer-workflow-flows_DECFREE2": {
+    "subscribers": 18317,
+    "reviews": 364,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "mastering-servicenow-administration-from-basics-to-expert_DECFREE2": {
+    "subscribers": 23309,
+    "reviews": 794,
+    "rating": "4.5",
+    "price": "$79.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "servicenow-scripting-mastery-advanced-development_DECFREE2": {
+    "subscribers": 22180,
+    "reviews": 207,
+    "rating": "4.5",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "mastering-servicenow-human-resources-service-delivery-hrsd_DECFREE2": {
+    "subscribers": 11802,
+    "reviews": 399,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "mastering-azure-devops-from-beginner-to-advanced_DECFREE2": {
+    "subscribers": 17517,
+    "reviews": 164,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "full-stack-python-with-generative-and-agentic-ai_DECFREE2": {
+    "subscribers": 2892,
+    "reviews": 38,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "google-ads-mastery-from-beginner-to-advanced-d_DECFREE2": {
+    "subscribers": 10424,
+    "reviews": 44,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "full-stack-web-development-html-css-javascript-bootstrap-react-js_DECFREE2": {
+    "subscribers": 7908,
+    "reviews": 68,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-02T05:26:00Z"
+    }
+  },
+  "mastering-mysql-from-beginner-to-advanced_DECFREE2": {
+    "subscribers": 13124,
+    "reviews": 123,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "complete-salesforce-administrator-masterclass-training-2026_DECFREE2": {
+    "subscribers": 5008,
+    "reviews": 25,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-02T05:26:00Z"
+    }
   }
 }
