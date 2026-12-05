@@ -43193,5 +43193,790 @@
       "rem": 81,
       "end": "2027-01-01T08:00:00Z"
     }
+  },
+  "complete-guide-ai-infrastructure_DECFREE02": {
+    "subscribers": 19401,
+    "reviews": 360,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "quantum-computing-for-decision-makers-executive-essentials_DECFREE02": {
+    "subscribers": 14269,
+    "reviews": 367,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "rag-strategy-execution-build-enterprise-knowledge-systems_DECFREE03": {
+    "subscribers": 20639,
+    "reviews": 431,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Gourav J. Shah, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "chief-ai-officer-program-lead-ai-strategy-governance_DECFREE03": {
+    "subscribers": 27618,
+    "reviews": 1441,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-bible-from-beginner-to-builder-in-100-projects_DECFREE01": {
+    "subscribers": 23149,
+    "reviews": 177,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Gourav J. Shah, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mcp-for-leaders-architecting-context-driven-ai_DECFREE03": {
+    "subscribers": 23259,
+    "reviews": 1713,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "100-ai-agents_DECFREE02": {
+    "subscribers": 56767,
+    "reviews": 1415,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI, Arjun Vaid, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified_generative_ai_architect_with_knowledge_graphs_DECFREE03": {
+    "subscribers": 19916,
+    "reviews": 107,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai_powered_microservices_with_vibe_coding_DECFREE03": {
+    "subscribers": 22708,
+    "reviews": 186,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": null
+  },
+  "mastering-context-design-for-intelligent-ai-agents_DECFREE01": {
+    "subscribers": 25049,
+    "reviews": 221,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-for-all-r_DECFREE02": {
+    "subscribers": 19613,
+    "reviews": 328,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-ai-on-aws-training-aws-certified-ai-practitioner_DECFREE03": {
+    "subscribers": 49320,
+    "reviews": 862,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "7-days-of-hands-on-ai-development-bootcamp_DECFREE01": {
+    "subscribers": 44106,
+    "reviews": 436,
+    "rating": "4.6",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "School of AI, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 55,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "rust-programming-bootcamp_DECFREE03": {
+    "subscribers": 26694,
+    "reviews": 144,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "deep-reinforcement-learning-using-python_A55C4739A84FDAFB5968": {
+    "subscribers": 25244,
+    "reviews": 144,
+    "rating": "3.9",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Riad Almadani • 70,000+ Students",
+    "campaign": null
+  },
+  "brain-computer-interface-with-deep-learning_3813E1D4458EAEF1290F": {
+    "subscribers": 18502,
+    "reviews": 112,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Riad Almadani • 70,000+ Students",
+    "campaign": null
+  },
+  "spacy-with-nlp_A171B29591A9677C92DC": {
+    "subscribers": 15947,
+    "reviews": 91,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Riad Almadani • 70,000+ Students",
+    "campaign": null
+  },
+  "only-for-genius-four-handred-python-tricks-to-pass-pcep-certification_FREE_DECE_2026": {
+    "subscribers": 6536,
+    "reviews": 10,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Mohamed Amine Aloui, GrowYourKnowledge Training",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-05T07:14:00Z"
+    }
+  },
+  "golang-for-absolute-beginners_FREE_DECE_2026": {
+    "subscribers": 5568,
+    "reviews": 27,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Mohamed Amine Aloui, GrowYourKnowledge Training",
+    "campaign": null
+  },
+  "only-for-genius-python-vs-golang-for-absolute-beginners_FREE_DECE_2026": {
+    "subscribers": 3678,
+    "reviews": 9,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Mohamed Amine Aloui, GrowYourKnowledge Training",
+    "campaign": null
+  },
+  "c-modern-c-programming-language-made-easy_DA31430CAF99A7DBADBE": {
+    "subscribers": 2723,
+    "reviews": 8,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "vuejs-masterclass-build-interactive-web-apps-quickly_BFEE41F849CC167E1187": {
+    "subscribers": 3942,
+    "reviews": 3,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "flutter-for-web-mobile-build-fast-flexible-applications_A8456E6BC3EFF2B75F7F": {
+    "subscribers": 5367,
+    "reviews": 16,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "nodejs-build-fast-and-scalable-backend-applications_CE7262992675A8D7E302": {
+    "subscribers": 5097,
+    "reviews": 14,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "numpy-programming-mastery-learn-python-for-data-analysis_B6117A4DE0E7EADD055B": {
+    "subscribers": 22521,
+    "reviews": 187,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Knowledge Nest",
+    "campaign": null
+  },
+  "the-beginners-guide-to-bash-scripting-and-automation_14BED41665BF5EACC941": {
+    "subscribers": 43196,
+    "reviews": 509,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "agentic-ai-for-absolute-beginners-a-52-week-course_DECFREE01": {
+    "subscribers": 1045,
+    "reviews": 1,
+    "rating": "1.0",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-forward-deployed-engineer-52-week-mastery_DECFREE01": {
+    "subscribers": 1213,
+    "reviews": 14,
+    "rating": "1.7",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-seo-2026-geo-aeo-ai-search-optimization_DECFREE02": {
+    "subscribers": 1351,
+    "reviews": 5,
+    "rating": "4.7",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Arjun Vaid, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "agentic-ai-security-llm-governance-career-bootcamp_DECFREE02": {
+    "subscribers": 1720,
+    "reviews": 5,
+    "rating": "3.5",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Arjun Vaid, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "python-for-absolute-beginners-a-free-2-hour-crash-course_LEARNNPYTHON2027": {
+    "subscribers": 4165,
+    "reviews": 164,
+    "rating": "4.2",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Abul Hossain",
+    "campaign": null
+  },
+  "personal-branding-master-course_DEC2026FREE1": {
+    "subscribers": 71784,
+    "reviews": 475,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Susmita Dutta, Ash Akshay Goel",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-01-04T11:50:00Z"
+    }
+  },
+  "postgresql-for-developers-design-query-scale-databases_26B3A965A0A1BF2A752D": {
+    "subscribers": 8346,
+    "reviews": 48,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "agile-trainer-certification-i_7A6FB4BC14A47D729E13": {
+    "subscribers": 180,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": null
+  },
+  "azure-sovereignty_FC260E2C99CB60E7F8D8": {
+    "subscribers": 1813,
+    "reviews": 11,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Vitalii Shumylo",
+    "campaign": null
+  },
+  "the-complete-excel-pivot-table-data-analysis-and-reporting_076FDE8BB9CC17ADD0E0": {
+    "subscribers": 6077,
+    "reviews": 50,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "excel-for-financial-modeling-valuation-the-complete-guide_0D12FE3AA148D3C7519C": {
+    "subscribers": 5352,
+    "reviews": 30,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "perplexity-ai-transform-your-research-and-writing-workflow_018A1A100DD77F93D470": {
+    "subscribers": 7850,
+    "reviews": 26,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "ai-agents-and-automation-b_DECFREE02": {
+    "subscribers": 1351,
+    "reviews": 5,
+    "rating": "3.9",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "claude-mcp-masterclass-build-production-ai-integrations_DECFREE02": {
+    "subscribers": 1377,
+    "reviews": 1,
+    "rating": "3.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "claude-agentic-ai-in-practice-certification-course_DECFREE01": {
+    "subscribers": 1685,
+    "reviews": 1,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "advanced-rag-masterclass-build-production-ready-ai-systems_DECFREE02": {
+    "subscribers": 1456,
+    "reviews": 2,
+    "rating": "4.2",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "100-days-of-python-from-beginner-to-ai-builder_DECFREE02": {
+    "subscribers": 1700,
+    "reviews": 2,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "prompt-engineering-mastery-x_DECFREE02": {
+    "subscribers": 1313,
+    "reviews": 8,
+    "rating": "3.5",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "python-object-oriented-programming-hands-on-projects_DECFREE01": {
+    "subscribers": 242,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "claude-fable-masterclass-ai-storytelling-characters_DECFREE02": {
+    "subscribers": 1550,
+    "reviews": 3,
+    "rating": "3.6",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified-enterprise-generative-ai-systems-on-google-cloud_DECFREE02": {
+    "subscribers": 1069,
+    "reviews": 2,
+    "rating": "3.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "harness-engineering-masterclass-ai-coding-agents_DECFREE02": {
+    "subscribers": 2994,
+    "reviews": 105,
+    "rating": "4.0",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "facilitation-ru_PAPAHR_DEC_011684": {
+    "subscribers": 2909,
+    "reviews": 2,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-04T08:05:00Z"
+    }
+  },
+  "customer-retention-reduce-churn-and-improve-renewals_PAYNE100-7424665": {
+    "subscribers": 135,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Dr. Law Payne",
+    "campaign": null
+  },
+  "marketing-attribution-measure-channels-and-conversions_PAYNE100-7424659": {
+    "subscribers": 185,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Dr. Law Payne",
+    "campaign": null
+  },
+  "customer-loyalty-design-experiences-and-reward-programs_PAYNE100-7424667": {
+    "subscribers": 185,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Dr. Law Payne",
+    "campaign": null
+  },
+  "driving-in-europe-the-complete-guide-for-americans_DRIVEEU1203": {
+    "subscribers": 516,
+    "reviews": 3,
+    "rating": "4.9",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Pop Claudiu",
+    "campaign": null
+  },
+  "enterprise-ai-architecture-hands-on-integration-design_DECFREE02": {
+    "subscribers": 525,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "forward-deployed-engineer-bootcamp_DECFREE02": {
+    "subscribers": 768,
+    "reviews": 1,
+    "rating": "1.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "llm-fundamentals-fine-tuning-from-theory-to-practice_DECFREE02": {
+    "subscribers": 516,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "ai-architect-masterclass_DECFREE02": {
+    "subscribers": 523,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Arjun Vaid, Meet Shah, School of AI",
+    "campaign": null
+  },
+  "container-security-essentials-docker-kubernetes-cicd_DECFREE02": {
+    "subscribers": 512,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "ai-agents-fundamentals-understand-use-and-supervise_DECFREE02": {
+    "subscribers": 777,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "streamhouse-architecture-build-real-time-data-systems_DECFREE02": {
+    "subscribers": 434,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "non-human-identity-security-secrets-bots-api-keys_DECFREE02": {
+    "subscribers": 448,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "jev-fundamentals-decision-ai-for-beginners_DECFREE02": {
+    "subscribers": 520,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "ceo-playbook-generative-ai-strategy-and-execution_DECFREE02": {
+    "subscribers": 452,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "ai-fluency-foundations-for-product-managers_DECFREE02": {
+    "subscribers": 497,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "databricks-fundamentals-hands-on-projects_DECFREE02": {
+    "subscribers": 549,
+    "reviews": 2,
+    "rating": "1.0",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "enterprise-ai-engineer-bootcamp_DECFREE02": {
+    "subscribers": 528,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Arjun Vaid, School of AI",
+    "campaign": null
+  },
+  "enterprise-ai-product-management-from-strategy-to-scale_DECFREE02": {
+    "subscribers": 497,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 10,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "cloud-security-posture-management-with-prowler_DECFREE02": {
+    "subscribers": 494,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "python-for-cybersecurity-build-defensive-security-tools_DECFREE03": {
+    "subscribers": 449,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "persuasive-storytelling-for-product-managers-z_DECFREE02": {
+    "subscribers": 442,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-engineer-bootcamp-from-machine-learning-to-ai-agents_DECFREE02": {
+    "subscribers": 592,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "kubernetes-runtime-security-with-falco-and-ebpf_DECFREE02": {
+    "subscribers": 489,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
+  },
+  "ai-agent-swarms-architecture-security-governance_DECFREE02": {
+    "subscribers": 532,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": null
   }
 }
