@@ -43101,5 +43101,97 @@
     "isFree": false,
     "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
     "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree05": {
+    "subscribers": 3640,
+    "reviews": 32,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree05": {
+    "subscribers": 6337,
+    "reviews": 79,
+    "rating": "4.3",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "advanced-certified-scrum-master_2EC55CBAE2EEEB108329": {
+    "subscribers": 37487,
+    "reviews": 3113,
+    "rating": "4.6",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 89,
+      "end": "2027-01-04T19:44:00Z"
+    }
+  },
+  "agile-coach-certification-aec_368BED2EE8FCE0E87729": {
+    "subscribers": 13235,
+    "reviews": 295,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 97,
+      "end": "2027-01-04T19:43:00Z"
+    }
+  },
+  "agile-trainer-certification-aec_B5AC95429B979CB0C21E": {
+    "subscribers": 12137,
+    "reviews": 135,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London, Vipesh Singla, MBA, Certified SAFe Agile Coach, Agile Enterprise Coach Europe",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-04T19:31:00Z"
+    }
+  },
+  "ai-for-product-managers-z_5056261DE2DE937F0F85": {
+    "subscribers": 1027,
+    "reviews": 43,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-04T19:41:00Z"
+    }
+  },
+  "microsoft-power-automate-desktop-tutorials-for-beginners_Decfree05": {
+    "subscribers": 18813,
+    "reviews": 2616,
+    "rating": "4.5",
+    "price": "$84.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "microsoft-power-automate-with-ai-builder_DECFREE03": {
+    "subscribers": 15770,
+    "reviews": 184,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2027-01-01T08:00:00Z"
+    }
   }
 }
