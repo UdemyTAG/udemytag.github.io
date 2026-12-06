@@ -44562,5 +44562,79 @@
     "isFree": false,
     "instructors": "Brighter Futures Hub",
     "campaign": null
+  },
+  "advanced-capcut-from-beginner-to-motion-graphics-master_610A7DF0C455A39A2764": {
+    "subscribers": 30699,
+    "reviews": 267,
+    "rating": "4.1",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-06T10:06:00Z"
+    }
+  },
+  "instagram-marketing-bootcamp-from-zero-to-hero_6F517886A89EDF9ED2BE": {
+    "subscribers": 25495,
+    "reviews": 162,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2027-01-06T10:06:00Z"
+    }
+  },
+  "the-complete-social-media-video-editing-masterclass_D4161031E78CC91CC709": {
+    "subscribers": 34787,
+    "reviews": 507,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-06T10:07:00Z"
+    }
+  },
+  "cv-for-developers-using-chatgpt_E5A6387D864B5D59F9E5": {
+    "subscribers": 1077,
+    "reviews": 34,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Agile Enterprise Coach London, Tony McBride",
+    "campaign": null
+  },
+  "humanresourceshrm_3D7BCBB8FD1101DA238A": {
+    "subscribers": 4841,
+    "reviews": 92,
+    "rating": "4.0",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2026-12-31T16:46:00Z"
+    }
+  },
+  "depressioncounselling_C3F42C844F4C2DE5C627": {
+    "subscribers": 4742,
+    "reviews": 31,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2026-12-31T16:44:00Z"
+    }
   }
 }
