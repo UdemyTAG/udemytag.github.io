@@ -44131,5 +44131,31 @@
       "rem": 45,
       "end": "2027-01-02T05:26:00Z"
     }
+  },
+  "nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations_DECFREE02": {
+    "subscribers": 7978,
+    "reviews": 57,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified-master-in-agentic-ai_DECFREE01": {
+    "subscribers": 23958,
+    "reviews": 681,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-02T00:00:00Z"
+    }
   }
 }

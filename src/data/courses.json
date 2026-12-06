@@ -1,6 +1,50 @@
 [
   {
     "id": "course-1",
+    "slug": "nca-aiio-soai-certified-associate-ai-infrastructure-ops",
+    "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
+    "url": "https://www.udemy.com/course/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations/?couponCode=DECFREE02",
+    "image": "https://img-c.udemycdn.com/course/240x135/6600653_cf7b_3.jpg",
+    "category": "Development",
+    "coupon": "DECFREE02",
+    "instructor": "School of AI",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "3.7",
+    "subscribers": 7978,
+    "reviews": 57,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 15,
+    "quota": 100,
+    "remainingSlots": 85,
+    "description": "Master GPU-Powered AI Infrastructure, MLOps, and Data Center Operations to Pass the NCA-AIIO Certification",
+    "expiryDate": "06/12/2026 9:10:34"
+  },
+  {
+    "id": "course-2",
+    "slug": "certified-master-in-agentic-ai-a-52-week-applied-program",
+    "title": "Certified Master in Agentic AI: A 52-Week Applied Program",
+    "url": "https://www.udemy.com/course/certified-master-in-agentic-ai/?couponCode=DECFREE01",
+    "image": "https://img-c.udemycdn.com/course/240x135/6600645_d4bb_4.jpg",
+    "category": "Development",
+    "coupon": "DECFREE01",
+    "instructor": "School of AI",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 23958,
+    "reviews": 681,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 56,
+    "quota": 100,
+    "remainingSlots": 44,
+    "description": "Master AI Agents, LLMs, and Multi-Agent Systems with 156 Hands-On Topics in a Year-Long Applied Program",
+    "expiryDate": "06/12/2026 9:10:34"
+  },
+  {
+    "id": "course-3",
     "slug": "certified-infra-ai-expert-end-to-end-gpu-accelerated-ai",
     "title": "Certified Infra AI Expert: End-to-End GPU-Accelerated AI",
     "url": "https://www.udemy.com/course/certified-nvidia-ai-expert/?couponCode=DECFREE03",
@@ -22,7 +66,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-3",
+    "id": "course-5",
     "slug": "mastering-seo-from-beginner-to-pro-in-digital-marketing",
     "title": "Mastering SEO: From Beginner to Pro in Digital Marketing",
     "url": "https://www.udemy.com/course/mastering-seo-from-beginner-to-pro-in-digital-marketing/?couponCode=DECFREE2",
@@ -44,7 +88,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-4",
+    "id": "course-6",
     "slug": "servicenow-catalog-item-and-record-producer-workflow-flows",
     "title": "ServiceNow Catalog Item and Record Producer, Workflow, Flows",
     "url": "https://www.udemy.com/course/servicenow-catalog-item-and-record-producer-workflow-flows/?couponCode=DECFREE2",
@@ -66,7 +110,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-5",
+    "id": "course-7",
     "slug": "mastering-complete-servicenow-administration-course",
     "title": "Mastering Complete ServiceNow Administration Course!",
     "url": "https://www.udemy.com/course/mastering-servicenow-administration-from-basics-to-expert/?couponCode=DECFREE2",
@@ -88,7 +132,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-6",
+    "id": "course-8",
     "slug": "servicenow-scripting-mastery-advanced-development",
     "title": "ServiceNow Scripting Mastery: Advanced Development",
     "url": "https://www.udemy.com/course/servicenow-scripting-mastery-advanced-development/?couponCode=DECFREE2",
@@ -110,7 +154,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-7",
+    "id": "course-9",
     "slug": "mastering-servicenow-human-resources-service-delivery-2026",
     "title": "Mastering Servicenow Human Resources Service Delivery 2026",
     "url": "https://www.udemy.com/course/mastering-servicenow-human-resources-service-delivery-hrsd/?couponCode=DECFREE2",
@@ -155,28 +199,6 @@
   },
   {
     "id": "course-11",
-    "slug": "web-development-html-css-javascript-bootstrap-react-js",
-    "title": "Web Development: HTML, CSS, JavaScript, Bootstrap, React JS",
-    "url": "https://www.udemy.com/course/full-stack-web-development-html-css-javascript-bootstrap-react-js/?couponCode=DECFREE2",
-    "image": "https://img-c.udemycdn.com/course/240x135/6813221_094a_2.jpg",
-    "category": "Development",
-    "coupon": "DECFREE2",
-    "instructor": "Uday Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.1",
-    "subscribers": 7908,
-    "reviews": 68,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 88,
-    "quota": 100,
-    "remainingSlots": 12,
-    "description": "Learn HTML, CSS, JavaScript & Bootstrap, React JS from Scratch and Build Real-World Web Projects – Step-by-Step GuideTotal:",
-    "expiryDate": "06/12/2026 3:09:30"
-  },
-  {
-    "id": "course-13",
     "slug": "complete-salesforce-administrator-masterclass-training-2026",
     "title": "Complete Salesforce Administrator Masterclass Training 2026",
     "url": "https://www.udemy.com/course/complete-salesforce-administrator-masterclass-training-2026/?couponCode=DECFREE2",
@@ -198,7 +220,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-14",
+    "id": "course-12",
     "slug": "the-complete-guide-to-ai-infrastructure-zero-to-hero",
     "title": "The Complete Guide to AI Infrastructure: Zero to Hero",
     "url": "https://www.udemy.com/course/complete-guide-ai-infrastructure/?couponCode=DECFREE02",
@@ -220,7 +242,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-15",
+    "id": "course-13",
     "slug": "quantum-computing-for-decision-makers-executive-essentials",
     "title": "Quantum Computing for Decision Makers: Executive Essentials",
     "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE02",
@@ -242,7 +264,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-16",
+    "id": "course-14",
     "slug": "rag-strategy-execution-build-enterprise-knowledge-systems",
     "title": "RAG Strategy & Execution: Build Enterprise Knowledge Systems",
     "url": "https://www.udemy.com/course/rag-strategy-execution-build-enterprise-knowledge-systems/?couponCode=DECFREE03",
@@ -264,7 +286,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-17",
+    "id": "course-15",
     "slug": "certified-chief-ai-officer-program-ai-strategy-governance",
     "title": "Certified Chief AI Officer Program: AI Strategy & Governance",
     "url": "https://www.udemy.com/course/chief-ai-officer-program-lead-ai-strategy-governance/?couponCode=DECFREE03",
@@ -286,7 +308,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-18",
+    "id": "course-16",
     "slug": "ai-bible-from-beginner-to-builder-in-100-projects",
     "title": "AI Bible: From Beginner to Builder in 100 Projects",
     "url": "https://www.udemy.com/course/ai-bible-from-beginner-to-builder-in-100-projects/?couponCode=DECFREE01",
@@ -308,7 +330,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-19",
+    "id": "course-17",
     "slug": "mcp-for-leaders-architecting-context-driven-ai",
     "title": "MCP for Leaders: Architecting Context-Driven AI",
     "url": "https://www.udemy.com/course/mcp-for-leaders-architecting-context-driven-ai/?couponCode=DECFREE03",
@@ -330,7 +352,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-20",
+    "id": "course-18",
     "slug": "certified-generative-ai-architect-with-knowledge-graphs",
     "title": "Certified Generative AI Architect with Knowledge Graphs",
     "url": "https://www.udemy.com/course/certified_generative_ai_architect_with_knowledge_graphs/?couponCode=DECFREE03",
@@ -352,7 +374,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-22",
+    "id": "course-20",
     "slug": "mastering-context-design-for-intelligent-ai-agents",
     "title": "Mastering Context Design for Intelligent AI Agents",
     "url": "https://www.udemy.com/course/mastering-context-design-for-intelligent-ai-agents/?couponCode=DECFREE01",
@@ -374,7 +396,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-23",
+    "id": "course-21",
     "slug": "agentic-ai-for-product-owners-strategy-solutions",
     "title": "Agentic AI for Product Owners: Strategy & Solutions",
     "url": "https://www.udemy.com/course/ai-for-all-r/?couponCode=DECFREE02",
@@ -396,7 +418,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-24",
+    "id": "course-22",
     "slug": "mastering-ai-on-aws-training-aws-certified-ai-practitioner",
     "title": "Mastering AI on AWS: Training AWS Certified AI-Practitioner",
     "url": "https://www.udemy.com/course/mastering-ai-on-aws-training-aws-certified-ai-practitioner/?couponCode=DECFREE03",
@@ -418,7 +440,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-25",
+    "id": "course-23",
     "slug": "7-days-of-hands-on-ai-development-bootcamp-and-certification",
     "title": "7 Days of Hands-On AI Development Bootcamp and Certification",
     "url": "https://www.udemy.com/course/7-days-of-hands-on-ai-development-bootcamp/?couponCode=DECFREE01",
@@ -440,7 +462,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-30",
+    "id": "course-28",
     "slug": "python-for-beginners-400-tricks-to-pass-pcep-certification",
     "title": "Python For Beginners +400 Tricks To Pass PCEP Certification",
     "url": "https://www.udemy.com/course/only-for-genius-four-handred-python-tricks-to-pass-pcep-certification/?couponCode=FREE_DECE_2026",
@@ -462,7 +484,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-32",
+    "id": "course-30",
     "slug": "agentic-ai-for-absolute-beginners-a-52-week-course",
     "title": "Agentic AI for Absolute Beginners — A 52 Week Course",
     "url": "https://www.udemy.com/course/agentic-ai-for-absolute-beginners-a-52-week-course/?couponCode=DECFREE01",
@@ -484,7 +506,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-33",
+    "id": "course-31",
     "slug": "ai-forward-deployed-engineer-52-week-mastery",
     "title": "AI Forward Deployed Engineer: 52-Week Mastery",
     "url": "https://www.udemy.com/course/ai-forward-deployed-engineer-52-week-mastery/?couponCode=DECFREE01",
@@ -506,7 +528,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-34",
+    "id": "course-32",
     "slug": "ai-seo-2026-geo-aeo-ai-search-optimization",
     "title": "AI SEO 2026: GEO, AEO & AI Search Optimization",
     "url": "https://www.udemy.com/course/ai-seo-2026-geo-aeo-ai-search-optimization/?couponCode=DECFREE02",
@@ -528,7 +550,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-35",
+    "id": "course-33",
     "slug": "agentic-ai-security-llm-governance-career-bootcamp",
     "title": "Agentic AI Security & LLM Governance Career Bootcamp",
     "url": "https://www.udemy.com/course/agentic-ai-security-llm-governance-career-bootcamp/?couponCode=DECFREE02",
@@ -550,7 +572,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-37",
+    "id": "course-35",
     "slug": "personal-branding-system-3-0-unique-secret-for-your-success",
     "title": "Personal Branding System 3.0: UNIQUE Secret for YOUR Success",
     "url": "https://www.udemy.com/course/personal-branding-master-course/?couponCode=DEC2026FREE1",
@@ -572,7 +594,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-38",
+    "id": "course-36",
     "slug": "claude-mcp-masterclass-build-production-ai-integrations",
     "title": "Claude MCP Masterclass: Build Production AI Integrations",
     "url": "https://www.udemy.com/course/claude-mcp-masterclass-build-production-ai-integrations/?couponCode=DECFREE02",
@@ -594,7 +616,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-39",
+    "id": "course-37",
     "slug": "advanced-rag-masterclass-build-production-ready-ai-systems",
     "title": "Advanced RAG Masterclass: Build Production-Ready AI Systems",
     "url": "https://www.udemy.com/course/advanced-rag-masterclass-build-production-ready-ai-systems/?couponCode=DECFREE02",
@@ -616,7 +638,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-40",
+    "id": "course-38",
     "slug": "prompt-engineering-mastery",
     "title": "Prompt Engineering Mastery",
     "url": "https://www.udemy.com/course/prompt-engineering-mastery-x/?couponCode=DECFREE02",
@@ -638,7 +660,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-41",
+    "id": "course-39",
     "slug": "claude-fable-masterclass-ai-storytelling-characters",
     "title": "Claude Fable Masterclass: AI Storytelling & Characters",
     "url": "https://www.udemy.com/course/claude-fable-masterclass-ai-storytelling-characters/?couponCode=DECFREE02",
@@ -660,7 +682,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-42",
+    "id": "course-40",
     "slug": "certified-enterprise-generative-ai-systems-on-google-cloud",
     "title": "Certified Enterprise Generative AI Systems on Google Cloud",
     "url": "https://www.udemy.com/course/certified-enterprise-generative-ai-systems-on-google-cloud/?couponCode=DECFREE02",
@@ -682,7 +704,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-43",
+    "id": "course-41",
     "slug": "harness-engineering-masterclass-ai-coding-agents",
     "title": "Harness Engineering Masterclass: AI Coding Agents",
     "url": "https://www.udemy.com/course/harness-engineering-masterclass-ai-coding-agents/?couponCode=DECFREE02",
@@ -704,7 +726,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-44",
+    "id": "course-42",
     "slug": "meeting-productivity-fewer-shorter-decisive-330-tools",
     "title": "Meeting Productivity: Fewer, Shorter, Decisive, 330+ Tools",
     "url": "https://www.udemy.com/course/facilitation-ru/?couponCode=PAPAHR_DEC_011684",
@@ -726,7 +748,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-2",
+    "id": "course-4",
     "slug": "mastering-your-career-with-google-bard-your-ai-career-coach",
     "title": "Mastering Your Career with Google Bard: Your AI Career Coach",
     "url": "https://www.udemy.com/course/mastering-your-career-with-google-bard-your-ai-career-coach/?couponCode=PMCFREE-CAREER-DEC26",
@@ -748,73 +770,7 @@
     "expiryDate": "06/12/2026 3:09:30"
   },
   {
-    "id": "course-8",
-    "slug": "mastering-azure-devops-from-beginner-to-advanced",
-    "title": "Mastering Azure DevOps: From Beginner to Advanced",
-    "url": "https://www.udemy.com/course/mastering-azure-devops-from-beginner-to-advanced/?couponCode=DECFREE2",
-    "image": "https://img-c.udemycdn.com/course/240x135/6827461_2d62_2.jpg",
-    "category": "IT & Software",
-    "coupon": "DECFREE2",
-    "instructor": "Uday Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.5",
-    "subscribers": 17517,
-    "reviews": 164,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn Azure DevOps step by step — Boards, Repos, Pipelines, Terraform, Docker, GitHub — with real-world projects.",
-    "expiryDate": "06/12/2026 3:09:30"
-  },
-  {
-    "id": "course-9",
-    "slug": "become-a-python-full-stack-developer-from-zero-to-hero-2026",
-    "title": "Become a Python Full Stack Developer from Zero to Hero 2026",
-    "url": "https://www.udemy.com/course/full-stack-python-with-generative-and-agentic-ai/?couponCode=DECFREE2",
-    "image": "https://img-c.udemycdn.com/course/240x135/6866665_217b.jpg",
-    "category": "Development",
-    "coupon": "DECFREE2",
-    "instructor": "Uday Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.0",
-    "subscribers": 2892,
-    "reviews": 38,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn HTML, CSS, JavaScript, React, SQL, Python, NumPy & Pandas with Real Projects | Become a Full Stack DeveloperTotal:",
-    "expiryDate": "06/12/2026 3:09:30"
-  },
-  {
-    "id": "course-12",
-    "slug": "mastering-mysql-from-beginner-to-advanced",
-    "title": "Mastering MySQL: From Beginner to Advanced",
-    "url": "https://www.udemy.com/course/mastering-mysql-from-beginner-to-advanced/?couponCode=DECFREE2",
-    "image": "https://img-c.udemycdn.com/course/240x135/6861533_6acc.jpg",
-    "category": "Development",
-    "coupon": "DECFREE2",
-    "instructor": "Uday Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.4",
-    "subscribers": 13124,
-    "reviews": 123,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Build, Query, and Optimize Databases Like a Pro — Learn SQL, MySQL Workbench, Joins, Stored Procedures",
-    "expiryDate": "06/12/2026 3:09:30"
-  },
-  {
-    "id": "course-21",
+    "id": "course-19",
     "slug": "ai-powered-microservices-with-vibe-coding-software-3-0",
     "title": "AI-Powered Microservices with Vibe Coding & Software 3.0",
     "url": "https://www.udemy.com/course/ai_powered_microservices_with_vibe_coding/?couponCode=DECFREE03",
@@ -836,7 +792,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-26",
+    "id": "course-24",
     "slug": "rust-programming-bootcamp-100-projects-in-100-days",
     "title": "Rust Programming Bootcamp - 100 Projects in 100 Days",
     "url": "https://www.udemy.com/course/rust-programming-bootcamp/?couponCode=DECFREE03",
@@ -858,7 +814,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-27",
+    "id": "course-25",
     "slug": "deep-reinforcement-learning-using-python-2025",
     "title": "Deep Reinforcement Learning using python 2025",
     "url": "https://www.udemy.com/course/deep-reinforcement-learning-using-python/?couponCode=A55C4739A84FDAFB5968",
@@ -880,7 +836,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-28",
+    "id": "course-26",
     "slug": "brain-computer-interface-with-deep-learning",
     "title": "Brain computer interface with deep learning",
     "url": "https://www.udemy.com/course/brain-computer-interface-with-deep-learning/?couponCode=3813E1D4458EAEF1290F",
@@ -902,7 +858,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-29",
+    "id": "course-27",
     "slug": "natural-language-preprocessing-using-spacy",
     "title": "Natural Language Preprocessing Using spaCy",
     "url": "https://www.udemy.com/course/spacy-with-nlp/?couponCode=A171B29591A9677C92DC",
@@ -924,7 +880,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-31",
+    "id": "course-29",
     "slug": "c-modern-c-programming-language-made-easy",
     "title": "C++ - Modern C++ Programming Language Made Easy",
     "url": "https://www.udemy.com/course/c-modern-c-programming-language-made-easy/?couponCode=DA31430CAF99A7DBADBE",
@@ -946,7 +902,7 @@
     "expiryDate": "05/12/2026 18:40:38"
   },
   {
-    "id": "course-36",
+    "id": "course-34",
     "slug": "python-for-absolute-beginners-a-free-2-hour-crash-course",
     "title": "Python for Absolute Beginners – A Free 2-Hour Crash Course",
     "url": "https://www.udemy.com/course/python-for-absolute-beginners-a-free-2-hour-crash-course/?couponCode=LEARNNPYTHON2027",
