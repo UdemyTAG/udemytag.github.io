@@ -44157,5 +44157,410 @@
       "rem": 44,
       "end": "2027-01-02T00:00:00Z"
     }
+  },
+  "fidic-dab-to-daab-the-dispute-path-1999-vs-2017_PMCFREE-DAAB-DEC26": {
+    "subscribers": 294,
+    "reviews": 2,
+    "rating": "4.8",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PMC Edge",
+    "campaign": null
+  },
+  "fidic-notices-time-bars-red-book-1999-2017_PMCFREE-NOTICE-DEC26": {
+    "subscribers": 297,
+    "reviews": 3,
+    "rating": "2.3",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PMC Edge",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-01T11:47:00Z"
+    }
+  },
+  "introduction-to-commercial-management-in-construction-field_PMCFREE-MGMT-DEC26": {
+    "subscribers": 3711,
+    "reviews": 130,
+    "rating": "4.1",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "PMC Edge",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-01T11:51:00Z"
+    }
+  },
+  "excel-data-analysis-from-beginner-to-advanced-techniques_85DAB3C225B17F25C513": {
+    "subscribers": 1422,
+    "reviews": 11,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "fidic-extension-of-time-claim-delay-damages-1999-vs-2017_PMCFREE-EOT-DEC26": {
+    "subscribers": 304,
+    "reviews": 2,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PMC Edge",
+    "campaign": null
+  },
+  "powerpoint-masterclass-create-professional-presentations_AF9D2F8880096A67FAFC": {
+    "subscribers": 1353,
+    "reviews": 4,
+    "rating": "2.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "master-microsoft-word-for-business-and-career-success_55841300B29675681952": {
+    "subscribers": 1481,
+    "reviews": 5,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "python-complete-course-for-beginners_4B89CB83F14E400F6416": {
+    "subscribers": 346282,
+    "reviews": 5306,
+    "rating": "3.9",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": null
+  },
+  "master-c-language-c-programming-language-for-beginners_69C484E63D8AB3D74D54": {
+    "subscribers": 31487,
+    "reviews": 697,
+    "rating": "4.0",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2026-12-29T08:54:00Z"
+    }
+  },
+  "complete-java-programming-bootcamp-learn-to-code-in-java_9B5B63E601F7F02A67EE": {
+    "subscribers": 24848,
+    "reviews": 394,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2026-12-29T08:56:00Z"
+    }
+  },
+  "learn-html-and-css-from-beginning-to-advanced_1B798D8C6374C66188C0": {
+    "subscribers": 52097,
+    "reviews": 1365,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-06T05:33:00Z"
+    }
+  },
+  "learn-t-shirt-design-with-adobe-photoshop-and-illustrator_DD24B9C0AEE0AE187BB0": {
+    "subscribers": 34448,
+    "reviews": 138,
+    "rating": "4.1",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-06T05:33:00Z"
+    }
+  },
+  "essential-microsoft-powerpoint-course-for-everyone_D1B2D00D6CD23A5078E9": {
+    "subscribers": 49729,
+    "reviews": 509,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-06T05:33:00Z"
+    }
+  },
+  "advanced-wordpress-course-for-professionals_DE816D4FE45EBBFF6ABF": {
+    "subscribers": 59253,
+    "reviews": 529,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-06T05:34:00Z"
+    }
+  },
+  "adobe-photoshop-course-from-basic-to-advacned-for-graphics_F07E84F2ECBCBC4FE61C": {
+    "subscribers": 59003,
+    "reviews": 563,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-06T05:34:00Z"
+    }
+  },
+  "microsoft-excel-formulas-and-functions-comprehensive-guide_26F4C929AE293A2A74EB": {
+    "subscribers": 8357,
+    "reviews": 81,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Bright Path",
+    "campaign": null
+  },
+  "microsoft-excel-data-visualization-with-charts-graphs_CA23DAA0415D39959706": {
+    "subscribers": 9370,
+    "reviews": 61,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Bright Path",
+    "campaign": null
+  },
+  "adobe-illustrator-course-for-graphics-design_8F3687D169A9E674E00B": {
+    "subscribers": 52152,
+    "reviews": 400,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-06T05:34:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF89E67": {
+    "subscribers": 9256,
+    "reviews": 195,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "php-with-mysql-2023-build-7-php-and-mysql-projects_PHP7PROJECTS80": {
+    "subscribers": 44228,
+    "reviews": 212,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": null
+  },
+  "build-11-javascript-application-and-web-javascript-bootcamp_56AC0178A2699E94C760": {
+    "subscribers": 23302,
+    "reviews": 183,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-06T06:27:00Z"
+    }
+  },
+  "sap-ui5-fiori-essentials-beginners-complete-walkthrough_UI5FREEESSENTIALS": {
+    "subscribers": 5336,
+    "reviews": 23,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "ZK Tutorials",
+    "campaign": {
+      "max": 100,
+      "rem": 19,
+      "end": "2027-01-06T08:18:00Z"
+    }
+  },
+  "python-software-application-games-automation-development_5BBA5645A73F2CE2F771": {
+    "subscribers": 26264,
+    "reviews": 179,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-06T06:27:00Z"
+    }
+  },
+  "javascript-master-course-from-beginner-to-expert-developer_24D6E3E10576ED0C370A": {
+    "subscribers": 27965,
+    "reviews": 501,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-06T06:27:00Z"
+    }
+  },
+  "network-mastery-for-ethical-hackers_3983347E9A030CBCDB06": {
+    "subscribers": 55295,
+    "reviews": 1237,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "build-8-python-apps-games-and-web-application-python-master_BD3827E6E78422F26D63": {
+    "subscribers": 25122,
+    "reviews": 157,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "build-8-python-web-and-application-python-from-zero-to-hero_3E91E3CD6B4CC3AC4F92": {
+    "subscribers": 8512,
+    "reviews": 47,
+    "rating": "4.1",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "cyber-security-awareness-fraud-prevention-training_53A10ABFF9F2568496CE": {
+    "subscribers": 3387,
+    "reviews": 34,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Empower UK Employment Training",
+    "campaign": null
+  },
+  "emotional-intelligence-for-leadership-personal-growth_8B10D889940ECBD61607": {
+    "subscribers": 2532,
+    "reviews": 19,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Empower UK Employment Training",
+    "campaign": null
+  },
+  "complete-advanced-canva-for-video-editing-for-social-media_EC12E6F678D6A99E99A7": {
+    "subscribers": 19636,
+    "reviews": 120,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-06T06:27:00Z"
+    }
+  },
+  "nextjs-build-dynamic-fast-scalable-web-applications_25DC26AAB2A7C86AAA08": {
+    "subscribers": 9208,
+    "reviews": 33,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "logo-design-essentials-photoshop-illustrator_BC6FC92BFECCBD4603DC": {
+    "subscribers": 23880,
+    "reviews": 165,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2027-01-06T10:06:00Z"
+    }
+  },
+  "ai-masteclass-chatgpt-gemini-midjourney-stable-diffusion_D99979AADB0A3BEF549C": {
+    "subscribers": 29568,
+    "reviews": 182,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-06T10:06:00Z"
+    }
+  },
+  "master-of-essential-c-programming-beginner-to-advanced_4B1AEAA794942B3EB738": {
+    "subscribers": 25448,
+    "reviews": 325,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-06T10:06:00Z"
+    }
+  },
+  "the-modern-javascript-course-build-interactive-websites_066554A82D4DF0A3BF32": {
+    "subscribers": 6572,
+    "reviews": 39,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "master-nodejs-from-beginner-to-full-stack-developer_648CFEEE3B076FAE3CE8": {
+    "subscribers": 10095,
+    "reviews": 55,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "mastering-mysql-build-and-manage-databases-like-a-pro_C383D462EE0D56F8E9A4": {
+    "subscribers": 8977,
+    "reviews": 60,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
   }
 }
