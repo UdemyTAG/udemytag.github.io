@@ -45222,5 +45222,925 @@
     "isFree": false,
     "instructors": "School of AI, Arjun Vaid",
     "campaign": null
+  },
+  "essential-adobe-lightroom-course-for-photo-editing_7D756D6435D8C1199A54": {
+    "subscribers": 43074,
+    "reviews": 142,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-07T06:59:00Z"
+    }
+  },
+  "advanced-professional-photoshop-course_186EB2ABB2AA6C7D4458": {
+    "subscribers": 53097,
+    "reviews": 338,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2027-01-07T06:59:00Z"
+    }
+  },
+  "complete-video-editing-course-with-motion-graphics_FBBF77ED0901AE5B53D6": {
+    "subscribers": 53603,
+    "reviews": 445,
+    "rating": "4.0",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Nerding I/O, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-07T06:59:00Z"
+    }
+  },
+  "intensive-solidworks-training-learn-by-doing_DEC2026FREE": {
+    "subscribers": 15437,
+    "reviews": 153,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Omar Koryakin",
+    "campaign": null
+  },
+  "5-days-5-flutter-app-projects-from-scratch-2025_BE46ACB87865879ECF58": {
+    "subscribers": 3353,
+    "reviews": 37,
+    "rating": "4.2",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "scrum-master-certification-exam-prep_F2CF0D8FB919DBA73BEE": {
+    "subscribers": 14383,
+    "reviews": 92,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-01T11:57:00Z"
+    }
+  },
+  "complete-ms-office-and-web-design-development-course_EAAF97E53D3FD80F9110": {
+    "subscribers": 42126,
+    "reviews": 533,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Nerding I/O, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 80,
+      "end": "2027-01-07T07:00:00Z"
+    }
+  },
+  "complete-graphics-design-course-for-beginner-to-advanced_6F45C37815027A2E321D": {
+    "subscribers": 49398,
+    "reviews": 550,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2027-01-07T07:00:00Z"
+    }
+  },
+  "advance-ms-excel-vba-for-beginner-to-advanced_08BDC2D9A286756D4529": {
+    "subscribers": 56662,
+    "reviews": 640,
+    "rating": "3.8",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-07T07:00:00Z"
+    }
+  },
+  "php-for-beginners-2021-the-complete-php-mysql-pdo-course_FULLSTACK128": {
+    "subscribers": 134652,
+    "reviews": 1132,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-07T08:01:00Z"
+    }
+  },
+  "data-analysis-bootcamp-master-data-science-skills_95045B8E99CAFB723CF5": {
+    "subscribers": 33805,
+    "reviews": 416,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-07T08:10:00Z"
+    }
+  },
+  "capcut-mastery-create-stunning-social-media-videos_4DD714316FE1161B6171": {
+    "subscribers": 24895,
+    "reviews": 189,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2027-01-07T08:10:00Z"
+    }
+  },
+  "angularjs-essentials-from-beginner-to-advanced-developer_2F0BD5BEB5ACC53B79C6": {
+    "subscribers": 23380,
+    "reviews": 128,
+    "rating": "4.3",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-07T08:10:00Z"
+    }
+  },
+  "build-active-listening-positive-thinking-resilience_17F5D66E033B0CF2C578": {
+    "subscribers": 3083,
+    "reviews": 15,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Empower UK Employment Training",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-07T08:36:00Z"
+    }
+  },
+  "master-your-problem-solving-and-critical-thinking-skills_27780CAF9A1BAAE4F009": {
+    "subscribers": 2224,
+    "reviews": 18,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Empower UK Employment Training",
+    "campaign": null
+  },
+  "safeguarding-adults-vulnerable-people-expert-training_5F978031956547053B68": {
+    "subscribers": 2084,
+    "reviews": 9,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Empower UK Employment Training",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-07T08:39:00Z"
+    }
+  },
+  "hands-on-react-js-from-beginner-to-expert_7F8053DA641C7F3A52DA": {
+    "subscribers": 36228,
+    "reviews": 652,
+    "rating": "4.1",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-07T08:11:00Z"
+    }
+  },
+  "conquer-pmp-success-essential-guide-for-project-management_1001553E4610FABA3316": {
+    "subscribers": 12676,
+    "reviews": 133,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-07T08:11:00Z"
+    }
+  },
+  "ai-chatbots_SUBHANALLAH1226": {
+    "subscribers": 35205,
+    "reviews": 512,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": null
+  },
+  "python-app-development-masterclass-app-development-bootcamp_0D09ACA5F03F5EBF5160": {
+    "subscribers": 34410,
+    "reviews": 264,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-07T08:11:00Z"
+    }
+  },
+  "ai-blogging_SUBHANALLAH1226": {
+    "subscribers": 28044,
+    "reviews": 172,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "wordpress-lms-course_SUBHANALLAH1226": {
+    "subscribers": 23678,
+    "reviews": 65,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-automation-agency_SUBHANALLAH1226": {
+    "subscribers": 25018,
+    "reviews": 266,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "shopify-seo-course_SUBHANALLAH1226": {
+    "subscribers": 18430,
+    "reviews": 115,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "b2b-lead-generation_SUBHANALLAH1226": {
+    "subscribers": 8513,
+    "reviews": 67,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "convert-websites-into-mobile-apps-no-coding-course_SUBHANALLAH1226": {
+    "subscribers": 22495,
+    "reviews": 107,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "develop-ai-automations-course_SUBHANALLAH1226": {
+    "subscribers": 27453,
+    "reviews": 185,
+    "rating": "4.4",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Muhammad Afzal, Khadin Akbar, Khadin Akbar Support",
+    "campaign": null
+  },
+  "ai-videos-course_SUBHANALLAH1226": {
+    "subscribers": 21583,
+    "reviews": 201,
+    "rating": "3.7",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "chatbot-development-course_SUBHANALLAH1226": {
+    "subscribers": 15402,
+    "reviews": 116,
+    "rating": "4.1",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": null
+  },
+  "ai-cold-emails-lead-generation-sales-masterclass-2024_SUBHANALLAH1226": {
+    "subscribers": 7983,
+    "reviews": 72,
+    "rating": "4.3",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-cold-calling-course_SUBHANALLAH1226": {
+    "subscribers": 11823,
+    "reviews": 75,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": null
+  },
+  "master-boldreports-enterprise-reporting-data-visualization_SUBHANALLAH1226": {
+    "subscribers": 5242,
+    "reviews": 14,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Afzal, Khadin Akbar, Bold Reports by Syncfusion",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-automation-course_SUBHANALLAH1226": {
+    "subscribers": 13686,
+    "reviews": 77,
+    "rating": "4.4",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Muhammad Afzal, Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-online-reputation-management-and-public-relatations-agency-course_SUBHANALLAH1226": {
+    "subscribers": 3075,
+    "reviews": 13,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "agile-project-management-for-hr-strategy-speed-results_PAPAHR_DEC_599452": {
+    "subscribers": 10405,
+    "reviews": 82,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-07T08:05:00Z"
+    }
+  },
+  "onboarding-expert-employee-adaptation-checklist-en_PAPAHR_DEC_313432": {
+    "subscribers": 717,
+    "reviews": 1,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-07T08:05:00Z"
+    }
+  },
+  "gallup-q12_PAPAHR_DEC_531503": {
+    "subscribers": 3022,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-07T08:05:00Z"
+    }
+  },
+  "performance-review-ua_PAPAHR_DEC_670381": {
+    "subscribers": 529,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "executive-assistant-course-calendar-inbox-ai-190-tools_PAPAHR_DEC_151817": {
+    "subscribers": 288,
+    "reviews": 4,
+    "rating": "4.7",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "evp-ru-w_PAPAHR_DEC_198000": {
+    "subscribers": 503,
+    "reviews": 1,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "google-gemini-for-hr-ai-recruiting-analytics-en_PAPAHR_DEC_574130": {
+    "subscribers": 941,
+    "reviews": 6,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-07T08:05:00Z"
+    }
+  },
+  "employee-retention-strategies-reduce-turnover-effectively_PAPAHR_DEC_438852": {
+    "subscribers": 8372,
+    "reviews": 31,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-07T08:05:00Z"
+    }
+  },
+  "sourcer-x-ray-ua_PAPAHR_DEC_037068": {
+    "subscribers": 419,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "effective-delegation-for-managers_PAPAHR_DEC_091671": {
+    "subscribers": 3201,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-07T08:05:00Z"
+    }
+  },
+  "become-successful-wordpress-freelancer-to-make-money-online_SUBHANALLAH1226": {
+    "subscribers": 87157,
+    "reviews": 788,
+    "rating": "4.5",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "hands-on-r-programming-build-real-world-data-projects_55A35A7BE0A56523343F": {
+    "subscribers": 5660,
+    "reviews": 16,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "canva-mastery-become-freelance-graphic-designer-in-1-hour_SUBHANALLAH1226": {
+    "subscribers": 86515,
+    "reviews": 1905,
+    "rating": "3.8",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "complete-guide-become-a-six-figure-online-course-instructor_SUBHANALLAH1226": {
+    "subscribers": 55114,
+    "reviews": 192,
+    "rating": "3.8",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "build-successful-e-commerce-stores-with-wordpress-woostify_SUBHANALLAH1226": {
+    "subscribers": 62549,
+    "reviews": 339,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "become-a-six-figure-seo-freelancer-start-getting-clients_SUBHANALLAH1226": {
+    "subscribers": 74848,
+    "reviews": 571,
+    "rating": "4.0",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-business-course_SUBHANALLAH1226": {
+    "subscribers": 29320,
+    "reviews": 187,
+    "rating": "4.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 51,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "build-host-manage-super-fast-wordpress-websites-in-10web_SUBHANALLAH1226": {
+    "subscribers": 67687,
+    "reviews": 364,
+    "rating": "4.2",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "start-a-profitable-discount-coupons-website-passive-income_SUBHANALLAH1226": {
+    "subscribers": 50435,
+    "reviews": 282,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "become-a-six-figure-affiliate-marketer-success-blueprint_SUBHANALLAH1226": {
+    "subscribers": 57252,
+    "reviews": 396,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-art-course_SUBHANALLAH1226": {
+    "subscribers": 54969,
+    "reviews": 584,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-content-writing_SUBHANALLAH1226": {
+    "subscribers": 57618,
+    "reviews": 683,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "print-on-demand-course_SUBHANALLAH1226": {
+    "subscribers": 38803,
+    "reviews": 208,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-content-course_SUBHANALLAH1226": {
+    "subscribers": 52564,
+    "reviews": 482,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-cold-email_SUBHANALLAH1226": {
+    "subscribers": 35588,
+    "reviews": 374,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "python-for-everyone-master-the-basics-of-programming_E6DBFAAC271CB6D068A1": {
+    "subscribers": 37468,
+    "reviews": 784,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-07T08:21:00Z"
+    }
+  },
+  "ai-productivity_SUBHANALLAH1226": {
+    "subscribers": 31804,
+    "reviews": 173,
+    "rating": "3.8",
+    "price": "$22.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "ai-saas-apps_SUBHANALLAH1226": {
+    "subscribers": 44058,
+    "reviews": 275,
+    "rating": "4.3",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-07T08:30:00Z"
+    }
+  },
+  "excel-data-management-and-analysis-for-basic-to-expert-level_DE99F55D55217D1F842D": {
+    "subscribers": 9533,
+    "reviews": 103,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Bright Path",
+    "campaign": null
+  },
+  "microsoft-excel-complete-excel-from-beginner-to-advanced_70072BA87254EA862A65": {
+    "subscribers": 12643,
+    "reviews": 320,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Bright Path",
+    "campaign": null
+  },
+  "canva-masterclass-social-media-t-shirt-video-edit-motion_5C5DF0673D75BDF87EA5": {
+    "subscribers": 30767,
+    "reviews": 293,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": null
+  },
+  "microsoft-word-essential-training-master-the-basics-to-pro_4A6B0B763DC522FE31A2": {
+    "subscribers": 21042,
+    "reviews": 218,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-07T08:21:00Z"
+    }
+  },
+  "exploring-bentley-staad-pro-connect-edition_STAAD_DEC": {
+    "subscribers": 3447,
+    "reviews": 23,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-07T10:18:00Z"
+    }
+  },
+  "learning-solidworks-for-students-engineers-and-designers_SOLID_DEC": {
+    "subscribers": 116670,
+    "reviews": 3440,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-07T10:15:00Z"
+    }
+  },
+  "advanced-autocad-2025-interactive-learning_ADV_ACAD_25": {
+    "subscribers": 8210,
+    "reviews": 47,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "CADCIM Technologies",
+    "campaign": null
+  },
+  "complete-course-in-adobe-photoshop-cc_PHOTOSHOP_DEC": {
+    "subscribers": 100598,
+    "reviews": 978,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-07T10:13:00Z"
+    }
+  },
+  "database-design-development_AIDBDEC26": {
+    "subscribers": 158116,
+    "reviews": 880,
+    "rating": "4.3",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Creative Online School",
+    "campaign": null
+  },
+  "the-complete-da-vinci-resolve-course-beginner-to-filmmaker_6321DF995C64773536B1": {
+    "subscribers": 26945,
+    "reviews": 170,
+    "rating": "3.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-07T08:22:00Z"
+    }
+  },
+  "complete-course-in-catia_CATIA_DEC": {
+    "subscribers": 52840,
+    "reviews": 1140,
+    "rating": "4.3",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-07T10:11:00Z"
+    }
+  },
+  "microsoft-office-mastery-learn-word-excel-and-powerpoint_CB8B71805F22809A219B": {
+    "subscribers": 27721,
+    "reviews": 608,
+    "rating": "4.5",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-07T08:21:00Z"
+    }
+  },
+  "adobe-illustrator-cc-2020-masterclass_ILLU_DEC": {
+    "subscribers": 137570,
+    "reviews": 1576,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "CADCIM Technologies",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-07T10:12:00Z"
+    }
+  },
+  "master-filmora-editing-motion-graphics-and-color-grading_176BCEE8B8C5A20CE0BE": {
+    "subscribers": 22944,
+    "reviews": 104,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-07T08:22:00Z"
+    }
   }
 }
