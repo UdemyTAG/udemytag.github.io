@@ -46142,5 +46142,554 @@
       "rem": 4,
       "end": "2027-01-07T08:22:00Z"
     }
+  },
+  "vibe-coding-mastery-build-with-ai-ship-with-flow-in-3-days_DECFREE01": {
+    "subscribers": 2582,
+    "reviews": 7,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "agentic-ai-bootcamp-build-autonomous-ai-systems-in-3-days_DECFREE01": {
+    "subscribers": 2566,
+    "reviews": 4,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "sap-ai-engineering-bootcamp-joule-ai-core-apps_DECFREE02": {
+    "subscribers": 2570,
+    "reviews": 22,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-agents-for-cloud-infrastructure_DECFREE03": {
+    "subscribers": 2645,
+    "reviews": 9,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 19,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-for-business-leaders-strategy-genai-automation_DECFREE02": {
+    "subscribers": 2348,
+    "reviews": 8,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": null
+  },
+  "generative-ai-for-business-leaders-and-executives_DECFREE03": {
+    "subscribers": 12947,
+    "reviews": 105,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified-master-in-agentic-ai_DECFREE03": {
+    "subscribers": 24076,
+    "reviews": 686,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations_DECFREE03": {
+    "subscribers": 8026,
+    "reviews": 57,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-hero-a-12-month-journey-taking-you-from-zero-to-expert_DECFREE01": {
+    "subscribers": 20796,
+    "reviews": 326,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified-nvidia-ai-expert_DECFREE02": {
+    "subscribers": 13656,
+    "reviews": 234,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "complete-guide-ai-infrastructure_DECFREE03": {
+    "subscribers": 19559,
+    "reviews": 362,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "cybersecurity-101-foundations-for-absolute-beginners_DECFREE01": {
+    "subscribers": 34343,
+    "reviews": 3799,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "quantum-computing-for-decision-makers-executive-essentials_DECFREE03": {
+    "subscribers": 14305,
+    "reviews": 369,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "rag-strategy-execution-build-enterprise-knowledge-systems_DECFREE02": {
+    "subscribers": 20704,
+    "reviews": 431,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Gourav J. Shah, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mcp-for-leaders-architecting-context-driven-ai_DECFREE02": {
+    "subscribers": 23306,
+    "reviews": 1719,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "chief-ai-officer-program-lead-ai-strategy-governance_DECFREE02": {
+    "subscribers": 27697,
+    "reviews": 1448,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid, Bayt Al Hikmah",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "dcf-valuation-complete-course_BDC49E30E93BA4A49EE0": {
+    "subscribers": 8025,
+    "reviews": 65,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Financial Analysts",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-07T19:23:00Z"
+    }
+  },
+  "bank-reconciliation-from-fundamentals-to-advanced-technique_C97FB756364A8BB48316": {
+    "subscribers": 6416,
+    "reviews": 92,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Financial Analysts",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-07T19:22:00Z"
+    }
+  },
+  "internal-auditing-principles-practices-and-applications_2B75E1F0AF842F00220E": {
+    "subscribers": 8221,
+    "reviews": 137,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Financial Analysts",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-07T19:20:00Z"
+    }
+  },
+  "ceo-masterclass_DECFREE02": {
+    "subscribers": 11257,
+    "reviews": 76,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 89,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-product-manager-certificate_DECFREE02": {
+    "subscribers": 14739,
+    "reviews": 604,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 67,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "100-ai-agents_DECFREE01": {
+    "subscribers": 56822,
+    "reviews": 1416,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Vivian Aranha, School of AI, Arjun Vaid, Bayt Al Hikmah",
+    "campaign": null
+  },
+  "mistral-ai-development-mistral-langchain-ollama_DECFREE03": {
+    "subscribers": 20816,
+    "reviews": 180,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-quantum-computing-mastery-from-zero-to-expert-bootcamp_DECFREE02": {
+    "subscribers": 30655,
+    "reviews": 265,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 55,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "fostering-creativity-in-children_DEC2026FREE1": {
+    "subscribers": 59786,
+    "reviews": 308,
+    "rating": "4.4",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Libby Seery, Susmita Dutta, Ash Akshay Goel",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-07T21:12:00Z"
+    }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree08": {
+    "subscribers": 6408,
+    "reviews": 81,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "learn-rpa-microsoft-power-automate-step-by-step_DECFREE02": {
+    "subscribers": 4075,
+    "reviews": 206,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "become-rpa-solution-architect-in-30-days_DECFREE01": {
+    "subscribers": 7012,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "mastering-microsoft-copilot-studio-future-of-ai-agents_DECFREE02": {
+    "subscribers": 3196,
+    "reviews": 146,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "claude-certified-developer-foundations-ccdv-f-certification_DECFREE03": {
+    "subscribers": 1856,
+    "reviews": 19,
+    "rating": "3.7",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "microsoft-power-automate-desktop-tutorials-for-beginners_DECFREE03": {
+    "subscribers": 18843,
+    "reviews": 2617,
+    "rating": "4.5",
+    "price": "$84.99",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": null
+  },
+  "pl-500-microsoft-power-automate-rpa-developer-certification_DECFREE03": {
+    "subscribers": 1300,
+    "reviews": 5,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Happy Bots Future of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "microsoft-power-automate-desktop-course-zero-to-expert-2_DECFREE03": {
+    "subscribers": 14842,
+    "reviews": 303,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "power-automate-desktop-course-intelligent-automation_DECFREE03": {
+    "subscribers": 11632,
+    "reviews": 388,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "python-complete-course-and-flask-framework-html-2024-edition_307F4CB078CF274CFDB7": {
+    "subscribers": 60034,
+    "reviews": 906,
+    "rating": "4.5",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-08T02:37:00Z"
+    }
+  },
+  "blue-prism-beginners-course-step-by-step_DECFREE03": {
+    "subscribers": 10647,
+    "reviews": 70,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Learning Technologies [120000+ Students Globally]",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2027-01-01T08:00:00Z"
+    }
+  },
+  "machine-learning-ai-neural-networks-a-complete-course_DD1289BD5F361D0580FB": {
+    "subscribers": 5121,
+    "reviews": 14,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "mysql-database-management-create-manage-query-database_57CD5148CEB1412D360E": {
+    "subscribers": 4503,
+    "reviews": 38,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "php-master-php-for-back-end-web-development-with-mysql_D43585E2235443D2F1D9": {
+    "subscribers": 2242,
+    "reviews": 1,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-01T06:46:00Z"
+    }
+  },
+  "chatgpt-masterclass-the-complete-guide-u_1C6C9DAE411DDA0DCC92": {
+    "subscribers": 2393,
+    "reviews": 13,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-01T07:02:00Z"
+    }
+  },
+  "postgresql-for-developers-design-query-scale-databases_33CCB728ADB853D3B3FF": {
+    "subscribers": 8356,
+    "reviews": 48,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-04T05:49:00Z"
+    }
+  },
+  "the-complete-excel-pivot-table-data-analysis-and-reporting_80290E813C8D6615804A": {
+    "subscribers": 6087,
+    "reviews": 50,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-04T05:39:00Z"
+    }
+  },
+  "mastering-excel-data-visualization-with-design-chart-graph_0EF4F4B71729597681FA": {
+    "subscribers": 5312,
+    "reviews": 34,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-04T05:39:00Z"
+    }
+  },
+  "the-complete-microsoft-excel-course-beginner-to-advanced_F00699EABC860B49D791": {
+    "subscribers": 4990,
+    "reviews": 61,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-04T05:39:00Z"
+    }
+  },
+  "product-owner-certification-exam-prep_762E84C153BAB4E36F16": {
+    "subscribers": 9787,
+    "reviews": 35,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-01T11:58:00Z"
+    }
   }
 }
