@@ -46691,5 +46691,331 @@
       "rem": 69,
       "end": "2027-01-01T11:58:00Z"
     }
+  },
+  "beginner-ui-ux-youtube-design-course-from-scratch-in-figma_5D9D607C452B09EDEAEF": {
+    "subscribers": 13476,
+    "reviews": 111,
+    "rating": "4.2",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "essential-canva-course-for-graphics-design-learn-in-2-hour_F3CA13326D0F73B42BCF": {
+    "subscribers": 59533,
+    "reviews": 1274,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-08T06:33:00Z"
+    }
+  },
+  "essential-excel-with-tips-trick-shortcuts-and-job-success_1429E126414C0F3E291D": {
+    "subscribers": 54220,
+    "reviews": 609,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2027-01-08T06:33:00Z"
+    }
+  },
+  "learn-chatgpt-midjourney-ai-and-use-it-for-passive-income_2D1E7BACDD42E2A7925E": {
+    "subscribers": 55046,
+    "reviews": 601,
+    "rating": "3.8",
+    "price": "$22.99",
+    "isFree": true,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2027-01-08T06:33:00Z"
+    }
+  },
+  "handling-sensitive-information-in-caregiving_78CF688367A3FACEC285": {
+    "subscribers": 2272,
+    "reviews": 9,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Global Skills Network",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2026-12-31T04:05:00Z"
+    }
+  },
+  "advanced-ms-word-excel-powerpoint-course-for-job-success_EA1B05C48A2D4B1F6314": {
+    "subscribers": 39834,
+    "reviews": 676,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "adobe-premiere-pro-cc-for-video-editing-from-novice-to-exper_940A35632A362850C1BB": {
+    "subscribers": 50336,
+    "reviews": 374,
+    "rating": "4.3",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-08T06:33:00Z"
+    }
+  },
+  "web-design-course-with-html-css-and-wordpress_0F74CD5C54C8C24E5F19": {
+    "subscribers": 42209,
+    "reviews": 790,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Manuel Tudu",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-08T06:33:00Z"
+    }
+  },
+  "php-with-mysql-2022-build-php-and-mysql-projects_PHPMYSQLPROJECTS79": {
+    "subscribers": 45548,
+    "reviews": 260,
+    "rating": "4.3",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "advanced-powerpoint-masterclass-for-professionals_FBB399C46C9AAAC2DBBF": {
+    "subscribers": 26694,
+    "reviews": 304,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "aws-essentials-a-complete-beginners-guide_A5DC8AD1FAB1A4D63FC2": {
+    "subscribers": 43417,
+    "reviews": 684,
+    "rating": "4.1",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-08T07:50:00Z"
+    }
+  },
+  "rank-your-social-media-and-go-viral-be-social-media-master_F3B60765835BC4E717AB": {
+    "subscribers": 28020,
+    "reviews": 182,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "python-machine-learning-from-beginner-to-pro_32A00B70D03EEE858F83": {
+    "subscribers": 43748,
+    "reviews": 813,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-08T07:50:00Z"
+    }
+  },
+  "master-logo-design-with-photoshop-illustrator-zero-to-pro_3FE1A0B61F6B5C842FC4": {
+    "subscribers": 29505,
+    "reviews": 197,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-08T07:50:00Z"
+    }
+  },
+  "ultimate-youtube-blueprint-proven-tactics-channel-success_56059DF22F0D84611BBC": {
+    "subscribers": 29176,
+    "reviews": 172,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-08T08:02:00Z"
+    }
+  },
+  "adobe-illustrator-essentials-design-like-a-pro-in-days_7896C7B79A21411243E4": {
+    "subscribers": 26150,
+    "reviews": 152,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2027-01-08T08:02:00Z"
+    }
+  },
+  "adobe-after-effects-from-beginner-to-motion-master_E9E1696B780D2C035782": {
+    "subscribers": 25061,
+    "reviews": 138,
+    "rating": "4.4",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-08T08:02:00Z"
+    }
+  },
+  "advanced-adobe-premiere-pro-add-hollywood-level-effects_905A565EBDE54A722A33": {
+    "subscribers": 27352,
+    "reviews": 124,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-08T08:02:00Z"
+    }
+  },
+  "home-staging-interior-design_B0FD861BC2CAC43C74E8": {
+    "subscribers": 6722,
+    "reviews": 95,
+    "rating": "4.0",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "ExpertEase Global",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "adobe-illustrator-essentials-zero-to-hero-for-beginners_3C1BF3F489C9C6615EC0": {
+    "subscribers": 26579,
+    "reviews": 147,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-08T08:02:00Z"
+    }
+  },
+  "advanced-adobe-after-effects-become-vfx-motion-expert_E65FC2F362745D34D1BD": {
+    "subscribers": 28372,
+    "reviews": 156,
+    "rating": "4.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-08T08:02:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF99E67": {
+    "subscribers": 9314,
+    "reviews": 197,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "database-course_AIDBDEC26": {
+    "subscribers": 252001,
+    "reviews": 2149,
+    "rating": "4.1",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Creative Online School",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "water-resources-management_13871DF29C7121991A10": {
+    "subscribers": 903,
+    "reviews": 6,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Green Courses",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-07T21:16:00Z"
+    }
+  },
+  "the-future-of-work-job_95019222D92DFD74CCB7": {
+    "subscribers": 3601,
+    "reviews": 33,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Green Courses",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2027-01-07T22:05:00Z"
+    }
+  },
+  "become-master-in-uipath-world_Decfree08": {
+    "subscribers": 3682,
+    "reviews": 32,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
   }
 }
