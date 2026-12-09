@@ -47017,5 +47017,642 @@
     "isFree": false,
     "instructors": "Learning Technologies [120000+ Students worldwide]",
     "campaign": null
+  },
+  "email-marketing-that-converts-write-campaigns-people-open_DECFREE03": {
+    "subscribers": 1377,
+    "reviews": 2,
+    "rating": "3.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "high-converting-funnel-marketing-turn-clicks-into-customers_DECFREE03": {
+    "subscribers": 1308,
+    "reviews": 1,
+    "rating": "1.0",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "trendjacking-101-turn-viral-moments-into-brand-growth_DECFREE03": {
+    "subscribers": 1402,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "digital-marketing-build-a-full-stack-growth-system_DECFREE03": {
+    "subscribers": 1483,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ab-210-microsoft-dynamics-365-sales-ai-consultant-associate-q_DECFREE03": {
+    "subscribers": 1328,
+    "reviews": 1,
+    "rating": "4.0",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Arjun Vaid, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "personal-brand-marketing-build-authority-and-audience_DECFREE03": {
+    "subscribers": 1449,
+    "reviews": 1,
+    "rating": "3.5",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "chief-data-ai-officer-cdaio-executive-mastery_DECFREE01": {
+    "subscribers": 1502,
+    "reviews": 4,
+    "rating": "1.8",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "chief-technology-officercto-mastery-program_DECFREE03": {
+    "subscribers": 21540,
+    "reviews": 457,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-engineer-professional-certificate-course_DECFREE01": {
+    "subscribers": 25610,
+    "reviews": 244,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-engineer-explorer-certificate-course_DECFREE03": {
+    "subscribers": 21819,
+    "reviews": 325,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ai-engineer-associate-certificate-course_DECFREE01": {
+    "subscribers": 21520,
+    "reviews": 120,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ml-ai-beginners-course_DECFREE01": {
+    "subscribers": 16649,
+    "reviews": 279,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Linus D'Souza",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ai-product-manager-explorer-certificate_DECFREE03": {
+    "subscribers": 17941,
+    "reviews": 129,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "generative-ai-foundational-certificate-course_DECFREE01": {
+    "subscribers": 16470,
+    "reviews": 464,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ceo-masterclass_DECFREE01": {
+    "subscribers": 11292,
+    "reviews": 76,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-product-manager-certificate_DECFREE03": {
+    "subscribers": 14766,
+    "reviews": 604,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "data-science-ai-mastery-100-days-to-career-success_DECFREE01": {
+    "subscribers": 12459,
+    "reviews": 45,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "complete-rag-bootcamp-build-optimize-and-deploy-ai-apps_DECFREE01": {
+    "subscribers": 11645,
+    "reviews": 55,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "senior-executive-program-ai-robotics-and-systems_DECFREE02": {
+    "subscribers": 8320,
+    "reviews": 29,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 86,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "generative-ai-engineering-with-openai-anthropic_DECFREE01": {
+    "subscribers": 10626,
+    "reviews": 45,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "essential-ai-guide-from-fundamentals-to-real-world-impact_DECFREE01": {
+    "subscribers": 7449,
+    "reviews": 21,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "artificial-intelligence-journey-beginner-to-pro_DECFREE02": {
+    "subscribers": 13960,
+    "reviews": 300,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "coding-the-brain-ai-machine-learning-for-bcis_DECFREE03": {
+    "subscribers": 7910,
+    "reviews": 20,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "passive-income-playbook-ai-tools-automation-more_DECFREE01": {
+    "subscribers": 9307,
+    "reviews": 47,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "applied-prompt-engineering-for-ai-systems_DECFREE03": {
+    "subscribers": 7587,
+    "reviews": 25,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "neural-signal-processing-applied-ai_DECFREE03": {
+    "subscribers": 5970,
+    "reviews": 20,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "the-ultimate-ai-engineer-job-preparation-course-2026_DECFREE01": {
+    "subscribers": 7502,
+    "reviews": 48,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "full-stack-ai-engineer-2026-generative-ai-llms-iii_DECFREE02": {
+    "subscribers": 8926,
+    "reviews": 47,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "modern-nlp-for-ai-engineers-data-scientists_DECFREE01": {
+    "subscribers": 7896,
+    "reviews": 18,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ai-enginner-2026-complete-course-gen-ai-deep-machine-llm_DECFREE01": {
+    "subscribers": 9132,
+    "reviews": 102,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "product-management-for-ai-data-science_DECFREE03": {
+    "subscribers": 4908,
+    "reviews": 22,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "clawdbot-build-real-world-ai-agents-without-coding_DECFREE01": {
+    "subscribers": 5828,
+    "reviews": 29,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ai-security-governance-compliance_DECFREE01": {
+    "subscribers": 6302,
+    "reviews": 122,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ai-driven-cybersecurity-automation_DECFREE01": {
+    "subscribers": 5653,
+    "reviews": 19,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "python-and-django-for-beginners_D1E6CDEC6AC9D562DECF": {
+    "subscribers": 314413,
+    "reviews": 2948,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "python-for-thinkers-concepts-logic-and-real-world-apps_DECFREE01": {
+    "subscribers": 5644,
+    "reviews": 23,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified_generative_ai_architect_with_knowledge_graphs_DECFREE01": {
+    "subscribers": 20044,
+    "reviews": 107,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "custom-chatgpt-publishing-ai-bootcamp-masterclass_DECFREE01": {
+    "subscribers": 34434,
+    "reviews": 238,
+    "rating": "4.5",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "rust-programming-bootcamp_DECFREE01": {
+    "subscribers": 26792,
+    "reviews": 144,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-deepscaler-build-deploy-ai-models-with-ollama_DECFREE03": {
+    "subscribers": 23113,
+    "reviews": 113,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "full-stack-ai-with-ollama-llama-deepseek-mistral-phi_DECFREE01": {
+    "subscribers": 31809,
+    "reviews": 266,
+    "rating": "4.6",
+    "price": "$22.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ncp-aii-nvidia-certified-professional-ai-infrastructure_DECFREE03": {
+    "subscribers": 10878,
+    "reviews": 124,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mistral-ai-development-mistral-langchain-ollama_DECFREE02": {
+    "subscribers": 20911,
+    "reviews": 180,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "quantum-computing-kitchen_DECFREE03": {
+    "subscribers": 14766,
+    "reviews": 51,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mcp-for-leaders-architecting-context-driven-ai_DECFREE01": {
+    "subscribers": 23398,
+    "reviews": 1721,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "rag-strategy-execution-build-enterprise-knowledge-systems_DECFREE01": {
+    "subscribers": 20848,
+    "reviews": 431,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Gourav J. Shah, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "cybersecurity-101-foundations-for-absolute-beginners_DECFREE02": {
+    "subscribers": 34501,
+    "reviews": 3804,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI, Bayt Al Hikmah",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "presentations-with-chatgpt-aec_30B026DB1766577A201F": {
+    "subscribers": 21265,
+    "reviews": 189,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-08T10:43:00Z"
+    }
+  },
+  "complete-guide-ai-infrastructure_DECFREE01": {
+    "subscribers": 19636,
+    "reviews": 362,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-02T00:00:00Z"
+    }
   }
 }
