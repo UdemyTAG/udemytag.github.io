@@ -48249,5 +48249,348 @@
       "rem": null,
       "end": "2026-12-12T08:00:00Z"
     }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree10": {
+    "subscribers": 6492,
+    "reviews": 82,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree10": {
+    "subscribers": 3707,
+    "reviews": 33,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "generative-ai-mastery-chatgpt-gemini-deepseek-and-copilot_B5D1748167C5B739F06E": {
+    "subscribers": 4463,
+    "reviews": 24,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "go-programming-the-complete-guide-to-golang-development_DCD3163FB6D25CC8446F": {
+    "subscribers": 5870,
+    "reviews": 15,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "adobe-premiere-pro-made-easy-step-by-step-guide_532CE99704324FA27B93": {
+    "subscribers": 3856,
+    "reviews": 5,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "microsoft-excel-data-analysis-management-and-visualization_D0757BAB1044BEF98F56": {
+    "subscribers": 3727,
+    "reviews": 24,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "python-and-django-framework-and-html-5-complete-course-2022_FD864882E6E8B9236396": {
+    "subscribers": 106991,
+    "reviews": 1261,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "illustrator-t-shirt-design-mastery-from-concept-to-print_8D6EBA867F7BAE53442F": {
+    "subscribers": 3126,
+    "reviews": 3,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "canva-graphic-design-and-social-media-content-mastery_0E71C9C0EE2ED6FD39A8": {
+    "subscribers": 3477,
+    "reviews": 9,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "graphics-design-and-video-editing-course-for-beginner_DC2D9CDAADBF6B1BFE91": {
+    "subscribers": 50244,
+    "reviews": 335,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-10T06:10:00Z"
+    }
+  },
+  "graphics-design-videoediting-course_01BC651EF69267EEF596": {
+    "subscribers": 47213,
+    "reviews": 391,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Nerding I/O, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2027-01-10T06:10:00Z"
+    }
+  },
+  "adobe-premiere-pro-cc-video-editing-course-for-beginners_A7C31E672C2033D6FAED": {
+    "subscribers": 48333,
+    "reviews": 292,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-10T06:10:00Z"
+    }
+  },
+  "learn-microsoft-office-with-chatgpt-gemini-and-copilot_FF0319EF8001CAAF586F": {
+    "subscribers": 6460,
+    "reviews": 49,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "ms-office-with-canva-word-excel-powerpoint-canva-all-in-one_B9CE155C45FD3BC714CD": {
+    "subscribers": 10203,
+    "reviews": 104,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "microsoft-office-and-google-workspace-masterclass_C95505DD219CAEC2FA03": {
+    "subscribers": 10747,
+    "reviews": 113,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "complete-microsoft-word-excel-powerpoint-course_373909A6A260248660BC": {
+    "subscribers": 38315,
+    "reviews": 1045,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Nerding I/O, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-10T06:10:00Z"
+    }
+  },
+  "web-design-for-beginner-to-advanced_AB5C0035402E9C78C3DA": {
+    "subscribers": 44774,
+    "reviews": 707,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Manuel Tudu",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-10T06:11:00Z"
+    }
+  },
+  "adobe-graphics-design-video-editing_76B357E2A3FCECB31581": {
+    "subscribers": 47564,
+    "reviews": 333,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-10T06:11:00Z"
+    }
+  },
+  "ultimate-guide-to-creating-presentations-with-powerpoint_09F907D6FEFB294FC19B": {
+    "subscribers": 24144,
+    "reviews": 153,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "microsoft-word-mastery-essential-skill-for-job-and-business_85CF546996EB96A2E3BF": {
+    "subscribers": 27484,
+    "reviews": 376,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "excel-for-everyone-essential-skills-for-work-and-life_8F158ADCFDEFC50C40B2": {
+    "subscribers": 33360,
+    "reviews": 614,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "the-complete-capcut-course-beginner-to-pro_4EF1326FB9354E925D73": {
+    "subscribers": 31860,
+    "reviews": 297,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "comprehensive-davinci-resolve-with-color-grading-masterclass_7F835EC8B35F6075C246": {
+    "subscribers": 25441,
+    "reviews": 164,
+    "rating": "3.7",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-10T06:39:00Z"
+    }
+  },
+  "complete-ms-office-course-masterclass-beginner-to-advanced_C7D4AA58518F12F0E55A": {
+    "subscribers": 31646,
+    "reviews": 669,
+    "rating": "4.4",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-10T06:40:00Z"
+    }
+  },
+  "fiverr-freelancing-for-absolute-beginners-basic-to-advance_0522F2234C88F178CEEF": {
+    "subscribers": 23341,
+    "reviews": 136,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "wordpress-elementor-course-develop-site-without-coding_E9520FF2F86194318580": {
+    "subscribers": 40807,
+    "reviews": 297,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
+  },
+  "statistics-and-hypothesis-testing-for-data-science_808B360EB0F6590D2FA9": {
+    "subscribers": 38148,
+    "reviews": 689,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Meritshot Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-12T08:00:00Z"
+    }
   }
 }
