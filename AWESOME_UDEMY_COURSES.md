@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Advanced Microsoft Word With Job Success** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-microsoft-word-with-job-success/) |
-| 2 | **Essential Lightroom Course for Beginner to Advanced** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-lightroom-course-for-beginner-to-advanced/) |
-| 3 | **Learn Blockchain and Crypto from Beginning** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-blockchain-and-crypto-from-beginning/) |
-| 4 | **Advanced PowerPoint Course For Professional and Job Success** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-powerpoint-course-for-professional-and-job-success/) |
-| 5 | **Adobe Illustrator Course For Beginner** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-illustrator-course-for-beginner/) |
-| 6 | **Advanced Excel Course for Job and Real World** | `Business` | ⭐ 3.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-excel-course-for-job-and-real-world/) |
-| 7 | **The Complete Guide to Instagram Marketing for Businesses** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-guide-to-instagram-marketing-for-businesses/) |
-| 8 | **The Complete T-Shirt Design Toolkit: PS, AI & Canva** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-t-shirt-design-toolkit-ps-ai-canva/) |
-| 9 | **The Complete Photo Editing Masterclass With Adobe and Canva** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-photo-editing-masterclass-with-adobe-and-canva/) |
-| 10 | **Sourcing Assessing Talent Ultimate Guide for Recruiters [EN]** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/sourcing-assessing-talent-ultimate-guide-for-recruiters-en/) |
-| 11 | **Chief Revenue Officer and VP of Sales (CRO, CSO, B2B) [EN]** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-revenue-officer-and-vp-of-sales-cro-cso-b2b-en/) |
-| 12 | **Corporate University: Stop Training Nobody Uses, 470+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/corporate-university-stop-training-nobody-uses-470-tools/) |
-| 13 | **Workplace Grievances, Misconduct, Discipline for HR** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-grievances-misconduct-discipline-for-hr/) |
-| 14 | **Interview Scorecard Playbook: Hire on Evidence, 360+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/interview-scorecard-playbook-hire-on-evidence-360-tools/) |
-| 15 | **RecruitGPT Master AI + ChatGPT for Recruiting Sourcing [EN]** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitgpt-master-ai-chatgpt-for-recruiting-sourcing-en/) |
-| 16 | **Resilient Teambuilding: Overcome Challenges Together [EN]** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/resilient-teambuilding-overcome-challenges-together-en/) |
-| 17 | **Career Resilience: From Burnout to Next Role, 270+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/career-resilience-from-burnout-to-next-role-270-tools/) |
-| 18 | **Capacity Planning: Prove You Need More People, 360+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/capacity-planning-prove-you-need-more-people-360-tools/) |
-| 19 | **AI Agents for Recruiters: Trusted Sourcing, 180+ Tools** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-agents-for-recruiters-trusted-sourcing-180-tools/) |
-| 20 | **Recruitment Marketing: Reach Passive Candidates, 420+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitment-marketing-reach-passive-candidates-420-tools/) |
-| 21 | **EVP: Employer Value Proposition People Believe, 330+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/evp-employer-value-proposition-people-believe-330-tools/) |
-| 22 | **Master the Blender for Game Art, Film & Design** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-the-blender-for-game-art-film-design/) |
-| 23 | **Pro Photo Editing With Photoshop Illustrator Lightroom Canva** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/pro-photo-editing-with-photoshop-illustrator-lightroom-canva/) |
-| 24 | **Social Media Mastery Comprehensive Social Media Success** | `Marketing` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-media-mastery-comprehensive-social-media-success/) |
-| 25 | **Organizational Design: Build Agile Scalable Structures [EN]** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-design-build-agile-scalable-structures-en/) |
-| 26 | **Diseño Organizacional: menos caos, 48 herramientas [ES]** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/diseno-organizacional-menos-caos-48-herramientas-es/) |
-| 27 | **Coaching Skills for Managers: GROW, Feedback, 1:1, 210 Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/coaching-skills-for-managers-grow-feedback-1-1-210-tools/) |
-| 28 | **Capcut Video Editing for Social Media Reels Shorts Videos** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-video-editing-for-social-media-reels-shorts-videos/) |
-| 29 | **Google Sheets Bootcamp Boost Productivity Expert in Cloud** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-sheets-bootcamp-boost-productivity-expert-in-cloud/) |
-| 30 | **Build from Scratch a Modern REST API with PHP 8** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-from-scratch-a-modern-rest-api-with-php-8/) |
-| 31 | **Learn PL-500 Power Automate RPA Developer Associate** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-pl-500-power-automate-rpa-developer-associate/) |
-| 32 | **Advanced RPA - Microsoft Power Automate With AI Builder** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-rpa-microsoft-power-automate-with-ai-builder/) |
-| 33 | **MCP for Leaders: Architecting Context-Driven AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mcp-for-leaders-architecting-context-driven-ai/) |
-| 34 | **RAG Strategy & Execution: Build Enterprise Knowledge Systems** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/rag-strategy-execution-build-enterprise-knowledge-systems/) |
-| 35 | **Presentations with ChatGPT** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/presentations-with-chatgpt/) |
-| 36 | **The Complete Guide to AI Infrastructure: Zero to Hero** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-guide-to-ai-infrastructure-zero-to-hero/) |
-| 37 | **All-in-One Microsoft Office Course: Excel, Word & PowerPoint** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/all-in-one-microsoft-office-course-excel-word-powerpoint/) |
-| 38 | **Hands On Excel VBA Macros: Automate Daily Tasks in Minutes** | `Business` | ⭐ 3.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/hands-on-excel-vba-macros-automate-daily-tasks-in-minutes/) |
-| 39 | **Object Recognition Project Using Python & Teachable Machine** | `Development` | ⭐ 3.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/object-recognition-project-using-python-teachable-machine/) |
-| 40 | **Complete Object Detection Using YOLOv7 Project From Scratch** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-object-detection-using-yolov7-project-from-scratch/) |
+| 1 | **Graphics Design and Video Editing Course for Beginner** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/graphics-design-and-video-editing-course-for-beginner/) |
+| 2 | **Essential Photoshop Course for Beginner To Advanced** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-photoshop-course-for-beginner-to-advanced/) |
+| 3 | **Adobe Premiere Pro CC Video Editing  Course For Beginners** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-course-for-beginners/) |
+| 4 | **Complete Microsoft Word Excel PowerPoint Course** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-microsoft-word-excel-powerpoint-course/) |
+| 5 | **Web Design Course For Beginner to Advanced** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/web-design-course-for-beginner-to-advanced/) |
+| 6 | **Essential Photoshop Course Beginner to Intermediate** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-photoshop-course-beginner-to-intermediate/) |
+| 7 | **Comprehensive DaVinci Resolve With Color Grading Masterclass** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/comprehensive-davinci-resolve-with-color-grading-masterclass/) |
+| 8 | **Complete MS Office Course Masterclass: Beginner to Advanced** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-ms-office-course-masterclass-beginner-to-advanced/) |
+| 9 | **The Complete Guide to Instagram Marketing for Businesses** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-guide-to-instagram-marketing-for-businesses/) |
+| 10 | **The Complete T-Shirt Design Toolkit: PS, AI & Canva** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-t-shirt-design-toolkit-ps-ai-canva/) |
+| 11 | **The Complete Photo Editing Masterclass With Adobe and Canva** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-photo-editing-masterclass-with-adobe-and-canva/) |
+| 12 | **Sourcing Assessing Talent Ultimate Guide for Recruiters [EN]** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/sourcing-assessing-talent-ultimate-guide-for-recruiters-en/) |
+| 13 | **Chief Revenue Officer and VP of Sales (CRO, CSO, B2B) [EN]** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-revenue-officer-and-vp-of-sales-cro-cso-b2b-en/) |
+| 14 | **Corporate University: Stop Training Nobody Uses, 470+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/corporate-university-stop-training-nobody-uses-470-tools/) |
+| 15 | **Workplace Grievances, Misconduct, Discipline for HR** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-grievances-misconduct-discipline-for-hr/) |
+| 16 | **Interview Scorecard Playbook: Hire on Evidence, 360+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/interview-scorecard-playbook-hire-on-evidence-360-tools/) |
+| 17 | **RecruitGPT Master AI + ChatGPT for Recruiting Sourcing [EN]** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitgpt-master-ai-chatgpt-for-recruiting-sourcing-en/) |
+| 18 | **Resilient Teambuilding: Overcome Challenges Together [EN]** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/resilient-teambuilding-overcome-challenges-together-en/) |
+| 19 | **Career Resilience: From Burnout to Next Role, 270+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/career-resilience-from-burnout-to-next-role-270-tools/) |
+| 20 | **Capacity Planning: Prove You Need More People, 360+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/capacity-planning-prove-you-need-more-people-360-tools/) |
+| 21 | **AI Agents for Recruiters: Trusted Sourcing, 180+ Tools** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-agents-for-recruiters-trusted-sourcing-180-tools/) |
+| 22 | **Recruitment Marketing: Reach Passive Candidates, 420+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitment-marketing-reach-passive-candidates-420-tools/) |
+| 23 | **EVP: Employer Value Proposition People Believe, 330+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/evp-employer-value-proposition-people-believe-330-tools/) |
+| 24 | **Master the Blender for Game Art, Film & Design** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-the-blender-for-game-art-film-design/) |
+| 25 | **Pro Photo Editing With Photoshop Illustrator Lightroom Canva** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/pro-photo-editing-with-photoshop-illustrator-lightroom-canva/) |
+| 26 | **Social Media Mastery Comprehensive Social Media Success** | `Marketing` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-media-mastery-comprehensive-social-media-success/) |
+| 27 | **Organizational Design: Build Agile Scalable Structures [EN]** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-design-build-agile-scalable-structures-en/) |
+| 28 | **Diseño Organizacional: menos caos, 48 herramientas [ES]** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/diseno-organizacional-menos-caos-48-herramientas-es/) |
+| 29 | **Coaching Skills for Managers: GROW, Feedback, 1:1, 210 Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/coaching-skills-for-managers-grow-feedback-1-1-210-tools/) |
+| 30 | **Capcut Video Editing for Social Media Reels Shorts Videos** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-video-editing-for-social-media-reels-shorts-videos/) |
+| 31 | **Google Sheets Bootcamp Boost Productivity Expert in Cloud** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-sheets-bootcamp-boost-productivity-expert-in-cloud/) |
+| 32 | **Build from Scratch a Modern REST API with PHP 8** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-from-scratch-a-modern-rest-api-with-php-8/) |
+| 33 | **MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/) |
+| 34 | **Become Master in UiPath World** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-master-in-uipath-world/) |
+| 35 | **Forward Deployed Engineer (FDE) Crash course 2027-28** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/forward-deployed-engineer-fde-crash-course-2027-28/) |
+| 36 | **Generative AI Mastery: ChatGPT, Gemini, DeepSeek and Copilot** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/generative-ai-mastery-chatgpt-gemini-deepseek-and-copilot/) |
+| 37 | **GO Programming: The Complete Guide to Golang Development** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/go-programming-the-complete-guide-to-golang-development/) |
+| 38 | **Adobe Premiere Pro Made Easy: Step by Step Guide** | `Design` | ⭐ 3.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-made-easy-step-by-step-guide/) |
+| 39 | **Microsoft Excel: Data Analysis, Management and Visualization** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-excel-data-analysis-management-and-visualization/) |
+| 40 | **Python And Django Framework And HTML 5 Complete Course 2022** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-and-django-framework-and-html-5-complete-course-2022/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
