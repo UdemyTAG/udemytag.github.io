@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Canva for Social Media Graphic Design and Video Editing** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/canva-for-social-media-graphic-design-and-video-editing/) |
-| 2 | **The Ultimate Filmora Video Editing Course: Beginner to Pro** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-filmora-video-editing-course-beginner-to-pro/) |
-| 3 | **Learn Graphic Design with Photoshop Illustrator and InDesign** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-graphic-design-with-photoshop-illustrator-and-indesign/) |
-| 4 | **The Ultimate Microsoft Word: Essential Comprehensive Guide** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-microsoft-word-essential-comprehensive-guide/) |
-| 5 | **Social Media Graphics Design and Video Editing in Canva** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-media-graphics-design-and-video-editing-in-canva/) |
-| 6 | **The Ultimate Microsoft Excel: Essential Comprehensive Guide** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-microsoft-excel-essential-comprehensive-guide/) |
-| 7 | **Learn T-Shirt Design with Photoshop Illustrator and  Canva** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-t-shirt-design-with-photoshop-illustrator-and-canva/) |
-| 8 | **No Oil Cooking Recipes - Eat Healthy! Live Strong!** | `Personal Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/no-oil-cooking-recipes-eat-healthy-live-strong/) |
-| 9 | **The Complete Video Editing Bootcamp from Beginning to Expert** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-video-editing-bootcamp-from-beginning-to-expert/) |
-| 10 | **Professional Diploma in Procurement** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-procurement/) |
-| 11 | **Graphics Design and Video Editing Course for Beginner** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/graphics-design-and-video-editing-course-for-beginner/) |
-| 12 | **Essential Photoshop Course for Beginner To Advanced** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-photoshop-course-for-beginner-to-advanced/) |
-| 13 | **Adobe Premiere Pro CC Video Editing  Course For Beginners** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-course-for-beginners/) |
-| 14 | **Complete Microsoft Word Excel PowerPoint Course** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-microsoft-word-excel-powerpoint-course/) |
-| 15 | **Web Design Course For Beginner to Advanced** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/web-design-course-for-beginner-to-advanced/) |
-| 16 | **Essential Photoshop Course Beginner to Intermediate** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-photoshop-course-beginner-to-intermediate/) |
-| 17 | **Comprehensive DaVinci Resolve With Color Grading Masterclass** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/comprehensive-davinci-resolve-with-color-grading-masterclass/) |
-| 18 | **Complete MS Office Course Masterclass: Beginner to Advanced** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-ms-office-course-masterclass-beginner-to-advanced/) |
-| 19 | **The Complete T-Shirt Design Toolkit: PS, AI & Canva** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-t-shirt-design-toolkit-ps-ai-canva/) |
-| 20 | **The Complete Photo Editing Masterclass With Adobe and Canva** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-photo-editing-masterclass-with-adobe-and-canva/) |
-| 21 | **Sourcing Assessing Talent Ultimate Guide for Recruiters [EN]** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/sourcing-assessing-talent-ultimate-guide-for-recruiters-en/) |
-| 22 | **Chief Revenue Officer and VP of Sales (CRO, CSO, B2B) [EN]** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-revenue-officer-and-vp-of-sales-cro-cso-b2b-en/) |
-| 23 | **Corporate University: Stop Training Nobody Uses, 470+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/corporate-university-stop-training-nobody-uses-470-tools/) |
-| 24 | **Workplace Grievances, Misconduct, Discipline for HR** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-grievances-misconduct-discipline-for-hr/) |
-| 25 | **Interview Scorecard Playbook: Hire on Evidence, 360+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/interview-scorecard-playbook-hire-on-evidence-360-tools/) |
-| 26 | **RecruitGPT Master AI + ChatGPT for Recruiting Sourcing [EN]** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitgpt-master-ai-chatgpt-for-recruiting-sourcing-en/) |
-| 27 | **Resilient Teambuilding: Overcome Challenges Together [EN]** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/resilient-teambuilding-overcome-challenges-together-en/) |
-| 28 | **Career Resilience: From Burnout to Next Role, 270+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/career-resilience-from-burnout-to-next-role-270-tools/) |
-| 29 | **Capacity Planning: Prove You Need More People, 360+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/capacity-planning-prove-you-need-more-people-360-tools/) |
-| 30 | **Recruitment Marketing: Reach Passive Candidates, 420+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/recruitment-marketing-reach-passive-candidates-420-tools/) |
-| 31 | **Master the Blender for Game Art, Film & Design** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-the-blender-for-game-art-film-design/) |
-| 32 | **Social Media Mastery Comprehensive Social Media Success** | `Marketing` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-media-mastery-comprehensive-social-media-success/) |
-| 33 | **Organizational Design: Build Agile Scalable Structures [EN]** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-design-build-agile-scalable-structures-en/) |
-| 34 | **Diseño Organizacional: menos caos, 48 herramientas [ES]** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/diseno-organizacional-menos-caos-48-herramientas-es/) |
-| 35 | **Google Sheets Bootcamp Boost Productivity Expert in Cloud** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-sheets-bootcamp-boost-productivity-expert-in-cloud/) |
-| 36 | **Build from Scratch a Modern REST API with PHP 8** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-from-scratch-a-modern-rest-api-with-php-8/) |
-| 37 | **Social Media Video Editing With Premiere Pro Canva Filmora** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-media-video-editing-with-premiere-pro-canva-filmora/) |
-| 38 | **Medical Receptionist Training: Legal, Record & Call Skills** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/medical-receptionist-training-legal-record-call-skills/) |
-| 39 | **MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/) |
-| 40 | **Cross-Functional Communication: Break the Silos, 340+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/cross-functional-communication-break-the-silos-340-tools/) |
+| 1 | **Workplace Productivity: Time, Focus, High Performance** | `Personal Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-time-focus-high-performance/) |
+| 2 | **Active Listening and Powerful Questions at Work, 110+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/active-listening-and-powerful-questions-at-work-110-tools/) |
+| 3 | **Stakeholder Management: Engagement, Influence, 420+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/stakeholder-management-engagement-influence-420-tools/) |
+| 4 | **CHRO: Become a Strategic Chief Human Resources Officer [EN]** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/chro-become-a-strategic-chief-human-resources-officer-en/) |
+| 5 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
+| 6 | **Vigilant Leadership** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/vigilant-leadership/) |
+| 7 | **Leadership Through Tough Times** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-through-tough-times/) |
+| 8 | **Purpose Driven Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/purpose-driven-leadership/) |
+| 9 | **How to Transform Your Life - practical ways** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-transform-your-life-practical-ways/) |
+| 10 | **Personal Growth - Affirmations and Taking Action** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/personal-growth-affirmations-and-taking-action/) |
+| 11 | **Fundamentals of  Successful Leadership - Leading with Impact** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fundamentals-of-successful-leadership-leading-with-impact/) |
+| 12 | **Leadership - Leading a Community** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-leading-a-community/) |
+| 13 | **Fundamentals of Financial Services** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fundamentals-of-financial-services/) |
+| 14 | **Authentic Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/authentic-leadership/) |
+| 15 | **Intentional Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/intentional-leadership/) |
+| 16 | **Workplace Stress Management Strategies** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-stress-management-strategies/) |
+| 17 | **Currency Management for Small Businesses & Corporates** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/currency-management-for-small-businesses-corporates/) |
+| 18 | **Economics for Everyone in a Digital First World** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/economics-for-everyone-in-a-digital-first-world/) |
+| 19 | **Prioritization Techniques for Decision Makers and Leaders** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/prioritization-techniques-for-decision-makers-and-leaders/) |
+| 20 | **Visualization Techniques for Decision Makers and Leaders** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/visualization-techniques-for-decision-makers-and-leaders/) |
+| 21 | **Introduction to Risk Management in Financial Services** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-in-financial-services/) |
+| 22 | **Introduction to Financial Products & Services** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-products-services/) |
+| 23 | **Introduction to Risk Management - Decision Makers & Leaders** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-decision-makers-leaders/) |
+| 24 | **Developing successful Professional Relationships** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/developing-successful-professional-relationships/) |
+| 25 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
+| 26 | **Productivity - Focus, Concentration & Performance Strategies** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/productivity-focus-concentration-performance-strategies/) |
+| 27 | **Introduction to Financial Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-controls/) |
+| 28 | **Financial Services: Introduction to ETFs** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-introduction-to-etfs/) |
+| 29 | **Managing Social Anxiety in the Workplace** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/managing-social-anxiety-in-the-workplace/) |
+| 30 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
+| 31 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
+| 32 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
+| 33 | **Financial Services - Understanding Interest Rates** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-understanding-interest-rates/) |
+| 34 | **Financial Services: Private Banking & Wealth Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-private-banking-wealth-management/) |
+| 35 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
+| 36 | **Financial Services: Financial Wellbeing for Employees** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/) |
+| 37 | **Negotiation A-Z - Inside Secrets from a Master Negotiator** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/negotiation-a-z-inside-secrets-from-a-master-negotiator/) |
+| 38 | **No Oil Cooking Recipes - Eat Healthy! Live Strong!** | `Personal Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/no-oil-cooking-recipes-eat-healthy-live-strong/) |
+| 39 | **Professional Diploma in Procurement** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-procurement/) |
+| 40 | **Excel for Financial Modeling & Valuation: The Complete Guide** | `Business` | ⭐ 3.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-for-financial-modeling-valuation-the-complete-guide/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*

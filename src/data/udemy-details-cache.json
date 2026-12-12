@@ -48826,5 +48826,585 @@
       "rem": null,
       "end": "2026-12-12T08:00:00Z"
     }
+  },
+  "excel-for-financial-modeling-valuation-the-complete-guide_102A23BB071FB9C8BD28": {
+    "subscribers": 5463,
+    "reviews": 30,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "ms-office-with-ai-word-excel-powerpoint-with-chatgpt_AB8BD4CA017175F65A03": {
+    "subscribers": 12205,
+    "reviews": 132,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": null
+  },
+  "the-big-recruitment-cert-course_PAPAHR_DEC_520125": {
+    "subscribers": 3248,
+    "reviews": 19,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "gtd-online-course_PAPAHR_DEC_963273": {
+    "subscribers": 3301,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-11T08:05:00Z"
+    }
+  },
+  "build-backend-api-node-js-and-react-frontend_AF0E63C786E488ADDCA9": {
+    "subscribers": 96175,
+    "reviews": 681,
+    "rating": "4.2",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Pierre-Henry Soria",
+    "campaign": null
+  },
+  "create-real-world-php-webapp-from-scratch_54E6F6C53BC2B8A29A98": {
+    "subscribers": 84732,
+    "reviews": 320,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Pierre-Henry Soria",
+    "campaign": null
+  },
+  "people-management-mba_PAPAHR_DEC_290838": {
+    "subscribers": 3278,
+    "reviews": 13,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "employee-feedback_PAPAHR_DEC_829984": {
+    "subscribers": 3154,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-11T08:05:00Z"
+    }
+  },
+  "internal-communications_PAPAHR_DEC_166581": {
+    "subscribers": 3116,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-11T08:05:00Z"
+    }
+  },
+  "chro-become-a-strategic-chief-human-resources-officer-en_PAPAHR_DEC_715396": {
+    "subscribers": 2338,
+    "reviews": 13,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 10,
+      "end": "2027-01-11T08:05:00Z"
+    }
+  },
+  "investing-in-africa-key-factors-for-investors-to-consider_08THDEC": {
+    "subscribers": 23226,
+    "reviews": 39,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "vigilant-leadership_08THDEC": {
+    "subscribers": 39762,
+    "reviews": 1028,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "leadership-through-tough-times_08THDEC": {
+    "subscribers": 28485,
+    "reviews": 217,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "purpose-driven-leadership-t_08THDEC": {
+    "subscribers": 28904,
+    "reviews": 164,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 90,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "how-to-transform-your-life-practical-ways_08THDEC": {
+    "subscribers": 34119,
+    "reviews": 121,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 86,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "personal-growth-affirmations-and-taking-action_08THDEC": {
+    "subscribers": 34299,
+    "reviews": 165,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "fundamentals-of-successful-leadership-leading-with-impact_08THDEC": {
+    "subscribers": 57958,
+    "reviews": 2684,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "leadership-leading-a-community_08THDEC": {
+    "subscribers": 51777,
+    "reviews": 974,
+    "rating": "4.2",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "fundamentals-of-financial-services_08THDEC": {
+    "subscribers": 55719,
+    "reviews": 3510,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "authentic-leadership-t_08THDEC": {
+    "subscribers": 25085,
+    "reviews": 315,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "intentional-leadership_08THDEC": {
+    "subscribers": 32073,
+    "reviews": 267,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "workplace-stress-management-strategies_08THDEC": {
+    "subscribers": 30317,
+    "reviews": 419,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Helen Hicks, Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "currency-management-for-small-businesses-corporates_08THDEC": {
+    "subscribers": 33216,
+    "reviews": 209,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "economics-for-everyone-in-a-digital-first-world_08THDEC": {
+    "subscribers": 1658,
+    "reviews": 39,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "prioritization-techniques-for-decision-makers-and-leaders_08THDEC": {
+    "subscribers": 36450,
+    "reviews": 1772,
+    "rating": "4.5",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "visualization-techniques-for-decision-makers-and-leaders_08THDEC": {
+    "subscribers": 36646,
+    "reviews": 594,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "introduction-to-risk-management-in-financial-services_08THDEC": {
+    "subscribers": 34946,
+    "reviews": 2394,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 67,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "introduction-to-financial-products-services-i_08THDEC": {
+    "subscribers": 29632,
+    "reviews": 678,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "introduction-to-risk-management-decision-makers-leaders_08THDEC": {
+    "subscribers": 37653,
+    "reviews": 2408,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "developing-successful-professional-relationships_08THDEC": {
+    "subscribers": 34847,
+    "reviews": 2162,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "smart-goals-parenting_08THDEC": {
+    "subscribers": 23351,
+    "reviews": 68,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Helen Hicks, Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 89,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "productivity-focus-concentration-performance-strategies_08THDEC": {
+    "subscribers": 24413,
+    "reviews": 287,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "introduction-to-financial-controls_08THDEC": {
+    "subscribers": 30120,
+    "reviews": 737,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-services-introduction-to-etfs_08THDEC": {
+    "subscribers": 14955,
+    "reviews": 187,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "managing-social-anxiety-in-the-workplace_08THDEC": {
+    "subscribers": 26245,
+    "reviews": 159,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-services-overview-of-central-banks_08THDEC": {
+    "subscribers": 21793,
+    "reviews": 197,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-services-basics-of-regulation-compliance_08THDEC": {
+    "subscribers": 21713,
+    "reviews": 555,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Narelle Ferreira",
+    "campaign": {
+      "max": 100,
+      "rem": 79,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-stewardship-for-decision-makers-and-leaders_08THDEC": {
+    "subscribers": 20248,
+    "reviews": 142,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-services-understanding-interest-rates_08THDEC": {
+    "subscribers": 21428,
+    "reviews": 276,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-services-private-banking-wealth-management_08THDEC": {
+    "subscribers": 1700,
+    "reviews": 52,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "audit-administration-effective-communication-in-audit_10THDEC": {
+    "subscribers": 2396,
+    "reviews": 130,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "financial-services-financial-wellbeing-for-employees_10THDEC": {
+    "subscribers": 1839,
+    "reviews": 31,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "neuro-negotiation-system-become-number-one-negotiator-and-make-or-save-money_DEC2026FREE1": {
+    "subscribers": 95734,
+    "reviews": 838,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Ash Akshay Goel, Susmita Dutta",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-11T14:43:00Z"
+    }
+  },
+  "technology-for-non-technology-decision-makers-with-ai_10THDEC": {
+    "subscribers": 1192,
+    "reviews": 14,
+    "rating": "4.8",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Baba Oyewole",
+    "campaign": null
+  },
+  "complete-portfolio-website-using-html-css-netlify-project_7CF3A14ECEA04C8CF0E7": {
+    "subscribers": 7495,
+    "reviews": 93,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "executive-assistance-and-management_50D8B0930B66C253893A": {
+    "subscribers": 2180,
+    "reviews": 114,
+    "rating": "4.5",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": null
+  },
+  "master-self-talk-transformation-personal-development_SELFTALKOFF-DEC2026": {
+    "subscribers": 6282,
+    "reviews": 39,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Navin B",
+    "campaign": null
+  },
+  "how-to-build-in-public_D3494871BB81131EC979": {
+    "subscribers": 8255,
+    "reviews": 19,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Pierre-Henry Soria",
+    "campaign": null
   }
 }
