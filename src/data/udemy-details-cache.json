@@ -49620,5 +49620,586 @@
     "isFree": false,
     "instructors": "Hassan Shafiq",
     "campaign": null
+  },
+  "startup-founders-roadmap-from-zero-to-market_DECFREE01": {
+    "subscribers": 11626,
+    "reviews": 68,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "school-of-ai-certified-solutions-architect-associate_DECFREE02": {
+    "subscribers": 9917,
+    "reviews": 24,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "one-year-executive-mba-strategy-and-execution_DECFREE03": {
+    "subscribers": 11535,
+    "reviews": 197,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "school-of-ai-certified-cloud-practitioner-foundational_DECFREE01": {
+    "subscribers": 11836,
+    "reviews": 95,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "complete-rag-bootcamp-build-optimize-and-deploy-ai-apps_DECFREE02": {
+    "subscribers": 11724,
+    "reviews": 55,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": null
+  },
+  "ai-governance-strategy-policy-responsible-deployment_DECFREE02": {
+    "subscribers": 7432,
+    "reviews": 44,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "senior-executive-program-ai-robotics-and-systems_DECFREE03": {
+    "subscribers": 8371,
+    "reviews": 29,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "generative-ai-engineering-with-openai-anthropic_DECFREE02": {
+    "subscribers": 10693,
+    "reviews": 45,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": null
+  },
+  "essential-ai-guide-from-fundamentals-to-real-world-impact_DECFREE03": {
+    "subscribers": 7529,
+    "reviews": 22,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "artificial-intelligence-journey-beginner-to-pro_DECFREE03": {
+    "subscribers": 14069,
+    "reviews": 301,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": null
+  },
+  "chief-ai-officer-caio-leading-enterprise-ai-transformation_DECFREE02": {
+    "subscribers": 9350,
+    "reviews": 127,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "agi-systems-and-alignment-professional-certificate_DECFREE01": {
+    "subscribers": 7759,
+    "reviews": 6,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "artificial-general-intelligence-agi_DECFREE01": {
+    "subscribers": 10371,
+    "reviews": 63,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "passive-income-playbook-ai-tools-automation-more_DECFREE02": {
+    "subscribers": 9359,
+    "reviews": 47,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "coding-the-brain-ai-machine-learning-for-bcis_DECFREE02": {
+    "subscribers": 7977,
+    "reviews": 24,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "neural-signal-processing-applied-ai_DECFREE02": {
+    "subscribers": 6009,
+    "reviews": 20,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "base44-mastery-build-enterprise-ai-workflow-automations_DECFREE01": {
+    "subscribers": 10968,
+    "reviews": 66,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "modern-nlp-for-ai-engineers-data-scientists_DECFREE02": {
+    "subscribers": 7953,
+    "reviews": 18,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "applied-prompt-engineering-for-ai-systems_DECFREE02": {
+    "subscribers": 7611,
+    "reviews": 25,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ultimate-trading-wealth-mastery-program_DECFREE01": {
+    "subscribers": 8500,
+    "reviews": 35,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "chatgpt-for-real-world-applications-from-prompts-to-product_DECFREE01": {
+    "subscribers": 8005,
+    "reviews": 30,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "agenticops-designing-ai-native-autonomous-systems_DECFREE01": {
+    "subscribers": 5353,
+    "reviews": 12,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-driven-cybersecurity-automation_DECFREE02": {
+    "subscribers": 5718,
+    "reviews": 20,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": null
+  },
+  "youtube-masterclass-with-video-editing-and-graphics-design_EFB0068E7D72B0C91ADA": {
+    "subscribers": 58937,
+    "reviews": 417,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": null
+  },
+  "essential-excel-for-beginner-to-advanced_6F26E47690CFA71DD771": {
+    "subscribers": 54247,
+    "reviews": 1390,
+    "rating": "3.7",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Tech Bunny, Zechariah Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-13T04:50:00Z"
+    }
+  },
+  "ai-automation-mastery-18-days_DECFREE02": {
+    "subscribers": 5758,
+    "reviews": 30,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "enterprise-ai-agents-with-open-claw_DECFREE01": {
+    "subscribers": 5780,
+    "reviews": 24,
+    "rating": "3.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mastering-deepscaler-build-deploy-ai-models-with-ollama_DECFREE01": {
+    "subscribers": 23142,
+    "reviews": 113,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "mistral-ai-development-mistral-langchain-ollama_DECFREE01": {
+    "subscribers": 20937,
+    "reviews": 182,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "llm-engineer_DECFREE01": {
+    "subscribers": 22650,
+    "reviews": 89,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-hero-a-12-month-journey-taking-you-from-zero-to-expert_DECFREE02": {
+    "subscribers": 20917,
+    "reviews": 326,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "uiux-with-figma-and-adobe-xd_B1F38CFFE52D3BD6D9F7": {
+    "subscribers": 68656,
+    "reviews": 1276,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": null
+  },
+  "web-development-bootcamp-with-html-css-php-mysql-wordpress_2EDFC9BD9E323EDB661B": {
+    "subscribers": 53592,
+    "reviews": 911,
+    "rating": "4.5",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": null
+  },
+  "complete-video-editing-bootcamp-beginner-to-advanced_573D151ED1D555130EC8": {
+    "subscribers": 47115,
+    "reviews": 354,
+    "rating": "4.0",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": null
+  },
+  "waste-and-environmental-management-for-sustainability_4027D5102A9F5021482F": {
+    "subscribers": 1544,
+    "reviews": 11,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Dr Kazi Mamur .MD",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-13T05:10:00Z"
+    }
+  },
+  "inventory-supply-chain-management-for-warehouse-excellence_41E70908BFFABD321896": {
+    "subscribers": 934,
+    "reviews": 10,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Empower UK Employment Training",
+    "campaign": null
+  },
+  "responsive-design-with-css3-create-mobile-friendly-webpages_17CD2451E3C4E36934AF": {
+    "subscribers": 5922,
+    "reviews": 24,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2027-01-04T05:38:00Z"
+    }
+  },
+  "html5-masterclass-build-modern-and-mobile-friendly-websites_4889249B1DE6D9B90CE2": {
+    "subscribers": 5972,
+    "reviews": 48,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-04T05:38:00Z"
+    }
+  },
+  "ai_powered_microservices_with_vibe_coding_DECFREE01": {
+    "subscribers": 22878,
+    "reviews": 186,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 51,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "jquery-complete-jquery-course-from-beginner-to-advanced_CBC1EF72603C4B0478C8": {
+    "subscribers": 32538,
+    "reviews": 116,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 10,
+      "end": "2026-12-29T09:06:00Z"
+    }
+  },
+  "python-for-data-science-pro-the-complete-mastery-course_9CC8BD4AA8090B00DAFF": {
+    "subscribers": 33685,
+    "reviews": 435,
+    "rating": "4.3",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "python-java-and-php-essentials-complete-coding-bootcamp_160EC791C9AEEC55E997": {
+    "subscribers": 19781,
+    "reviews": 134,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2026-12-29T08:57:00Z"
+    }
+  },
+  "mastering-ai-on-aws-training-aws-certified-ai-practitioner_DECFREE01": {
+    "subscribers": 49468,
+    "reviews": 865,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "become-an-expert-in-excel-google-sheet-formula-functions_B0C332B172E7BEF327DD": {
+    "subscribers": 9441,
+    "reviews": 86,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-10T09:22:00Z"
+    }
+  },
+  "essential-after-effects-from-beginner-to-motion-master_CD33315B40F894A46A27": {
+    "subscribers": 31248,
+    "reviews": 173,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-13T05:41:00Z"
+    }
+  },
+  "master-visual-studio-code-your-complete-vs-code-guide_AB68EA3F2CE1DD1FF9C1": {
+    "subscribers": 7814,
+    "reviews": 167,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Shubham jha",
+    "campaign": null
+  },
+  "mastering-adobe-premiere-pro-cc-from-beginner-to-pro-editor_6D3E495BBDA238E62F5E": {
+    "subscribers": 33075,
+    "reviews": 187,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-13T05:42:00Z"
+    }
+  },
+  "t-shirt-design-bootcamp-photoshop-illustrator-canva_9AEF0870641E8F3A4BF0": {
+    "subscribers": 24991,
+    "reviews": 89,
+    "rating": "4.2",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-13T05:42:00Z"
+    }
+  },
+  "the-complete-microsoft-excel-data-analysis-bootcamp_B0A890E218FDF9E4097E": {
+    "subscribers": 13394,
+    "reviews": 179,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-10T09:22:00Z"
+    }
   }
 }
