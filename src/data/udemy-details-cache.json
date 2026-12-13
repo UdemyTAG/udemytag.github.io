@@ -49406,5 +49406,219 @@
     "isFree": false,
     "instructors": "Pierre-Henry Soria",
     "campaign": null
+  },
+  "servicenow-scripting-mastery-advanced-development_DECFREE1": {
+    "subscribers": 22357,
+    "reviews": 208,
+    "rating": "4.4",
+    "price": "$74.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "what-is-a-product-manager_261126_FREE": {
+    "subscribers": 987,
+    "reviews": 15,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Paul Ashun",
+    "campaign": null
+  },
+  "servicenow-catalog-item-and-record-producer-workflow-flows_DECFREE1": {
+    "subscribers": 18495,
+    "reviews": 365,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "mastering-servicenow-administration-from-basics-to-expert_DECFREE1": {
+    "subscribers": 23528,
+    "reviews": 803,
+    "rating": "4.5",
+    "price": "$79.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "mastering-servicenow-human-resources-service-delivery-hrsd_DECFREE1": {
+    "subscribers": 12004,
+    "reviews": 403,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "mastering-seo-from-beginner-to-pro-in-digital-marketing_DECFREE1": {
+    "subscribers": 12648,
+    "reviews": 87,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "complete-salesforce-administrator-masterclass-training-2026_DECFREE1": {
+    "subscribers": 5196,
+    "reviews": 25,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "employee-wellbeing-toolkit_11THDEC": {
+    "subscribers": 2288,
+    "reviews": 66,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "organizational-influences-project-management-lifecycle-qi_10THDEC": {
+    "subscribers": 2316,
+    "reviews": 63,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": null
+  },
+  "project-management-post-mortems-x_10THDEC": {
+    "subscribers": 2277,
+    "reviews": 56,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "audit-administration-audit-sampling_10THDEC": {
+    "subscribers": 2324,
+    "reviews": 111,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "javascript-and-php-programming-complete-course_32C9898C786F96E27CC8": {
+    "subscribers": 115553,
+    "reviews": 1213,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "PROPER DOT INSTITUTE",
+    "campaign": null
+  },
+  "financial-services-overview-of-commodities_10THDEC": {
+    "subscribers": 2227,
+    "reviews": 79,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "american-english-vowels-for-indian-it-professionals_DEC26REALDIS": {
+    "subscribers": 11842,
+    "reviews": 88,
+    "rating": "4.7",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Sheila Lebedenko",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree12": {
+    "subscribers": 6555,
+    "reviews": 83,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree12": {
+    "subscribers": 3746,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "modern-web-development-with-javascript-jquery-typescript_D8FAEA5B0F7A6EC058F3": {
+    "subscribers": 4079,
+    "reviews": 12,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": null
+  },
+  "php-with-mysql-2023-build-complete-tours-and-travel-website_PHPTOURS71": {
+    "subscribers": 35744,
+    "reviews": 187,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": null
+  },
+  "aws-cloud-practitioner-new_C234F5A27EDB2F745233": {
+    "subscribers": 962,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Vedika Singh",
+    "campaign": null
+  },
+  "c-c-and-php-comprehensive-programming-bootcamp_E05A5DCA6695D11389B6": {
+    "subscribers": 15299,
+    "reviews": 79,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "perplexity-ai-masterclass-ai-search-and-research_5B23E80220A72654D05F": {
+    "subscribers": 3798,
+    "reviews": 8,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "practical-osint_D29828D934ECD4564D46": {
+    "subscribers": 6050,
+    "reviews": 76,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Hassan Shafiq",
+    "campaign": null
   }
 }
