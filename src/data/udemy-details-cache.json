@@ -50201,5 +50201,183 @@
       "rem": 2,
       "end": "2027-01-10T09:22:00Z"
     }
+  },
+  "consulting-business_D23DB0771A88C4F2492F": {
+    "subscribers": 20684,
+    "reviews": 147,
+    "rating": "4.7",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Dekker the Marketer, Jyra Galosmo, Neelisha Singhal",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "learn-canva-for-advance-graphics-design_C572CA5A830AFBCF4061": {
+    "subscribers": 44474,
+    "reviews": 615,
+    "rating": "4.4",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-13T05:42:00Z"
+    }
+  },
+  "adobe-illustrator-for-everyone-design-like-a-pro_AB32B8C013C73DD2D969": {
+    "subscribers": 34227,
+    "reviews": 185,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-13T05:42:00Z"
+    }
+  },
+  "essential-canva-for-graphics-design-to-boost-productivity_62D213C39374409088C1": {
+    "subscribers": 41424,
+    "reviews": 530,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "t-shirt-design-for-beginner-to-expert-with-photoshop_9E316A1C1B373C26F0DE": {
+    "subscribers": 26100,
+    "reviews": 77,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-13T05:47:00Z"
+    }
+  },
+  "advanced-ms-word-course-from-beginner-to-expert_7FB1AC733976B2F1BB71": {
+    "subscribers": 33035,
+    "reviews": 316,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "graphic-design-masterclass-bootcamp-from-beginner-to-expert_878593844FCB1EBABF33": {
+    "subscribers": 35956,
+    "reviews": 278,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-13T05:47:00Z"
+    }
+  },
+  "adobe-illustrator-cc-masterpiece-unleashing-creative-magic_CD1AA1690AA118B65F92": {
+    "subscribers": 36500,
+    "reviews": 243,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 51,
+      "end": "2027-01-13T05:47:00Z"
+    }
+  },
+  "learn-web-design-html-css-adobe-photoshop_AIWEBDEC26": {
+    "subscribers": 318335,
+    "reviews": 2669,
+    "rating": "4.1",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Creative Online School",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "php-with-mysql-2023-build-hotel-booking-management-system_PHPHOTEL68": {
+    "subscribers": 34212,
+    "reviews": 223,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-13T14:55:00Z"
+    }
+  },
+  "supplychain-procurement-logistics_6B1236BA64E45975C1D4": {
+    "subscribers": 3351,
+    "reviews": 58,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "humanresourceshrm_48D303D81828DA282126": {
+    "subscribers": 4978,
+    "reviews": 94,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-13T19:16:00Z"
+    }
+  },
+  "project-based-professional-photoshop_87CB030BA4759DF0B9D7": {
+    "subscribers": 31686,
+    "reviews": 111,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-13T05:47:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF49E62": {
+    "subscribers": 9447,
+    "reviews": 198,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
   }
 }
