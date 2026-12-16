@@ -51832,5 +51832,452 @@
       "rem": null,
       "end": "2026-12-19T08:00:00Z"
     }
+  },
+  "innovative-ai-practices-in-telemedicine-virtual-care_STARFREE_COURSES": {
+    "subscribers": 4028,
+    "reviews": 61,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Renate Zara",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "interest-rate-swaps_STARFREE_COURSES": {
+    "subscribers": 13031,
+    "reviews": 2122,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "leadership-dashboards-turning-data-into-action_STARFREE_COURSES": {
+    "subscribers": 1595,
+    "reviews": 14,
+    "rating": "4.7",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Dr Priyanka Anand, Paul Siegel",
+    "campaign": null
+  },
+  "the-executive-leaders-complete-guide-to-success_STARFREE_COURSES": {
+    "subscribers": 1912,
+    "reviews": 17,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Andreas Loizou, Eric Zackrison, Ahmed Hassan, Julian Jenkins, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "expert-strategies-for-application-security-best-practices_STARFREE_COURSES": {
+    "subscribers": 1981,
+    "reviews": 18,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Derek Fisher, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "expert-strategies-for-ai-in-clinical-decision-support_STARFREE_COURSES": {
+    "subscribers": 2717,
+    "reviews": 20,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Aparajita Sudarshan",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "practical-statistics-for-business-and-data-science_STARFREE_COURSES": {
+    "subscribers": 4529,
+    "reviews": 88,
+    "rating": "4.7",
+    "price": "$74.99",
+    "isFree": false,
+    "instructors": "Woody Lewenstein, Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "mortgage-backed-securities_STARFREE_COURSES": {
+    "subscribers": 8592,
+    "reviews": 1554,
+    "rating": "4.7",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "introduction-to-futures-options_STARFREE_COURSES": {
+    "subscribers": 14402,
+    "reviews": 1975,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "sales-and-relationship-management_STARFREE_COURSES": {
+    "subscribers": 10562,
+    "reviews": 574,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Xavier Jenkins",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mastering-strategic-sales-leadership_STARFREE_COURSES": {
+    "subscribers": 1906,
+    "reviews": 15,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Andreas Loizou, Julian Jenkins, Joao Freitas",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "equity-products_STARFREE_COURSES": {
+    "subscribers": 4951,
+    "reviews": 123,
+    "rating": "4.6",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Spencer Morris",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "strategic-ai-leadership-transformation_STARFREE_COURSES": {
+    "subscribers": 2034,
+    "reviews": 24,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Ritesh Vajariya, Ahmed Hassan, Julian Jenkins, Kārlis Zars",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "strategic-communication-data-management-leadership_STARFREE_COURSES": {
+    "subscribers": 3072,
+    "reviews": 22,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Eric Zackrison, Andreas Loizou, Joao Freitas",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "sustainable-innovation-with-genai_STARFREE_COURSES": {
+    "subscribers": 6633,
+    "reviews": 1826,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Joyce Wong",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "leadership-in-change-management-and-innovation_STARFREE_COURSES": {
+    "subscribers": 2038,
+    "reviews": 15,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Julian Jenkins, Ritesh Vajariya, Ahmed Hassan",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "commercial-credit-analysis_STARFREE_COURSES": {
+    "subscribers": 21578,
+    "reviews": 5299,
+    "rating": "4.5",
+    "price": "$84.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Simon Green",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "yield-curve-dynamics_STARFREE_COURSES": {
+    "subscribers": 6901,
+    "reviews": 702,
+    "rating": "4.7",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "capital-market-road-map_STARFREE_COURSES": {
+    "subscribers": 13073,
+    "reviews": 1603,
+    "rating": "4.5",
+    "price": "$74.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-leadership-mastery-for-executives_STARFREE_COURSES": {
+    "subscribers": 2836,
+    "reviews": 29,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Ritesh Vajariya, Ahmed Hassan, Julian Jenkins",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "credit-portfolio-strategy-and-regulatory-compliance_STARFREE_COURSES": {
+    "subscribers": 3239,
+    "reviews": 16,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Michael McDonald, Paul Siegel, Globecon Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "the-securities-trade-lifecycle_STARFREE_COURSES": {
+    "subscribers": 29468,
+    "reviews": 6074,
+    "rating": "4.5",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Mike Simmons",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "the-us-residential-mortgage-business_STARFREE_COURSES": {
+    "subscribers": 13233,
+    "reviews": 3388,
+    "rating": "4.5",
+    "price": "$89.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Russ Faulkner",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "data-warehouse-bi-fundamentals-crash-course-for-beginners_CDB118B65937B3B5E055": {
+    "subscribers": 463,
+    "reviews": 1,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Isaac Golan",
+    "campaign": null
+  },
+  "master-scrum-basics_AB692604732A03BFACA5": {
+    "subscribers": 29218,
+    "reviews": 227,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-15T10:31:00Z"
+    }
+  },
+  "quantum-computing-kitchen_DECFREE01": {
+    "subscribers": 14909,
+    "reviews": 54,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "nca-genl-nvidia-certified-generative-ai-llms-specialization_DECFREE01": {
+    "subscribers": 12868,
+    "reviews": 82,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "deep-learning-specialization-advanced-ai-architectures_DECFREE01": {
+    "subscribers": 17158,
+    "reviews": 160,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-made-simple-for-kids_DECFREE03": {
+    "subscribers": 9632,
+    "reviews": 88,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "one-year-executive-mba-strategy-and-execution_DECFREE02": {
+    "subscribers": 11632,
+    "reviews": 198,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-governance-strategy-policy-responsible-deployment_DECFREE03": {
+    "subscribers": 7509,
+    "reviews": 44,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "python-for-beginners-course-in-depth_6735D069463FD2159F83": {
+    "subscribers": 277596,
+    "reviews": 3695,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-operating-systems-designing-autonomous-architectures_DECFREE02": {
+    "subscribers": 4517,
+    "reviews": 5,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "coding-the-brain-ai-machine-learning-for-bcis_DECFREE01": {
+    "subscribers": 8085,
+    "reviews": 24,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "brain-computer-interfaces-neurotechnology_DECFREE01": {
+    "subscribers": 9044,
+    "reviews": 41,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-02T00:00:00Z"
+    }
   }
 }
