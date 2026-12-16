@@ -52279,5 +52279,778 @@
       "rem": 13,
       "end": "2027-01-02T00:00:00Z"
     }
+  },
+  "commercial-credit-analysis_FREE_COURSES": {
+    "subscribers": 21589,
+    "reviews": 5299,
+    "rating": "4.5",
+    "price": "$84.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Simon Green",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "the-executive-leaders-complete-guide-to-success_FREE_COURSES": {
+    "subscribers": 1945,
+    "reviews": 17,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Andreas Loizou, Eric Zackrison, Ahmed Hassan, Julian Jenkins, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "advanced-business-analysis_FREE_COURSES": {
+    "subscribers": 28331,
+    "reviews": 4761,
+    "rating": "4.6",
+    "price": "$109.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mortgage-backed-securities_FREE_COURSES": {
+    "subscribers": 8608,
+    "reviews": 1554,
+    "rating": "4.7",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "complete-shopify-dropshipping_FREE_COURSES": {
+    "subscribers": 1454,
+    "reviews": 5,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Tanmoy Das, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "critical-concepts-in-cyber-deterrence-and-resilience_FREE_COURSES": {
+    "subscribers": 1314,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Gilbert George",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "expert-strategies-in-cyber-espionage-counterintelligence_FREE_COURSES": {
+    "subscribers": 2883,
+    "reviews": 19,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Hanniel H. Jafaru",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "ai-powered-cybersecurity-automation-strategies_FREE_COURSES": {
+    "subscribers": 1559,
+    "reviews": 12,
+    "rating": "4.0",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Aseem Singhal, Paul Siegel",
+    "campaign": null
+  },
+  "strategic-communication-data-management-leadership_FREE_COURSES": {
+    "subscribers": 3107,
+    "reviews": 22,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Eric Zackrison, Andreas Loizou, Joao Freitas",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "capital-market-road-map_FREE_COURSES": {
+    "subscribers": 13109,
+    "reviews": 1603,
+    "rating": "4.5",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "ai-leadership-mastery-for-executives_FREE_COURSES": {
+    "subscribers": 2868,
+    "reviews": 29,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Ritesh Vajariya, Ahmed Hassan, Julian Jenkins",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "genai-for-retail-managers-ai-powered-inventory-optimization_FREE_COURSES": {
+    "subscribers": 574,
+    "reviews": 2,
+    "rating": "3.9",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Aseem Singhal",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "genai-for-content-creation_FREE_COURSES": {
+    "subscribers": 1450,
+    "reviews": 13,
+    "rating": "4.0",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel",
+    "campaign": null
+  },
+  "mastering-cybersecurity-essential-knowledge-and-techniques_FREE_COURSES": {
+    "subscribers": 22987,
+    "reviews": 885,
+    "rating": "4.4",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Kevin Cardwell, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "leadership-in-change-management-and-innovation_FREE_COURSES": {
+    "subscribers": 2071,
+    "reviews": 15,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Julian Jenkins, Ritesh Vajariya, Ahmed Hassan",
+    "campaign": {
+      "max": 100,
+      "rem": 55,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "designing-autonomous-ai-agents_FREE_COURSES": {
+    "subscribers": 3102,
+    "reviews": 33,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Ritesh Vajariya, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "business-writing-immersion_FREE_COURSES": {
+    "subscribers": 46841,
+    "reviews": 8658,
+    "rating": "4.5",
+    "price": "$94.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Daniel Graham",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "critical-thinking-the-human-skill-ai-cant-replace_FREE_COURSES": {
+    "subscribers": 1712,
+    "reviews": 64,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "cyber-defense-fundamentals-threats-tools-techniques_FREE_COURSES": {
+    "subscribers": 1908,
+    "reviews": 6,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Abdelrhman orafy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "a-practical-guide-to-threat-hunting-techniques_FREE_COURSES": {
+    "subscribers": 3062,
+    "reviews": 21,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Archan Choudhury, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "cyber-security-building-a-cyberwarrior-certification_FREE_COURSES": {
+    "subscribers": 36613,
+    "reviews": 786,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Kevin Cardwell, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "cyber-threat-intelligence-basics-fundamentals-x_FREE_COURSES": {
+    "subscribers": 1990,
+    "reviews": 27,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Tom Themeles, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "full-social-media-marketing-2026_FREE_COURSES": {
+    "subscribers": 1767,
+    "reviews": 33,
+    "rating": "4.3",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Tanmoy Das, Paul Siegel",
+    "campaign": null
+  },
+  "facebook-ads-and-meta-business-suite_FREE_COURSES": {
+    "subscribers": 1322,
+    "reviews": 11,
+    "rating": "4.5",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Tanmoy Das, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "genai-for-content-writers-create-impactful-content-with-ai_FREE_COURSES": {
+    "subscribers": 636,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "mastering-prompt-engineering-for-generative-ai-z_FREE_COURSES": {
+    "subscribers": 3074,
+    "reviews": 26,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Ritesh Vajariya, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "genai-for-data-analytics-professionals_FREE_COURSES": {
+    "subscribers": 1141,
+    "reviews": 9,
+    "rating": "4.8",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Mark Peco",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "google-ads-masterclass-search-display-ai_FREE_COURSES": {
+    "subscribers": 1198,
+    "reviews": 10,
+    "rating": "4.9",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Tanmoy Das, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "google-bigquery-build-a-modern-data-warehouse_FREE_COURSES": {
+    "subscribers": 823,
+    "reviews": 8,
+    "rating": "4.8",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Data Driven School | +30 mil alunos",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "get-hired-now-beat-ats-ace-linkedin-ai-interviews_FREE_COURSES": {
+    "subscribers": 1312,
+    "reviews": 7,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "leadership-dashboards-turning-data-into-action_FREE_COURSES": {
+    "subscribers": 1630,
+    "reviews": 14,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Dr Priyanka Anand, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "lean-six-sigma-principles-for-operational-excellence_FREE_COURSES": {
+    "subscribers": 679,
+    "reviews": 3,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Aditya Bharat Patil",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mastering-digital-forensics-essentialsc_FREE_COURSES": {
+    "subscribers": 3012,
+    "reviews": 38,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Gilbert George, Gilbert George",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "expert-strategies-for-application-security-best-practices_FREE_COURSES": {
+    "subscribers": 1996,
+    "reviews": 18,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Derek Fisher, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mastering-leadership-in-cybersecurity-oversight_FREE_COURSES": {
+    "subscribers": 2125,
+    "reviews": 21,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Mark Peters",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "strategic-applications-of-cybersecurity-policy-governance_FREE_COURSES": {
+    "subscribers": 2313,
+    "reviews": 56,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Dr Paweł Mielniczek, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "data-pipelines-retrieval-augmented-generation_FREE_COURSES": {
+    "subscribers": 2144,
+    "reviews": 42,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Ritesh Vajariya, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "practical-statistics-for-business-and-data-science_FREE_COURSES": {
+    "subscribers": 4548,
+    "reviews": 88,
+    "rating": "4.7",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Woody Lewenstein, Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mastering-network-defense-strategies_FREE_COURSES": {
+    "subscribers": 2969,
+    "reviews": 17,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Ahmed Elhenedy, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "a-practical-guide-to-mastering-endpoint-security-management_FREE_COURSES": {
+    "subscribers": 3168,
+    "reviews": 20,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Rohit Mukherjee, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mastering-application-security-testing-and-debugging_FREE_COURSES": {
+    "subscribers": 2172,
+    "reviews": 34,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Sonali Sen Baidya",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "mastering-offensive-cyber-operations_FREE_COURSES": {
+    "subscribers": 1946,
+    "reviews": 19,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Gleb Marchenko, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "modern-cloud-security-devsecops_FREE_COURSES": {
+    "subscribers": 1583,
+    "reviews": 3,
+    "rating": "4.8",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Sergii Demianchuk, Paul Siegel",
+    "campaign": null
+  },
+  "mastering-nist-and-iso-cybersecurity-governance-in-16-steps_FREE_COURSES": {
+    "subscribers": 2971,
+    "reviews": 39,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Dr Paweł Mielniczek, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "secure-software-design-principles-and-best-practices_FREE_COURSES": {
+    "subscribers": 602,
+    "reviews": 7,
+    "rating": "4.7",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Aseem Singhal",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "strategic-ai-leadership-transformation_FREE_COURSES": {
+    "subscribers": 2047,
+    "reviews": 24,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Ritesh Vajariya, Ahmed Hassan, Julian Jenkins, Kārlis Zars",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "paid-advertising-across-9-social-media-platforms_FREE_COURSES": {
+    "subscribers": 611,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Paul Siegel, Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "smart-investing-with-ai_FREE_COURSES": {
+    "subscribers": 1475,
+    "reviews": 23,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "equity-products_FREE_COURSES": {
+    "subscribers": 4976,
+    "reviews": 123,
+    "rating": "4.6",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Spencer Morris",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "expert-strategies-for-advanced-threat-intelligence-technique_FREE_COURSES": {
+    "subscribers": 1907,
+    "reviews": 12,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Mark Peters, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "python-java-master-backend-frontend-web-developments_CF4AF1146C80855E0C07": {
+    "subscribers": 30738,
+    "reviews": 276,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "emotional-intelligence-for-leadership-personal-growth_00C629A244A0AF43047E": {
+    "subscribers": 2630,
+    "reviews": 19,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Empower UK Employment Training",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "genai-foundations-tools-concepts-use-cases_FREE_COURSES": {
+    "subscribers": 1777,
+    "reviews": 7,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Eric Zackrison, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF49E63": {
+    "subscribers": 9513,
+    "reviews": 203,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "ultimate-seo-course-z_FREE_COURSES": {
+    "subscribers": 1048,
+    "reviews": 3,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Starweaver Academy, Tanmoy Das, Paul Siegel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "complete-face-recognition-using-sql-database-project_6EDC9299D46F48B3279B": {
+    "subscribers": 11550,
+    "reviews": 81,
+    "rating": "4.2",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "power-resume-and-cv-writing-that-lands-job-interviews_DEC2026FREE01": {
+    "subscribers": 96546,
+    "reviews": 899,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Susmita Dutta, Ash Akshay Goel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "salesforce-fundamentals-a-complete-guide-for-beginners_DC3629C461167EB84AA4": {
+    "subscribers": 28273,
+    "reviews": 211,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "c-c-php-java-complete-guide-to-modern-programming_C4E20F9176AD1909B730": {
+    "subscribers": 20501,
+    "reviews": 156,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "complete-5-resnet-deep-learning-project-from-scratch_C32CEE72EFB367BE150B": {
+    "subscribers": 3956,
+    "reviews": 9,
+    "rating": "2.7",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-websites-every-professional-must-know-in-2025_478CA989FC5F39924998": {
+    "subscribers": 6720,
+    "reviews": 35,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
   }
 }

@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Innovative AI Practices in Telemedicine & Virtual Care** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/innovative-ai-practices-in-telemedicine-virtual-care/) |
-| 2 | **Interest Rate Swaps: Structure, Pricing & Risk Management** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/interest-rate-swaps-structure-pricing-risk-management/) |
-| 3 | **The Executive Leader's Complete Guide to Success** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-executive-leader-s-complete-guide-to-success/) |
-| 4 | **Expert Strategies for AI in Clinical Decision Support** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/expert-strategies-for-ai-in-clinical-decision-support/) |
-| 5 | **Mortgage Backed Securities (MBS) Masterclass for Finance** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/mortgage-backed-securities-mbs-masterclass-for-finance/) |
-| 6 | **Professional Futures & Options Guide for Investors** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-futures-options-guide-for-investors/) |
-| 7 | **Professional Sales & Relationship Management 2026** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-sales-relationship-management-2026/) |
-| 8 | **Mastering Strategic Sales Leadership** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-strategic-sales-leadership/) |
-| 9 | **Sustainable Innovation with GenAI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/sustainable-innovation-with-genai/) |
-| 10 | **The Complete Commercial Credit and Risk Analysis Course** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-commercial-credit-and-risk-analysis-course/) |
-| 11 | **The Complete Yield Curve & Bond Markets Course** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-yield-curve-bond-markets-course/) |
-| 12 | **Credit Portfolio Strategy and Regulatory Compliance** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/credit-portfolio-strategy-and-regulatory-compliance/) |
-| 13 | **The Securities Trade Lifecycle: Front, Middle & Back-Office** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-securities-trade-lifecycle-front-middle-back-office/) |
-| 14 | **U.S. Residential Real Estate & Mortgage Business** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/u-s-residential-real-estate-mortgage-business/) |
-| 15 | **Master Scrum Basics** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-scrum-basics/) |
-| 16 | **NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-aiio-soai-certified-associate-ai-infrastructure-ops/) |
-| 17 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
-| 18 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
-| 19 | **The Certified Global CEO Masterclass: Leading at the Top** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-certified-global-ceo-masterclass-leading-at-the-top/) |
-| 20 | **NCA-GENL: SoAI-Certified Generative AI LLMs Specialization** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-genl-soai-certified-generative-ai-llms-specialization/) |
-| 21 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
-| 22 | **Data Engineer Foundations: Build Modern Data Systems** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-engineer-foundations-build-modern-data-systems/) |
-| 23 | **AI Made Simple for Kids: Fun Learning with Technology** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-made-simple-for-kids-fun-learning-with-technology/) |
-| 24 | **School of AI Certified Cloud Practitioner (Foundational)** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-cloud-practitioner-foundational/) |
-| 25 | **School of AI Certified Solutions Architect (Associate)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-solutions-architect-associate/) |
-| 26 | **AI Governance: Strategy, Policy & Responsible Deployment** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-governance-strategy-policy-responsible-deployment/) |
-| 27 | **Senior Executive Program: AI, Robotics, and Systems** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-executive-program-ai-robotics-and-systems/) |
-| 28 | **Essential AI Guide: From Fundamentals to Real-World Impact** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-ai-guide-from-fundamentals-to-real-world-impact/) |
-| 29 | **Chief AI Officer (CAIO) Leading Enterprise AI Transformation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-ai-officer-caio-leading-enterprise-ai-transformation/) |
-| 30 | **Neural Signal Processing & Applied AI** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/neural-signal-processing-applied-ai/) |
-| 31 | **Certified Master in Artificial General Intelligence Systems** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-master-in-artificial-general-intelligence-systems/) |
-| 32 | **Mastering Brain-Computer Interfaces & Neurotechnology** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-brain-computer-interfaces-neurotechnology/) |
-| 33 | **Leadership Dashboards: Turning Data into Action** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-dashboards-turning-data-into-action/) |
-| 34 | **Expert Strategies for Application Security Best Practices** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/expert-strategies-for-application-security-best-practices/) |
-| 35 | **Master Statistics for Business & Data Science 2026** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-statistics-for-business-data-science-2026/) |
+| 1 | **The Complete Commercial Credit and Risk Analysis Course** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-commercial-credit-and-risk-analysis-course/) |
+| 2 | **The Executive Leader's Complete Guide to Success** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-executive-leader-s-complete-guide-to-success/) |
+| 3 | **Advanced Business Analysis (35 IIBA® PDUs)** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/advanced-business-analysis-35-iiba-pdus/) |
+| 4 | **Mortgage Backed Securities (MBS) Masterclass for Finance** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/mortgage-backed-securities-mbs-masterclass-for-finance/) |
+| 5 | **Complete Shopify Dropshipping** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-shopify-dropshipping/) |
+| 6 | **Critical Concepts in Cyber Deterrence and Resilience** | `IT & Software` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/critical-concepts-in-cyber-deterrence-and-resilience/) |
+| 7 | **Expert Strategies in Cyber Espionage & Counterintelligence** | `IT & Software` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/expert-strategies-in-cyber-espionage-counterintelligence/) |
+| 8 | **Strategic Communication & Data Management Leadership** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-communication-data-management-leadership/) |
+| 9 | **The Complete Guide to the Global Capital Markets** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-guide-to-the-global-capital-markets/) |
+| 10 | **AI Leadership Mastery for Executives** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-leadership-mastery-for-executives/) |
+| 11 | **GenAI for Retail Managers: AI-Powered Inventory Optimization** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/genai-for-retail-managers-ai-powered-inventory-optimization/) |
+| 12 | **Mastering Cybersecurity: Essential Knowledge and Techniques** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-cybersecurity-essential-knowledge-and-techniques/) |
+| 13 | **Leadership in Change Management and Innovation** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-in-change-management-and-innovation/) |
+| 14 | **Business Writing: Technical Writing & Communication Skills** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/business-writing-technical-writing-communication-skills/) |
+| 15 | **Critical Thinking: The Human Skill AI Can't Replace** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/critical-thinking-the-human-skill-ai-can-t-replace/) |
+| 16 | **Mastering Basics of Cyber Threat Intelligence** | `IT & Software` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-basics-of-cyber-threat-intelligence/) |
+| 17 | **Facebook Ads and Meta Business Suite** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-and-meta-business-suite/) |
+| 18 | **Mastering Prompt Engineering for Generative AI** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-prompt-engineering-for-generative-ai/) |
+| 19 | **Google BigQuery: Build a Modern Data Warehouse** | `Design` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/google-bigquery-build-a-modern-data-warehouse/) |
+| 20 | **Job Search with AI, Beat ATS & Ace Interviews** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/job-search-with-ai-beat-ats-ace-interviews/) |
+| 21 | **Leadership Dashboards: Turning Data into Action** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-dashboards-turning-data-into-action/) |
+| 22 | **Lean Six Sigma Principles for Operational Excellence** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/lean-six-sigma-principles-for-operational-excellence/) |
+| 23 | **Mastering Digital Forensics Essentials** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-digital-forensics-essentials/) |
+| 24 | **Expert Strategies for Application Security Best Practices** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/expert-strategies-for-application-security-best-practices/) |
+| 25 | **Mastering Leadership in Cybersecurity Oversight** | `IT & Software` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-leadership-in-cybersecurity-oversight/) |
+| 26 | **Strategic Applications of Cybersecurity Policy & Governance** | `IT & Software` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-applications-of-cybersecurity-policy-governance/) |
+| 27 | **Master Retrieval Augmented Generation & Data Pipelines** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-retrieval-augmented-generation-data-pipelines/) |
+| 28 | **Master Statistics for Business & Data Science 2026** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-statistics-for-business-data-science-2026/) |
+| 29 | **Mastering Network Defense Strategies** | `IT & Software` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-network-defense-strategies/) |
+| 30 | **A Practical Guide to Mastering Endpoint Security Management** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/a-practical-guide-to-mastering-endpoint-security-management/) |
+| 31 | **Mastering Application Security Testing and Debugging** | `IT & Software` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-application-security-testing-and-debugging/) |
+| 32 | **Mastering Offensive Cyber Operations** | `IT & Software` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-offensive-cyber-operations/) |
+| 33 | **Mastering NIST and ISO Cybersecurity Governance in 16 Steps** | `IT & Software` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-nist-and-iso-cybersecurity-governance-in-16-steps/) |
+| 34 | **Strategic AI Leadership & Transformation** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-ai-leadership-transformation/) |
+| 35 | **Smart Investing with AI: Stocks, ETFs & Markets** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-investing-with-ai-stocks-etfs-markets/) |
 | 36 | **Stock Market Trading and Equity Markets Professional Course** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/stock-market-trading-and-equity-markets-professional-course/) |
-| 37 | **Strategic AI Leadership & Transformation** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-ai-leadership-transformation/) |
-| 38 | **Strategic Communication & Data Management Leadership** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-communication-data-management-leadership/) |
-| 39 | **Leadership in Change Management and Innovation** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-in-change-management-and-innovation/) |
-| 40 | **The Complete Guide to the Global Capital Markets** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-guide-to-the-global-capital-markets/) |
+| 37 | **Strategic Threat Intelligence for Analysts & SOC Operations** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-threat-intelligence-for-analysts-soc-operations/) |
+| 38 | **AI-Powered Cybersecurity Automation Strategies** | `IT & Software` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-powered-cybersecurity-automation-strategies/) |
+| 39 | **AI Video Production with Claude, Nano Banana Pro & Veo 3.1** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-video-production-with-claude-nano-banana-pro-veo-3-1/) |
+| 40 | **Build RAG Systems: Generative AI & LangChain Mastery** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-rag-systems-generative-ai-langchain-mastery/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
