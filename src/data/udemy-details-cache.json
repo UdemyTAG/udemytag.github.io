@@ -51238,5 +51238,599 @@
       "rem": 54,
       "end": "2027-01-13T08:00:00Z"
     }
+  },
+  "101-ai-tools-to-improve-productivity-save-time_F0F8BBD4177D2CF99DC5": {
+    "subscribers": 13713,
+    "reviews": 97,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Aadhithya .",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "microsoft-word-google-docs-master-document-creation_B8D4AD76DE797B66771B": {
+    "subscribers": 7737,
+    "reviews": 41,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-10T09:22:00Z"
+    }
+  },
+  "canva-for-social-media-zero-to-hero-graphic-design-in-canva_25E5716EE971767C27E9": {
+    "subscribers": 12762,
+    "reviews": 141,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "microsoft-office-excel-word-powerpoint-and-teams-for-pro_AC17C1C8214A5D401E1D": {
+    "subscribers": 14570,
+    "reviews": 176,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "learn-adobe-illustrator-from-scratch-design-like-a-pro_ED3C5C42F0B003E5AA75": {
+    "subscribers": 3117,
+    "reviews": 4,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-10T04:45:00Z"
+    }
+  },
+  "ai-for-beginners-learn-chatgpt-gemini-perplexity-and-grok_80C68342C40798FD0FF5": {
+    "subscribers": 5109,
+    "reviews": 27,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "the-complete-angularjs-bootcamp-for-web-developers_BA93CBF401BA64BD754C": {
+    "subscribers": 3017,
+    "reviews": 10,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "flask-framework-complete-course-for-beginners_E39F2E055CDE9FEE1A6A": {
+    "subscribers": 292783,
+    "reviews": 2200,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "chief-technology-officercto-mastery-program_DECFREE02": {
+    "subscribers": 21720,
+    "reviews": 462,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-product-manager-certificate_DECFREE01": {
+    "subscribers": 14931,
+    "reviews": 607,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "nca-genl-nvidia-certified-generative-ai-llms-specialization_DECFREE02": {
+    "subscribers": 12856,
+    "reviews": 82,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-in-60-minutes_DECFREE03": {
+    "subscribers": 9633,
+    "reviews": 125,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-made-simple-for-kids_DECFREE02": {
+    "subscribers": 9622,
+    "reviews": 88,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "school-of-ai-certified-solutions-architect-associate_DECFREE03": {
+    "subscribers": 10012,
+    "reviews": 24,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "one-year-executive-mba-strategy-and-execution_DECFREE01": {
+    "subscribers": 11619,
+    "reviews": 198,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-governance-strategy-policy-responsible-deployment_DECFREE01": {
+    "subscribers": 7501,
+    "reviews": 44,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "brain-computer-interfaces-neurotechnology_DECFREE03": {
+    "subscribers": 8986,
+    "reviews": 41,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 8,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "3-day-ai-product-management-bootcamp_DECFREE01": {
+    "subscribers": 2980,
+    "reviews": 6,
+    "rating": "2.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "learn-html-and-css-from-beginning-to-advanced_1900A1A2B32E66779DD0": {
+    "subscribers": 52184,
+    "reviews": 1365,
+    "rating": "4.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "html-css-java-javascript-full-stack-programming-course_67F522BC86324532FD7E": {
+    "subscribers": 31815,
+    "reviews": 591,
+    "rating": "3.9",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-fundamentals-for-business_DECFREE02": {
+    "subscribers": 2360,
+    "reviews": 3,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "learn-php-and-mysql-for-web-application-and-web-development_8FFCAF17AA6B0C9A035A": {
+    "subscribers": 63456,
+    "reviews": 863,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "essential-microsoft-powerpoint-course-for-everyone_91AC0508FED7B88AD406": {
+    "subscribers": 49819,
+    "reviews": 509,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "project-based-microsoft-office-with-chatgpt-and-gemini_60B8A10DD70F88B75C78": {
+    "subscribers": 8770,
+    "reviews": 35,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-15T06:47:00Z"
+    }
+  },
+  "learn-microsoft-office-with-chatgpt-gemini-and-copilot_42F4654171B37D5189D4": {
+    "subscribers": 6555,
+    "reviews": 49,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "advanced-wordpress-course-for-professionals_018C24C436444AB6354D": {
+    "subscribers": 59330,
+    "reviews": 530,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ms-office-with-ai-word-excel-powerpoint-with-chatgpt_ADB4247D5518AA31BDA0": {
+    "subscribers": 12282,
+    "reviews": 132,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-15T06:57:00Z"
+    }
+  },
+  "adobe-photoshop-course-from-basic-to-advacned-for-graphics_2F3758DCC2672A64BE5F": {
+    "subscribers": 59090,
+    "reviews": 563,
+    "rating": "4.0",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "food-safety-and-food-hygiene-level-123-short-diploma_C9AD79CBC2D53E198036": {
+    "subscribers": 1449,
+    "reviews": 28,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Global Skills Network",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "python-game-development-and-app-programming-masterclass_8BE4D3DEB60A3DE8D988": {
+    "subscribers": 8342,
+    "reviews": 31,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "excel-automation-with-python-from-basics-to-advanced-tasks_DD06BCDB74F5236CBC6C": {
+    "subscribers": 9313,
+    "reviews": 28,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "project-based-python-create-8-powerful-tools-step-by-step_CD766E8221AAA1F21E19": {
+    "subscribers": 10258,
+    "reviews": 30,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "learn-filmora-for-video-editing-masterclass-course_A91C5674F610B96FC69E": {
+    "subscribers": 33843,
+    "reviews": 142,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-15T08:08:00Z"
+    }
+  },
+  "adobe-illustrator-cc-for-learning-graphics-design_E65A323328074EA44F3A": {
+    "subscribers": 35473,
+    "reviews": 238,
+    "rating": "4.1",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2027-01-15T08:08:00Z"
+    }
+  },
+  "adobe-indesign-cc-for-beginner-to-advanced-masterclass_320E2C618981AD4E7B9F": {
+    "subscribers": 31426,
+    "reviews": 103,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-15T08:08:00Z"
+    }
+  },
+  "adobe-illustrator-for-graphic-designers-and-freelancers_8884A32F8A368F12CFDD": {
+    "subscribers": 2643,
+    "reviews": 5,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "excel-word-powerpoint-in-one-course-become-office-ready_AF28796035E339C11C47": {
+    "subscribers": 1392,
+    "reviews": 17,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "iso-37002-implement-a-whistleblowing-system-step-by-step_43DFF2DD1DF24E78D4AD": {
+    "subscribers": 201,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Dr. Amar Massoud",
+    "campaign": null
+  },
+  "adobe-photoshop-ultimate-guide-to-photo-editing-and-design_4556A13166CF8FC9EFC4": {
+    "subscribers": 1862,
+    "reviews": 3,
+    "rating": "1.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "adobe-premiere-pro-for-content-creators-and-youtubers_0D6E177D8E70B744BEBC": {
+    "subscribers": 2550,
+    "reviews": 7,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "learn-google-sheets-and-microsoft-excel-at-once-from-basic_46C875B85DE797BD2BF8": {
+    "subscribers": 40550,
+    "reviews": 581,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-15T08:16:00Z"
+    }
+  },
+  "adobe-after-effect-with-motion-graphics-and-animation_8E25D3F69B5A052F72BB": {
+    "subscribers": 33002,
+    "reviews": 155,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-15T08:08:00Z"
+    }
+  },
+  "figma-for-user-interface-and-user-experience-uiux-design_8DDEA8A0C7079F17073A": {
+    "subscribers": 42751,
+    "reviews": 846,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-15T08:08:00Z"
+    }
+  },
+  "canva-for-beginners-create-stunning-visuals-design_C30AD70DF2416E8B55A0": {
+    "subscribers": 43621,
+    "reviews": 581,
+    "rating": "3.9",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-01-15T08:16:00Z"
+    }
+  },
+  "essential-microsoft-excel-vba-learn-vba-for-become-expert_FE91E9E7234BA255EA87": {
+    "subscribers": 41613,
+    "reviews": 314,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "python-django-full-stack-development-build-modern-web-app_8154D97710A879AE1B00": {
+    "subscribers": 20248,
+    "reviews": 229,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
   }
 }
