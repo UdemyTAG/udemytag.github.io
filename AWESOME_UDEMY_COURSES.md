@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Microsoft Word & Google Docs: Master Document Creation** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-word-google-docs-master-document-creation/) |
-| 2 | **Learn Adobe Illustrator from Scratch: Design Like a Pro** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-adobe-illustrator-from-scratch-design-like-a-pro/) |
-| 3 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
-| 4 | **Certified Chief Technology Officer(CTO) Mastery Program** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-chief-technology-officer-cto-mastery-program/) |
-| 5 | **NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-aiio-soai-certified-associate-ai-infrastructure-ops/) |
-| 6 | **Certified Infra AI Expert: End-to-End GPU-Accelerated AI** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-infra-ai-expert-end-to-end-gpu-accelerated-ai/) |
-| 7 | **[Non-Technical] AI Product Manager Explorer Certificate** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/non-technical-ai-product-manager-explorer-certificate/) |
-| 8 | **NCA-GENL: SoAI-Certified Generative AI LLMs Specialization** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-genl-soai-certified-generative-ai-llms-specialization/) |
-| 9 | **Deep Learning Specialization: Advanced AI, Hands on Lab** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/deep-learning-specialization-advanced-ai-hands-on-lab/) |
-| 10 | **The Startup Founder’s Roadmap: From Zero to Market** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-startup-founder-s-roadmap-from-zero-to-market/) |
-| 11 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
-| 12 | **AI Made Simple for Kids: Fun Learning with Technology** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-made-simple-for-kids-fun-learning-with-technology/) |
-| 13 | **School of AI Certified Cloud Practitioner (Foundational)** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-cloud-practitioner-foundational/) |
-| 14 | **School of AI Certified Solutions Architect (Associate)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-solutions-architect-associate/) |
-| 15 | **One-Year Executive MBA: Strategy and Execution** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/one-year-executive-mba-strategy-and-execution/) |
-| 16 | **Essential AI Guide: From Fundamentals to Real-World Impact** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-ai-guide-from-fundamentals-to-real-world-impact/) |
-| 17 | **AI Governance: Strategy, Policy & Responsible Deployment** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-governance-strategy-policy-responsible-deployment/) |
-| 18 | **Senior Executive Program: AI, Robotics, and Systems** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-executive-program-ai-robotics-and-systems/) |
-| 19 | **Mastering Brain-Computer Interfaces & Neurotechnology** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-brain-computer-interfaces-neurotechnology/) |
-| 20 | **Coding the Brain: AI & Machine Learning for BCIs** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/coding-the-brain-ai-machine-learning-for-bcis/) |
-| 21 | **3-Day AI Product Management Bootcamp** | `Business` | ⭐ 2.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/3-day-ai-product-management-bootcamp/) |
-| 22 | **A-CSM (Advanced Certified Scrum Master)** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/a-csm-advanced-certified-scrum-master/) |
-| 23 | **Project Based Microsoft Office With ChatGPT And Gemini** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-based-microsoft-office-with-chatgpt-and-gemini/) |
-| 24 | **MS Office With AI - Word Excel PowerPoint with ChatGPT** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-office-with-ai-word-excel-powerpoint-with-chatgpt/) |
-| 25 | **Learn Filmora for Video Editing Masterclass Course** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-filmora-for-video-editing-masterclass-course/) |
-| 26 | **Adobe Illustrator CC for Learning Graphics Design** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-illustrator-cc-for-learning-graphics-design/) |
-| 27 | **Adobe InDesign CC for Beginner to Advanced Masterclass** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-indesign-cc-for-beginner-to-advanced-masterclass/) |
-| 28 | **Learn Google Sheets and Microsoft Excel at Once from Basic** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-google-sheets-and-microsoft-excel-at-once-from-basic/) |
-| 29 | **Learn Adobe  After Effect with Motion Graphics and Animation** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-adobe-after-effect-with-motion-graphics-and-animation/) |
-| 30 | **Figma for User Interface and User Experience UIUX Design** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/figma-for-user-interface-and-user-experience-uiux-design/) |
-| 31 | **Canva for Beginners: Create Stunning Visuals Design** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/canva-for-beginners-create-stunning-visuals-design/) |
-| 32 | **101 AI Tools to Improve Productivity & Save Time** | `Personal Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/101-ai-tools-to-improve-productivity-save-time/) |
-| 33 | **Canva for Social Media: Zero to Hero Graphic Design in Canva** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/canva-for-social-media-zero-to-hero-graphic-design-in-canva/) |
-| 34 | **Microsoft Office: Excel, Word, PowerPoint and Teams for Pro** | `Business` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-office-excel-word-powerpoint-and-teams-for-pro/) |
-| 35 | **AI for Beginners: Learn ChatGPT, Gemini, Perplexity and Grok** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-beginners-learn-chatgpt-gemini-perplexity-and-grok/) |
-| 36 | **The Complete AngularJS Bootcamp for Web Developers** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-angularjs-bootcamp-for-web-developers/) |
-| 37 | **Python And Flask Framework Complete Course** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-and-flask-framework-complete-course/) |
-| 38 | **Learn HTML and CSS from Beginning to Advanced** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-html-and-css-from-beginning-to-advanced/) |
-| 39 | **HTML, CSS, Java, & JavaScript: Full Stack Programming Course** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/html-css-java-javascript-full-stack-programming-course/) |
-| 40 | **AI Fundamentals for Business** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-fundamentals-for-business/) |
+| 1 | **Innovative AI Practices in Telemedicine & Virtual Care** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/innovative-ai-practices-in-telemedicine-virtual-care/) |
+| 2 | **Interest Rate Swaps: Structure, Pricing & Risk Management** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/interest-rate-swaps-structure-pricing-risk-management/) |
+| 3 | **The Executive Leader's Complete Guide to Success** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-executive-leader-s-complete-guide-to-success/) |
+| 4 | **Expert Strategies for AI in Clinical Decision Support** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/expert-strategies-for-ai-in-clinical-decision-support/) |
+| 5 | **Mortgage Backed Securities (MBS) Masterclass for Finance** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/mortgage-backed-securities-mbs-masterclass-for-finance/) |
+| 6 | **Professional Futures & Options Guide for Investors** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-futures-options-guide-for-investors/) |
+| 7 | **Professional Sales & Relationship Management 2026** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-sales-relationship-management-2026/) |
+| 8 | **Mastering Strategic Sales Leadership** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-strategic-sales-leadership/) |
+| 9 | **Sustainable Innovation with GenAI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/sustainable-innovation-with-genai/) |
+| 10 | **The Complete Commercial Credit and Risk Analysis Course** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-commercial-credit-and-risk-analysis-course/) |
+| 11 | **The Complete Yield Curve & Bond Markets Course** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-yield-curve-bond-markets-course/) |
+| 12 | **Credit Portfolio Strategy and Regulatory Compliance** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/credit-portfolio-strategy-and-regulatory-compliance/) |
+| 13 | **The Securities Trade Lifecycle: Front, Middle & Back-Office** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-securities-trade-lifecycle-front-middle-back-office/) |
+| 14 | **U.S. Residential Real Estate & Mortgage Business** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/u-s-residential-real-estate-mortgage-business/) |
+| 15 | **Master Scrum Basics** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-scrum-basics/) |
+| 16 | **NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-aiio-soai-certified-associate-ai-infrastructure-ops/) |
+| 17 | **Quantum Kitchen: Cooking Up Concepts in Quantum Computing** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-kitchen-cooking-up-concepts-in-quantum-computing/) |
+| 18 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 19 | **The Certified Global CEO Masterclass: Leading at the Top** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-certified-global-ceo-masterclass-leading-at-the-top/) |
+| 20 | **NCA-GENL: SoAI-Certified Generative AI LLMs Specialization** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-genl-soai-certified-generative-ai-llms-specialization/) |
+| 21 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
+| 22 | **Data Engineer Foundations: Build Modern Data Systems** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-engineer-foundations-build-modern-data-systems/) |
+| 23 | **AI Made Simple for Kids: Fun Learning with Technology** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-made-simple-for-kids-fun-learning-with-technology/) |
+| 24 | **School of AI Certified Cloud Practitioner (Foundational)** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-cloud-practitioner-foundational/) |
+| 25 | **School of AI Certified Solutions Architect (Associate)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/school-of-ai-certified-solutions-architect-associate/) |
+| 26 | **AI Governance: Strategy, Policy & Responsible Deployment** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-governance-strategy-policy-responsible-deployment/) |
+| 27 | **Senior Executive Program: AI, Robotics, and Systems** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-executive-program-ai-robotics-and-systems/) |
+| 28 | **Essential AI Guide: From Fundamentals to Real-World Impact** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-ai-guide-from-fundamentals-to-real-world-impact/) |
+| 29 | **Chief AI Officer (CAIO) Leading Enterprise AI Transformation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-ai-officer-caio-leading-enterprise-ai-transformation/) |
+| 30 | **Neural Signal Processing & Applied AI** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/neural-signal-processing-applied-ai/) |
+| 31 | **Certified Master in Artificial General Intelligence Systems** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-master-in-artificial-general-intelligence-systems/) |
+| 32 | **Mastering Brain-Computer Interfaces & Neurotechnology** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-brain-computer-interfaces-neurotechnology/) |
+| 33 | **Leadership Dashboards: Turning Data into Action** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-dashboards-turning-data-into-action/) |
+| 34 | **Expert Strategies for Application Security Best Practices** | `IT & Software` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/expert-strategies-for-application-security-best-practices/) |
+| 35 | **Master Statistics for Business & Data Science 2026** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-statistics-for-business-data-science-2026/) |
+| 36 | **Stock Market Trading and Equity Markets Professional Course** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/stock-market-trading-and-equity-markets-professional-course/) |
+| 37 | **Strategic AI Leadership & Transformation** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-ai-leadership-transformation/) |
+| 38 | **Strategic Communication & Data Management Leadership** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-communication-data-management-leadership/) |
+| 39 | **Leadership in Change Management and Innovation** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-in-change-management-and-innovation/) |
+| 40 | **The Complete Guide to the Global Capital Markets** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-guide-to-the-global-capital-markets/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
