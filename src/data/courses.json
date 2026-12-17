@@ -1,6 +1,226 @@
 [
   {
     "id": "course-1",
+    "slug": "fundamental-financial-math-uses-applications-quizzes",
+    "title": "Fundamental Financial Math: Uses, Applications & Quizzes",
+    "url": "https://www.udemy.com/course/fundamental-financial-math/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/172898_3572_9.jpg",
+    "category": "Design",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "originalPrice": "$59.99",
+    "discountPrice": "Free",
+    "rating": "4.3",
+    "subscribers": 5332,
+    "reviews": 513,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 36,
+    "quota": 100,
+    "remainingSlots": 64,
+    "description": "Financial Math | Interest Rates | Compound Rates | Bond Pricing | Bond Yields | Interest YieldsTotal:",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-2",
+    "slug": "healthcare-data-security-and-risk-management-guide",
+    "title": "Healthcare Data Security and Risk Management Guide",
+    "url": "https://www.udemy.com/course/healthcare-data-security-and-risk-management-guide/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/6970309_4923.jpg",
+    "category": "Business",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Paul Siegel, Joy Ardanaz",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.7",
+    "subscribers": 2924,
+    "reviews": 10,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 27,
+    "quota": 100,
+    "remainingSlots": 73,
+    "description": "From Threat Landscapes to Resilient Systems: A Practical Guide for Healthcare Leaders",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-3",
+    "slug": "hrci-aphr-associate-professional-in-human-resources",
+    "title": "HRCI - aPHR (Associate Professional in Human Resources)",
+    "url": "https://www.udemy.com/course/hrci-aphr-associate-professional-in-human-resources-k/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/7280099_50f6_4.jpg",
+    "category": "Development",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Paul Siegel",
+    "originalPrice": "$39.99",
+    "discountPrice": "Free",
+    "rating": "4.8",
+    "subscribers": 832,
+    "reviews": 32,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 24,
+    "quota": 100,
+    "remainingSlots": 76,
+    "description": "HR Strategy, Workplace Culture, Learning & Development, and Compliance",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-4",
+    "slug": "digital-transformation-ai-driven-strategy-for-businesses",
+    "title": "Digital Transformation: AI-Driven Strategy for Businesses",
+    "url": "https://www.udemy.com/course/leading-digital-transformation-in-the-modern-business/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/6866471_12b0_4.jpg",
+    "category": "Business",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Ahmed Hassan, Paul Siegel, Julian Jenkins, Joyce Wong, Manas Dasgupta",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.3",
+    "subscribers": 2001,
+    "reviews": 24,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 41,
+    "quota": 100,
+    "remainingSlots": 59,
+    "description": "Lead digital transformation by integrating AI-powered Business Process Management (BPM) tools and innovative strategies.Total:",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-5",
+    "slug": "financial-markets-capital-markets-professional-course-2026",
+    "title": "Financial Markets & Capital Markets Professional Course 2026",
+    "url": "https://www.udemy.com/course/capital-market-immersion/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/169662_b90a_13.jpg",
+    "category": "Development",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "originalPrice": "$94.99",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 28734,
+    "reviews": 5075,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 52,
+    "quota": 100,
+    "remainingSlots": 48,
+    "description": "Master fixed income, bond investing, financial math, yield curves, and derivatives in global financial markets",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-6",
+    "slug": "understanding-the-pharmaceutical-industry",
+    "title": "Understanding the Pharmaceutical Industry",
+    "url": "https://www.udemy.com/course/understanding-the-pharmaceutical-industry/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/5135576_3bf6_4.jpg",
+    "category": "Development",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Paul Siegel, Kristoffer Kristensen",
+    "originalPrice": "$39.99",
+    "discountPrice": "Free",
+    "rating": "4.6",
+    "subscribers": 5341,
+    "reviews": 811,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 19,
+    "quota": 100,
+    "remainingSlots": 81,
+    "description": "Pharmaceutical Sector | Pharma Business | Business Lifecycle | Drug Discovery | Drug Development | Medical AffairsTotal:",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-7",
+    "slug": "expert-strategies-for-ai-in-clinical-decision-support",
+    "title": "Expert Strategies for AI in Clinical Decision Support",
+    "url": "https://www.udemy.com/course/expert-strategies-for-ai-in-clinical-decision-support/?couponCode=FREE_COURSES",
+    "image": "https://img-c.udemycdn.com/course/240x135/6919915_ea30_2.jpg",
+    "category": "Development",
+    "coupon": "FREE_COURSES",
+    "instructor": "Starweaver Academy, Paul Siegel, Aparajita Sudarshan",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.7",
+    "subscribers": 2747,
+    "reviews": 20,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 32,
+    "quota": 100,
+    "remainingSlots": 68,
+    "description": "AI-Powered Clinical Decision Support: Imaging, Predictive Analytics & Ethical Integration",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-8",
+    "slug": "product-management-certification-agile-product-owner-scrum",
+    "title": "Product Management Certification+Agile Product Owner+Scrum",
+    "url": "https://www.udemy.com/course/product-owner-certification/?couponCode=171226_FREE",
+    "image": "https://img-c.udemycdn.com/course/240x135/3662450_7745.jpg",
+    "category": "Business",
+    "coupon": "171226_FREE",
+    "instructor": "Paul Ashun",
+    "originalPrice": "$64.99",
+    "discountPrice": "Free",
+    "rating": "4.4",
+    "subscribers": 40379,
+    "reviews": 3158,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 75,
+    "quota": 100,
+    "remainingSlots": 25,
+    "description": "Overview of Agile product management+Online Certification PSPO I Certification Tips for Scrum Product Owner+User Stories",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-9",
+    "slug": "urban-waste-management",
+    "title": "Urban Waste Management",
+    "url": "https://www.udemy.com/course/urban-waste-management/?couponCode=4EE8461CE608F956A5A0",
+    "image": "https://img-c.udemycdn.com/course/240x135/7185275_321e.jpg",
+    "category": "Business",
+    "coupon": "4EE8461CE608F956A5A0",
+    "instructor": "Green Courses",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.4",
+    "subscribers": 1047,
+    "reviews": 28,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 60,
+    "quota": 100,
+    "remainingSlots": 40,
+    "description": "A Concise Introduction to What You Need to Know about Urban Waste Management",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-10",
+    "slug": "fundamentals-of-supply-chain-management",
+    "title": "Fundamentals of Supply Chain Management",
+    "url": "https://www.udemy.com/course/fundamentals-of-scm/?couponCode=257150533600623B0A02",
+    "image": "https://img-c.udemycdn.com/course/240x135/6470595_2d39.jpg",
+    "category": "Business",
+    "coupon": "257150533600623B0A02",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.3",
+    "subscribers": 3830,
+    "reviews": 54,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 63,
+    "quota": 100,
+    "remainingSlots": 37,
+    "description": "Understand the basics of Supply Chain Management, Logistics, Procurement, Inventory and Operations for career growth",
+    "expiryDate": "17/12/2026 6:53:21"
+  },
+  {
+    "id": "course-11",
     "slug": "the-complete-commercial-credit-and-risk-analysis-course",
     "title": "The Complete Commercial Credit and Risk Analysis Course",
     "url": "https://www.udemy.com/course/commercial-credit-analysis/?couponCode=FREE_COURSES",
@@ -22,7 +242,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-2",
+    "id": "course-12",
     "slug": "the-executive-leader-s-complete-guide-to-success",
     "title": "The Executive Leader's Complete Guide to Success",
     "url": "https://www.udemy.com/course/the-executive-leaders-complete-guide-to-success/?couponCode=FREE_COURSES",
@@ -44,7 +264,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-3",
+    "id": "course-13",
     "slug": "advanced-business-analysis-35-iiba-pdus",
     "title": "Advanced Business Analysis (35 IIBA® PDUs)",
     "url": "https://www.udemy.com/course/advanced-business-analysis/?couponCode=FREE_COURSES",
@@ -66,7 +286,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-4",
+    "id": "course-14",
     "slug": "mortgage-backed-securities-mbs-masterclass-for-finance",
     "title": "Mortgage Backed Securities (MBS) Masterclass for Finance",
     "url": "https://www.udemy.com/course/mortgage-backed-securities/?couponCode=FREE_COURSES",
@@ -88,7 +308,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-5",
+    "id": "course-15",
     "slug": "complete-shopify-dropshipping",
     "title": "Complete Shopify Dropshipping",
     "url": "https://www.udemy.com/course/complete-shopify-dropshipping/?couponCode=FREE_COURSES",
@@ -110,7 +330,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-6",
+    "id": "course-16",
     "slug": "critical-concepts-in-cyber-deterrence-and-resilience",
     "title": "Critical Concepts in Cyber Deterrence and Resilience",
     "url": "https://www.udemy.com/course/critical-concepts-in-cyber-deterrence-and-resilience/?couponCode=FREE_COURSES",
@@ -132,7 +352,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-7",
+    "id": "course-17",
     "slug": "expert-strategies-in-cyber-espionage-counterintelligence",
     "title": "Expert Strategies in Cyber Espionage & Counterintelligence",
     "url": "https://www.udemy.com/course/expert-strategies-in-cyber-espionage-counterintelligence/?couponCode=FREE_COURSES",
@@ -154,7 +374,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-9",
+    "id": "course-19",
     "slug": "strategic-communication-data-management-leadership",
     "title": "Strategic Communication & Data Management Leadership",
     "url": "https://www.udemy.com/course/strategic-communication-data-management-leadership/?couponCode=FREE_COURSES",
@@ -176,7 +396,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-10",
+    "id": "course-20",
     "slug": "the-complete-guide-to-the-global-capital-markets",
     "title": "The Complete Guide to the Global Capital Markets",
     "url": "https://www.udemy.com/course/capital-market-road-map/?couponCode=FREE_COURSES",
@@ -198,7 +418,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-11",
+    "id": "course-21",
     "slug": "ai-leadership-mastery-for-executives",
     "title": "AI Leadership Mastery for Executives",
     "url": "https://www.udemy.com/course/ai-leadership-mastery-for-executives/?couponCode=FREE_COURSES",
@@ -220,7 +440,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-12",
+    "id": "course-22",
     "slug": "genai-for-retail-managers-ai-powered-inventory-optimization",
     "title": "GenAI for Retail Managers: AI-Powered Inventory Optimization",
     "url": "https://www.udemy.com/course/genai-for-retail-managers-ai-powered-inventory-optimization/?couponCode=FREE_COURSES",
@@ -242,7 +462,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-14",
+    "id": "course-24",
     "slug": "mastering-cybersecurity-essential-knowledge-and-techniques",
     "title": "Mastering Cybersecurity: Essential Knowledge and Techniques",
     "url": "https://www.udemy.com/course/mastering-cybersecurity-essential-knowledge-and-techniques/?couponCode=FREE_COURSES",
@@ -264,7 +484,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-15",
+    "id": "course-25",
     "slug": "leadership-in-change-management-and-innovation",
     "title": "Leadership in Change Management and Innovation",
     "url": "https://www.udemy.com/course/leadership-in-change-management-and-innovation/?couponCode=FREE_COURSES",
@@ -286,7 +506,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-17",
+    "id": "course-26",
     "slug": "business-writing-technical-writing-communication-skills",
     "title": "Business Writing: Technical Writing & Communication Skills",
     "url": "https://www.udemy.com/course/business-writing-immersion/?couponCode=FREE_COURSES",
@@ -308,7 +528,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-18",
+    "id": "course-27",
     "slug": "critical-thinking-the-human-skill-ai-can-t-replace",
     "title": "Critical Thinking: The Human Skill AI Can't Replace",
     "url": "https://www.udemy.com/course/critical-thinking-the-human-skill-ai-cant-replace/?couponCode=FREE_COURSES",
@@ -330,7 +550,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-22",
+    "id": "course-30",
     "slug": "mastering-basics-of-cyber-threat-intelligence",
     "title": "Mastering Basics of Cyber Threat Intelligence",
     "url": "https://www.udemy.com/course/cyber-threat-intelligence-basics-fundamentals-x/?couponCode=FREE_COURSES",
@@ -352,7 +572,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-24",
+    "id": "course-31",
     "slug": "facebook-ads-and-meta-business-suite",
     "title": "Facebook Ads and Meta Business Suite",
     "url": "https://www.udemy.com/course/facebook-ads-and-meta-business-suite/?couponCode=FREE_COURSES",
@@ -374,7 +594,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-26",
+    "id": "course-33",
     "slug": "mastering-prompt-engineering-for-generative-ai",
     "title": "Mastering Prompt Engineering for Generative AI",
     "url": "https://www.udemy.com/course/mastering-prompt-engineering-for-generative-ai-z/?couponCode=FREE_COURSES",
@@ -396,7 +616,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-29",
+    "id": "course-35",
     "slug": "google-bigquery-build-a-modern-data-warehouse",
     "title": "Google BigQuery: Build a Modern Data Warehouse",
     "url": "https://www.udemy.com/course/google-bigquery-build-a-modern-data-warehouse/?couponCode=FREE_COURSES",
@@ -418,7 +638,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-30",
+    "id": "course-36",
     "slug": "job-search-with-ai-beat-ats-ace-interviews",
     "title": "Job Search with AI, Beat ATS & Ace Interviews",
     "url": "https://www.udemy.com/course/get-hired-now-beat-ats-ace-linkedin-ai-interviews/?couponCode=FREE_COURSES",
@@ -440,7 +660,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-31",
+    "id": "course-37",
     "slug": "leadership-dashboards-turning-data-into-action",
     "title": "Leadership Dashboards: Turning Data into Action",
     "url": "https://www.udemy.com/course/leadership-dashboards-turning-data-into-action/?couponCode=FREE_COURSES",
@@ -462,7 +682,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-32",
+    "id": "course-38",
     "slug": "lean-six-sigma-principles-for-operational-excellence",
     "title": "Lean Six Sigma Principles for Operational Excellence",
     "url": "https://www.udemy.com/course/lean-six-sigma-principles-for-operational-excellence/?couponCode=FREE_COURSES",
@@ -484,7 +704,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-33",
+    "id": "course-39",
     "slug": "mastering-digital-forensics-essentials",
     "title": "Mastering Digital Forensics Essentials",
     "url": "https://www.udemy.com/course/mastering-digital-forensics-essentialsc/?couponCode=FREE_COURSES",
@@ -506,7 +726,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-34",
+    "id": "course-40",
     "slug": "expert-strategies-for-application-security-best-practices",
     "title": "Expert Strategies for Application Security Best Practices",
     "url": "https://www.udemy.com/course/expert-strategies-for-application-security-best-practices/?couponCode=FREE_COURSES",
@@ -528,7 +748,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-35",
+    "id": "course-41",
     "slug": "mastering-leadership-in-cybersecurity-oversight",
     "title": "Mastering Leadership in Cybersecurity Oversight",
     "url": "https://www.udemy.com/course/mastering-leadership-in-cybersecurity-oversight/?couponCode=FREE_COURSES",
@@ -550,7 +770,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-36",
+    "id": "course-42",
     "slug": "strategic-applications-of-cybersecurity-policy-governance",
     "title": "Strategic Applications of Cybersecurity Policy & Governance",
     "url": "https://www.udemy.com/course/strategic-applications-of-cybersecurity-policy-governance/?couponCode=FREE_COURSES",
@@ -572,7 +792,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-37",
+    "id": "course-43",
     "slug": "master-retrieval-augmented-generation-data-pipelines",
     "title": "Master Retrieval Augmented Generation & Data Pipelines",
     "url": "https://www.udemy.com/course/data-pipelines-retrieval-augmented-generation/?couponCode=FREE_COURSES",
@@ -594,7 +814,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-38",
+    "id": "course-44",
     "slug": "master-statistics-for-business-data-science-2026",
     "title": "Master Statistics for Business & Data Science 2026",
     "url": "https://www.udemy.com/course/practical-statistics-for-business-and-data-science/?couponCode=FREE_COURSES",
@@ -616,7 +836,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-39",
+    "id": "course-45",
     "slug": "mastering-network-defense-strategies",
     "title": "Mastering Network Defense Strategies",
     "url": "https://www.udemy.com/course/mastering-network-defense-strategies/?couponCode=FREE_COURSES",
@@ -638,7 +858,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-40",
+    "id": "course-46",
     "slug": "a-practical-guide-to-mastering-endpoint-security-management",
     "title": "A Practical Guide to Mastering Endpoint Security Management",
     "url": "https://www.udemy.com/course/a-practical-guide-to-mastering-endpoint-security-management/?couponCode=FREE_COURSES",
@@ -660,7 +880,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-41",
+    "id": "course-47",
     "slug": "mastering-application-security-testing-and-debugging",
     "title": "Mastering Application Security Testing and Debugging",
     "url": "https://www.udemy.com/course/mastering-application-security-testing-and-debugging/?couponCode=FREE_COURSES",
@@ -682,7 +902,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-42",
+    "id": "course-48",
     "slug": "mastering-offensive-cyber-operations",
     "title": "Mastering Offensive Cyber Operations",
     "url": "https://www.udemy.com/course/mastering-offensive-cyber-operations/?couponCode=FREE_COURSES",
@@ -704,7 +924,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-44",
+    "id": "course-50",
     "slug": "mastering-nist-and-iso-cybersecurity-governance-in-16-steps",
     "title": "Mastering NIST and ISO Cybersecurity Governance in 16 Steps",
     "url": "https://www.udemy.com/course/mastering-nist-and-iso-cybersecurity-governance-in-16-steps/?couponCode=FREE_COURSES",
@@ -726,7 +946,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-46",
+    "id": "course-52",
     "slug": "strategic-ai-leadership-transformation",
     "title": "Strategic AI Leadership & Transformation",
     "url": "https://www.udemy.com/course/strategic-ai-leadership-transformation/?couponCode=FREE_COURSES",
@@ -748,7 +968,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-48",
+    "id": "course-53",
     "slug": "smart-investing-with-ai-stocks-etfs-markets",
     "title": "Smart Investing with AI: Stocks, ETFs & Markets",
     "url": "https://www.udemy.com/course/smart-investing-with-ai/?couponCode=FREE_COURSES",
@@ -770,7 +990,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-49",
+    "id": "course-54",
     "slug": "stock-market-trading-and-equity-markets-professional-course",
     "title": "Stock Market Trading and Equity Markets Professional Course",
     "url": "https://www.udemy.com/course/equity-products/?couponCode=FREE_COURSES",
@@ -792,7 +1012,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-50",
+    "id": "course-55",
     "slug": "strategic-threat-intelligence-for-analysts-soc-operations",
     "title": "Strategic Threat Intelligence for Analysts & SOC Operations",
     "url": "https://www.udemy.com/course/expert-strategies-for-advanced-threat-intelligence-technique/?couponCode=FREE_COURSES",
@@ -814,7 +1034,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-8",
+    "id": "course-18",
     "slug": "ai-powered-cybersecurity-automation-strategies",
     "title": "AI-Powered Cybersecurity Automation Strategies",
     "url": "https://www.udemy.com/course/ai-powered-cybersecurity-automation-strategies/?couponCode=FREE_COURSES",
@@ -836,7 +1056,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-13",
+    "id": "course-23",
     "slug": "ai-video-production-with-claude-nano-banana-pro-veo-3-1",
     "title": "AI Video Production with Claude, Nano Banana Pro & Veo 3.1",
     "url": "https://www.udemy.com/course/genai-for-content-creation/?couponCode=FREE_COURSES",
@@ -858,29 +1078,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-16",
-    "slug": "build-rag-systems-generative-ai-langchain-mastery",
-    "title": "Build RAG Systems: Generative AI & LangChain Mastery",
-    "url": "https://www.udemy.com/course/designing-autonomous-ai-agents/?couponCode=FREE_COURSES",
-    "image": "https://img-c.udemycdn.com/course/240x135/6745803_2e94_4.jpg",
-    "category": "Design",
-    "coupon": "FREE_COURSES",
-    "instructor": "Starweaver Academy, Ritesh Vajariya, Paul Siegel",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.4",
-    "subscribers": 3102,
-    "reviews": 33,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master Retrieval Augmented Generation with Large Language Models, OpenAI GPT-4, Claude & Python for Production AITotal:",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-19",
+    "id": "course-28",
     "slug": "cyber-defense-fundamentals-threats-tools-techniques",
     "title": "Cyber Defense Fundamentals: Threats, Tools & Techniques",
     "url": "https://www.udemy.com/course/cyber-defense-fundamentals-threats-tools-techniques/?couponCode=FREE_COURSES",
@@ -902,7 +1100,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-20",
+    "id": "course-29",
     "slug": "a-practical-guide-to-threat-hunting-techniques",
     "title": "A Practical Guide to Threat Hunting Techniques",
     "url": "https://www.udemy.com/course/a-practical-guide-to-threat-hunting-techniques/?couponCode=FREE_COURSES",
@@ -924,51 +1122,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-21",
-    "slug": "cybersecurity-warrior-certification-cybersecurity-immersion",
-    "title": "Cybersecurity Warrior Certification: Cybersecurity Immersion",
-    "url": "https://www.udemy.com/course/cyber-security-building-a-cyberwarrior-certification/?couponCode=FREE_COURSES",
-    "image": "https://img-c.udemycdn.com/course/240x135/1309942_80b7_12.jpg",
-    "category": "IT & Software",
-    "coupon": "FREE_COURSES",
-    "instructor": "Starweaver Academy, Kevin Cardwell, Paul Siegel",
-    "originalPrice": "$54.99",
-    "discountPrice": "$54.99",
-    "rating": "4.4",
-    "subscribers": 36613,
-    "reviews": 786,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Earn cybersecurity certification and become a master in pentesting, Wireshark, and proactive cyber defense strategies.Total:",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-23",
-    "slug": "full-social-media-marketing-2026",
-    "title": "Full Social Media Marketing 2026",
-    "url": "https://www.udemy.com/course/full-social-media-marketing-2026/?couponCode=FREE_COURSES",
-    "image": "https://img-c.udemycdn.com/course/240x135/7172088_3aaa_2.jpg",
-    "category": "Business",
-    "coupon": "FREE_COURSES",
-    "instructor": "Starweaver Academy, Tanmoy Das, Paul Siegel",
-    "originalPrice": "$9.99",
-    "discountPrice": "$9.99",
-    "rating": "4.3",
-    "subscribers": 1767,
-    "reviews": 33,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Branding, content, paid ads, AI workflows, and platform-specific advertisingTotal:",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-25",
+    "id": "course-32",
     "slug": "genai-for-content-writers-create-impactful-content-with-ai",
     "title": "GenAI for Content Writers: Create Impactful Content with AI",
     "url": "https://www.udemy.com/course/genai-for-content-writers-create-impactful-content-with-ai/?couponCode=FREE_COURSES",
@@ -990,29 +1144,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-27",
-    "slug": "genai-for-data-analytics-professionals",
-    "title": "GenAI for Data & Analytics Professionals",
-    "url": "https://www.udemy.com/course/genai-for-data-analytics-professionals/?couponCode=FREE_COURSES",
-    "image": "https://img-c.udemycdn.com/course/240x135/7237737_7dbf_5.jpg",
-    "category": "Development",
-    "coupon": "FREE_COURSES",
-    "instructor": "Starweaver Academy, Paul Siegel, Mark Peco",
-    "originalPrice": "$34.99",
-    "discountPrice": "$34.99",
-    "rating": "4.8",
-    "subscribers": 1141,
-    "reviews": 9,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Harnessing advanced capabilities to enhance the flow of value from data to insights, decisions, and business impact.",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-28",
+    "id": "course-34",
     "slug": "google-ads-masterclass-search-display-ai",
     "title": "Google Ads Masterclass: Search, Display & AI",
     "url": "https://www.udemy.com/course/google-ads-masterclass-search-display-ai/?couponCode=FREE_COURSES",
@@ -1034,7 +1166,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-43",
+    "id": "course-49",
     "slug": "modern-cloud-security-devsecops",
     "title": "Modern Cloud Security & DevSecOps",
     "url": "https://www.udemy.com/course/modern-cloud-security-devsecops/?couponCode=FREE_COURSES",
@@ -1056,7 +1188,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-45",
+    "id": "course-51",
     "slug": "secure-software-design-principles-and-best-practices",
     "title": "Secure Software Design: Principles and Best Practices",
     "url": "https://www.udemy.com/course/secure-software-design-principles-and-best-practices/?couponCode=FREE_COURSES",
@@ -1078,51 +1210,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-47",
-    "slug": "paid-advertising-across-9-social-media-platforms",
-    "title": "Paid Advertising Across 9 Social Media Platforms",
-    "url": "https://www.udemy.com/course/paid-advertising-across-9-social-media-platforms/?couponCode=FREE_COURSES",
-    "image": "https://img-c.udemycdn.com/course/240x135/7277595_e3c1_2.jpg",
-    "category": "Marketing",
-    "coupon": "FREE_COURSES",
-    "instructor": "Starweaver Academy, Paul Siegel, Tanmoy Das",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "5.0",
-    "subscribers": 611,
-    "reviews": 1,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master paid ads across Meta, LinkedIn, TikTok, X, Pinterest, Quora, Reddit, Snapchat & ShareChat.",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-51",
-    "slug": "python-java-master-backend-frontend-web-developments",
-    "title": "Python & Java: Master Backend & Frontend Web Developments",
-    "url": "https://www.udemy.com/course/python-java-master-backend-frontend-web-developments/?couponCode=CF4AF1146C80855E0C07",
-    "image": "https://img-c.udemycdn.com/course/240x135/6119559_527e.jpg",
-    "category": "Development",
-    "coupon": "CF4AF1146C80855E0C07",
-    "instructor": "Sara Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.3",
-    "subscribers": 30738,
-    "reviews": 276,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Become a Full-Stack Developer: Master Backend and Frontend Web Development Using Python and Java",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-52",
+    "id": "course-56",
     "slug": "emotional-intelligence-for-leadership-personal-growth",
     "title": "Emotional Intelligence for Leadership & Personal Growth",
     "url": "https://www.udemy.com/course/emotional-intelligence-for-leadership-personal-growth/?couponCode=00C629A244A0AF43047E",
@@ -1144,7 +1232,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-53",
+    "id": "course-57",
     "slug": "work-smarter-with-generative-ai-tools-concepts-use-cases",
     "title": "Work Smarter with Generative AI: Tools, Concepts & Use Cases",
     "url": "https://www.udemy.com/course/genai-foundations-tools-concepts-use-cases/?couponCode=FREE_COURSES",
@@ -1166,7 +1254,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-54",
+    "id": "course-58",
     "slug": "bootcamp-az-900-microsoft-azure-fundamentals-course",
     "title": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course",
     "url": "https://www.udemy.com/course/bootcamp-az-900-microsoft-azure-fundamentals/?couponCode=C11E7F7101185CF49E63",
@@ -1188,51 +1276,7 @@
     "expiryDate": "16/12/2026 23:55:22"
   },
   {
-    "id": "course-55",
-    "slug": "ultimate-seo-course",
-    "title": "Ultimate SEO Course",
-    "url": "https://www.udemy.com/course/ultimate-seo-course-z/?couponCode=FREE_COURSES",
-    "image": "https://img-c.udemycdn.com/course/240x135/7228057_0489_4.jpg",
-    "category": "Marketing",
-    "coupon": "FREE_COURSES",
-    "instructor": "Starweaver Academy, Tanmoy Das, Paul Siegel",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "4.6",
-    "subscribers": 1048,
-    "reviews": 3,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn SEO Step-by-Step: Keywords, Content, Backlinks, Technical SEO, Analytics, and AI Tools",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-56",
-    "slug": "complete-face-recognition-using-sql-database-project-2025",
-    "title": "Complete Face Recognition Using SQL Database Project 2025",
-    "url": "https://www.udemy.com/course/complete-face-recognition-using-sql-database-project/?couponCode=6EDC9299D46F48B3279B",
-    "image": "https://img-c.udemycdn.com/course/240x135/5841048_da84_2.jpg",
-    "category": "Development",
-    "coupon": "6EDC9299D46F48B3279B",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$29.99",
-    "discountPrice": "$29.99",
-    "rating": "4.2",
-    "subscribers": 11550,
-    "reviews": 81,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Face Recognition Project Step-by-Step | Real-World Face Recognition Project with SQL Database | Master Face Recognition",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-57",
+    "id": "course-59",
     "slug": "p-o-w-e-r-resume-system-proven-system-to-get-job-interviews",
     "title": "P.O.W.E.R Resume System: Proven system to get job interviews",
     "url": "https://www.udemy.com/course/power-resume-and-cv-writing-that-lands-job-interviews/?couponCode=DEC2026FREE01",
@@ -1251,94 +1295,6 @@
     "quota": 100,
     "remainingSlots": 0,
     "description": "Learn to create a Winning Resume to get Jobs-On-Demand!",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-58",
-    "slug": "salesforce-fundamentals-a-complete-guide-for-beginners",
-    "title": "Salesforce Fundamentals : A Complete Guide for Beginners",
-    "url": "https://www.udemy.com/course/salesforce-fundamentals-a-complete-guide-for-beginners/?couponCode=DC3629C461167EB84AA4",
-    "image": "https://img-c.udemycdn.com/course/240x135/5668638_f94e_2.jpg",
-    "category": "Business",
-    "coupon": "DC3629C461167EB84AA4",
-    "instructor": "Sara Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "3.1",
-    "subscribers": 28273,
-    "reviews": 211,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Salesforce Completely Beginners Course. Everything You Need to Know to Start Using Salesforce Today",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-59",
-    "slug": "c-c-php-java-complete-guide-to-modern-programming",
-    "title": "C, C++, PHP & Java: Complete Guide to Modern Programming",
-    "url": "https://www.udemy.com/course/c-c-php-java-complete-guide-to-modern-programming/?couponCode=C4E20F9176AD1909B730",
-    "image": "https://img-c.udemycdn.com/course/240x135/6132141_520f_2.jpg",
-    "category": "Development",
-    "coupon": "C4E20F9176AD1909B730",
-    "instructor": "Sara Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.5",
-    "subscribers": 20501,
-    "reviews": 156,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn to Build Robust Applications by Mastering C, C++, PHP, and Java in This Complete Guide to Modern Programming",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-60",
-    "slug": "complete-5-resnet-deep-learning-project-from-scratch",
-    "title": "Complete 5 ResNet Deep Learning Project From Scratch",
-    "url": "https://www.udemy.com/course/complete-5-resnet-deep-learning-project-from-scratch/?couponCode=C32CEE72EFB367BE150B",
-    "image": "https://img-c.udemycdn.com/course/240x135/6295121_e716.jpg",
-    "category": "Development",
-    "coupon": "C32CEE72EFB367BE150B",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$29.99",
-    "discountPrice": "$29.99",
-    "rating": "2.7",
-    "subscribers": 3956,
-    "reviews": 9,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn Complete 5 ResNet Deep Learning Project From Scratch",
-    "expiryDate": "16/12/2026 23:55:22"
-  },
-  {
-    "id": "course-61",
-    "slug": "ai-websites-every-professional-must-know-in-2025",
-    "title": "AI Websites Every Professional Must Know in 2025",
-    "url": "https://www.udemy.com/course/ai-websites-every-professional-must-know-in-2025/?couponCode=478CA989FC5F39924998",
-    "image": "https://img-c.udemycdn.com/course/240x135/6780135_f19c.jpg",
-    "category": "Development",
-    "coupon": "478CA989FC5F39924998",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.5",
-    "subscribers": 6720,
-    "reviews": 35,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Discover the most powerful AI websites and tools of 2025 to boost productivity, creativity, learning, and business",
     "expiryDate": "16/12/2026 23:55:22"
   }
 ]

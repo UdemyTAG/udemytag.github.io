@@ -53052,5 +53052,135 @@
       "rem": null,
       "end": "2026-12-19T08:00:00Z"
     }
+  },
+  "fundamental-financial-math_FREE_COURSES": {
+    "subscribers": 5332,
+    "reviews": 513,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "healthcare-data-security-and-risk-management-guide_FREE_COURSES": {
+    "subscribers": 2924,
+    "reviews": 10,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Joy Ardanaz",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "hrci-aphr-associate-professional-in-human-resources-k_FREE_COURSES": {
+    "subscribers": 832,
+    "reviews": 32,
+    "rating": "4.8",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "leading-digital-transformation-in-the-modern-business_FREE_COURSES": {
+    "subscribers": 2001,
+    "reviews": 24,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Ahmed Hassan, Paul Siegel, Julian Jenkins, Joyce Wong, Manas Dasgupta",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "capital-market-immersion_FREE_COURSES": {
+    "subscribers": 28734,
+    "reviews": 5075,
+    "rating": "4.5",
+    "price": "$94.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Globecon Academy, Doug Carroll",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "understanding-the-pharmaceutical-industry_FREE_COURSES": {
+    "subscribers": 5341,
+    "reviews": 811,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Kristoffer Kristensen",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "expert-strategies-for-ai-in-clinical-decision-support_FREE_COURSES": {
+    "subscribers": 2747,
+    "reviews": 20,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Starweaver Academy, Paul Siegel, Aparajita Sudarshan",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-14T08:59:00Z"
+    }
+  },
+  "product-owner-certification_171226_FREE": {
+    "subscribers": 40379,
+    "reviews": 3158,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Paul Ashun",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-16T22:43:00Z"
+    }
+  },
+  "urban-waste-management_4EE8461CE608F956A5A0": {
+    "subscribers": 1047,
+    "reviews": 28,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Green Courses",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-14T21:23:00Z"
+    }
+  },
+  "fundamentals-of-scm_257150533600623B0A02": {
+    "subscribers": 3830,
+    "reviews": 54,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-16T19:00:00Z"
+    }
   }
 }
