@@ -53182,5 +53182,109 @@
       "rem": 37,
       "end": "2027-01-16T19:00:00Z"
     }
+  },
+  "c-modern-c-programming-language-made-easy_141BF446D7269BBB8F90": {
+    "subscribers": 2723,
+    "reviews": 8,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "python-with-machine-learning-start-building-ai-models-today_BFB4C577CED89377D5FB": {
+    "subscribers": 3910,
+    "reviews": 17,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "computer-engineering-mastery-from-beginner-to-expert_6404C2894E6C6B8C18AB": {
+    "subscribers": 31013,
+    "reviews": 319,
+    "rating": "4.3",
+    "price": "$79.99",
+    "isFree": false,
+    "instructors": "Infusion X",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "american-english-vowels-placement-for-all_REALDISDEC26": {
+    "subscribers": 18148,
+    "reviews": 123,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sheila Lebedenko",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "rewrite-your-reality-10x-your-writing-skills-effortlessly_F9EE2B6D1523D8141309": {
+    "subscribers": 16500,
+    "reviews": 48,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Infusion X",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-17T04:31:00Z"
+    }
+  },
+  "pivot-tables-microsoft-excel-pivot-table-and-data-analysis_01BB6019CC93C157A2E3": {
+    "subscribers": 4000,
+    "reviews": 30,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "c-and-c-for-beginners-step-by-step-to-mastery_53DEC17E79993C71EB30": {
+    "subscribers": 2728,
+    "reviews": 7,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "microsoft-excel-formulas-and-functions-beginner-to-advanced_C37EAAE06816AB9AD129": {
+    "subscribers": 3117,
+    "reviews": 40,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
   }
 }
