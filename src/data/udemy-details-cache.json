@@ -53286,5 +53286,313 @@
       "rem": null,
       "end": "2026-12-19T08:00:00Z"
     }
+  },
+  "complete-video-editing-course-with-motion-graphics_B1AFDD5913CC407E40E9": {
+    "subscribers": 53696,
+    "reviews": 445,
+    "rating": "4.0",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Nerding I/O, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "webflow-for-beginners-create-your-first-website_5B1D43F10DA4ECE8B058": {
+    "subscribers": 43616,
+    "reviews": 279,
+    "rating": "4.2",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "build-your-personal-website-using-chatgpt_6B5D34BCD90714B35841": {
+    "subscribers": 17275,
+    "reviews": 325,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Mubarok Hossen Kamil",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-12T13:19:00Z"
+    }
+  },
+  "advance-ms-excel-vba-for-beginner-to-advanced_0910A6D8A640DBAAE07F": {
+    "subscribers": 56754,
+    "reviews": 640,
+    "rating": "3.8",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "essential-excel-with-tips-trick-shortcuts-and-job-success_5407F34039533CF24B61": {
+    "subscribers": 54288,
+    "reviews": 609,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Marcus Menti, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "aml-reporting-essentials_E4E34E25F49D9B289A18": {
+    "subscribers": 408,
+    "reviews": 9,
+    "rating": "4.9",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "GenMan Solutions",
+    "campaign": null
+  },
+  "ai-implementation_21BDD5DD6640AA13F139": {
+    "subscribers": 332,
+    "reviews": 6,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "GenMan Solutions",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "claude-ai-masterclass-everyone_387E5718921EFAEA742C": {
+    "subscribers": 816,
+    "reviews": 62,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "GenMan Solutions",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "modern-posh_EA662E7C49E314CA5107": {
+    "subscribers": 2031,
+    "reviews": 283,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "GenMan Solutions",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ms-office-automation-masterclass-word-excel-powerpoint_C13F63AE74F799D00512": {
+    "subscribers": 4409,
+    "reviews": 16,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-17T07:49:00Z"
+    }
+  },
+  "product-monetization_B0899EAEFE172EC5202B": {
+    "subscribers": 393,
+    "reviews": 23,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "GenMan Solutions",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "modern-microsoft-excel-masterclass-and-google-sheets-with-ai-chatgpt_4082078F09DA90080757": {
+    "subscribers": 6312,
+    "reviews": 54,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "mastering-c-learn-building-games-application-softwares_06CD7E97E24774C79261": {
+    "subscribers": 21898,
+    "reviews": 163,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "master-ms-word-excel-powerpoint-and-google-doc-google-sheets_5A939A1945AEA73E5888": {
+    "subscribers": 5291,
+    "reviews": 49,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "advanced-instagram-marketing-blueprint-complete-guide_2584E1D147B42CF01A99": {
+    "subscribers": 17663,
+    "reviews": 98,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "web-development-beginners-to-advanced_F56F6BF4FB7AC3AA5CC1": {
+    "subscribers": 51635,
+    "reviews": 723,
+    "rating": "4.3",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-17T08:44:00Z"
+    }
+  },
+  "php-for-beginners-2023-build-complete-ecommerce-store_PHPECOMMERCE77": {
+    "subscribers": 42904,
+    "reviews": 300,
+    "rating": "4.6",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-17T09:00:00Z"
+    }
+  },
+  "complete-pcep-python-certification-course-beginner-friendly_8D772F1918F3EAFA02FB": {
+    "subscribers": 7392,
+    "reviews": 52,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "python-programming-for-pcep-beginner-to-certified_80CDF104D3EDA666AC10": {
+    "subscribers": 3911,
+    "reviews": 23,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "graphics-design-video-editing-for-beginner-to-advanced_5FFC9BE46ECA4387159B": {
+    "subscribers": 50130,
+    "reviews": 361,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-17T08:45:00Z"
+    }
+  },
+  "the-category-of-one-brand-position-and-be-irreplaceable_3FB50B0460DAD52D58F0": {
+    "subscribers": 963,
+    "reviews": 4,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Upskellix Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "mastering-microsoft-word-a-comprehensive-guide-to-boost-you_F9C2981B8CC9F3BD0601": {
+    "subscribers": 29159,
+    "reviews": 299,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-17T08:19:00Z"
+    }
+  },
+  "strategic-marketing-research-branding-and-principles_45EA301F07AE8C3EBF35": {
+    "subscribers": 968,
+    "reviews": 4,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Upskellix Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "growth-hacking-scarcity-marketing-in-the-digital-age_3D3D49141F46E4989CC3": {
+    "subscribers": 5036,
+    "reviews": 10,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Upskellix Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-17T11:12:00Z"
+    }
   }
 }
