@@ -53733,5 +53733,695 @@
       "rem": null,
       "end": "2026-12-19T08:00:00Z"
     }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree18": {
+    "subscribers": 6630,
+    "reviews": 84,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree18": {
+    "subscribers": 3763,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "html-5-with-quizzes-and-python-3-complete-course-2023_2CEEA201DC54A49F767F": {
+    "subscribers": 48195,
+    "reviews": 388,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-18T04:00:00Z"
+    }
+  },
+  "smart-goals-parenting_13THDEC": {
+    "subscribers": 23469,
+    "reviews": 68,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Helen Hicks, Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "empathy-and-emotional-intelligence-for-project-managers_13THDEC": {
+    "subscribers": 28541,
+    "reviews": 231,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "leadership-for-successful-project-management-and-delivery_13THDEC": {
+    "subscribers": 23561,
+    "reviews": 396,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": {
+      "max": 100,
+      "rem": 67,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "introduction-to-financial-controls_13THDEC": {
+    "subscribers": 30238,
+    "reviews": 738,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "organizational-influences-project-management-lifecycle-qi_13THDEC": {
+    "subscribers": 2318,
+    "reviews": 63,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-services-introduction-to-etfs_13THDEC": {
+    "subscribers": 15089,
+    "reviews": 191,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-services-overview-of-central-banks_13THDEC": {
+    "subscribers": 21915,
+    "reviews": 197,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-services-government-bonds-notes-treasuries_13THDEC": {
+    "subscribers": 1121,
+    "reviews": 27,
+    "rating": "4.5",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-services-overview-of-commodities_13THDEC": {
+    "subscribers": 2298,
+    "reviews": 80,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "audit-administration-effective-communication-in-audit_13THDEC": {
+    "subscribers": 2494,
+    "reviews": 132,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "employee-wellbeing-toolkit_13THDEC": {
+    "subscribers": 2339,
+    "reviews": 66,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 67,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "ms-powerpoint-course-present-with-confidence-creativity_D7C5FACFC395ADD92B2F": {
+    "subscribers": 3755,
+    "reviews": 10,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-10T04:45:00Z"
+    }
+  },
+  "premiere-pro-masterclass-beginner-to-advanced-video-editing_2896FABF43344DE34A51": {
+    "subscribers": 3148,
+    "reviews": 7,
+    "rating": "3.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "gemini-masterclass-boost-creativity-innovate-with-ai_1E81054A1E8080FF9991": {
+    "subscribers": 5128,
+    "reviews": 18,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "c-bootcamp-job-ready-skills-for-net-development_67FABB1069B63856D5DA": {
+    "subscribers": 3605,
+    "reviews": 10,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "critical-thinking-skills-and-decision-making_CT26DEC": {
+    "subscribers": 15033,
+    "reviews": 602,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Dr. Mathew Thomas",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "holistic-approach-to-health-and-wellness-course_H3E26DEC": {
+    "subscribers": 7838,
+    "reviews": 44,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Dr. Mathew Thomas",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-18T05:56:00Z"
+    }
+  },
+  "story_telling_ST26DEC": {
+    "subscribers": 14415,
+    "reviews": 308,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Dr. Mathew Thomas",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-18T05:55:00Z"
+    }
+  },
+  "creativity-problem-solving-decision-making-course_PSDM26DEC": {
+    "subscribers": 29991,
+    "reviews": 6867,
+    "rating": "4.6",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "Dr. Mathew Thomas",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "jquery-complete-jquery-course-from-beginner-to-advanced_3F97E1126581E5380C29": {
+    "subscribers": 32581,
+    "reviews": 117,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "css-the-complete-guide-to-css-zero-to-hero_7563111B2BCA21807B51": {
+    "subscribers": 29859,
+    "reviews": 313,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "recon-ninja-advanced-info-gathering-for-ethical-hackers_C9441AAE6D4B4C95D6ED": {
+    "subscribers": 25744,
+    "reviews": 411,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "php-master-class-the-complete-php-developer-course_FB92ECE995DC44310313": {
+    "subscribers": 37062,
+    "reviews": 277,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "python-oop-a-complete-course-in-object-oriented-programming_F32263914840133FCEE9": {
+    "subscribers": 30881,
+    "reviews": 322,
+    "rating": "3.8",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "learn-graphic-design-using-ai-canva-gemini-and-grok-imagine_69E0EF55FF2F388526AF": {
+    "subscribers": 7740,
+    "reviews": 31,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-18T08:21:00Z"
+    }
+  },
+  "build-complete-2023-php-mysql-food-ordering-ecommerce-store_PHPFOODSTORE70": {
+    "subscribers": 38249,
+    "reviews": 198,
+    "rating": "4.6",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-18T08:40:00Z"
+    }
+  },
+  "professional-ms-office-with-ai-chatgpt-gemini-copilot_4F803D45D16302263A58": {
+    "subscribers": 9953,
+    "reviews": 75,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-15T06:54:00Z"
+    }
+  },
+  "ms-office-with-canva-word-excel-powerpoint-canva-all-in-one_F3D1A471C2172B4C7D11": {
+    "subscribers": 10203,
+    "reviews": 104,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-18T08:24:00Z"
+    }
+  },
+  "hr-for-ceo_PAPAHR_DEC_361377": {
+    "subscribers": 3200,
+    "reviews": 7,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "chatgpt-for-recruiters_PAPAHR_DEC_455991": {
+    "subscribers": 3202,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 39,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "organizational-development-ru_PAPAHR_DEC_511864": {
+    "subscribers": 3070,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 55,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "cfo-new-ua_PAPAHR_DEC_085000": {
+    "subscribers": 3057,
+    "reviews": 11,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "performance-review-playbook-evaluation-forms-en_PAPAHR_DEC_825957": {
+    "subscribers": 706,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "python-automation-and-data-science-bootcamp-zero-to-hero_C92B5CFCFA2841537695": {
+    "subscribers": 9976,
+    "reviews": 47,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "employee-engagement-gallup-q12-boost-team-performance_PAPAHR_DEC_120901": {
+    "subscribers": 8143,
+    "reviews": 30,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "hr-coordinator-hr-assistant-training-hr-operations-en_PAPAHR_DEC_809460": {
+    "subscribers": 303,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "office-facility-manager-course-space-budget-190-tools_PAPAHR_DEC_377995": {
+    "subscribers": 204,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "organizational-development-transform-teams-and-strategy-od_PAPAHR_DEC_785593": {
+    "subscribers": 7344,
+    "reviews": 48,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "interview-skills-for-managers_PAPAHR_DEC_967805": {
+    "subscribers": 2728,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 31,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "ai-performance-management_PAPAHR_DEC_305167": {
+    "subscribers": 3218,
+    "reviews": 7,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "diversity-and-inclusion-for-hr_PAPAHR_DEC_739858": {
+    "subscribers": 3170,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "robots-and-hr_PAPAHR_DEC_944145": {
+    "subscribers": 3169,
+    "reviews": 7,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "senior-hr-generalist-advanced-skills-and-practice_PAPAHR_DEC_809757": {
+    "subscribers": 3221,
+    "reviews": 26,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "big-employee-evaluation-course-all-types-of-appraisal_PAPAHR_DEC_267109": {
+    "subscribers": 3917,
+    "reviews": 21,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "how-to-create_PAPAHR_DEC_993547": {
+    "subscribers": 4587,
+    "reviews": 29,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "advanced-capcut-tutorial-for-social-media-video-editing_0BD55A20B3A581AB8803": {
+    "subscribers": 11523,
+    "reviews": 60,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "people-management-for-hr-leading-developing-employees_PAPAHR_DEC_544319": {
+    "subscribers": 4818,
+    "reviews": 29,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "fiverr-success-secrets-blueprint-from-beginner-to-top-seller_4321094F8024703EABC8": {
+    "subscribers": 12467,
+    "reviews": 46,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-18T09:05:00Z"
+    }
+  },
+  "modern-recruiter-ru_PAPAHR_DEC_158209": {
+    "subscribers": 3084,
+    "reviews": 7,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 19,
+      "end": "2027-01-18T08:05:00Z"
+    }
+  },
+  "value-based-selling-b2b-sales-discovery-roi-negotiation_PAPAHR_DEC_780479": {
+    "subscribers": 202,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "senior-recruiter-ua_PAPAHR_DEC_942938": {
+    "subscribers": 502,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-18T08:05:00Z"
+    }
   }
 }
