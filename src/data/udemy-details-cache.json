@@ -53594,5 +53594,31 @@
       "rem": 1,
       "end": "2027-01-17T11:12:00Z"
     }
+  },
+  "pgdincapitalmarket_8C0D7F22F980DF5FAC25": {
+    "subscribers": 3619,
+    "reviews": 30,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "diploma-in-office-management_085340D501A537549902": {
+    "subscribers": 3041,
+    "reviews": 27,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-17T18:15:00Z"
+    }
   }
 }
