@@ -53620,5 +53620,118 @@
       "rem": 42,
       "end": "2027-01-17T18:15:00Z"
     }
+  },
+  "ai-in-60-minutes_DECFREE01": {
+    "subscribers": 9695,
+    "reviews": 127,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "agentic-ai-for-leaders-orchestrating-human-machine-teams_DECFREE03": {
+    "subscribers": 2071,
+    "reviews": 3,
+    "rating": "4.7",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "ai-governance-for-business-leaders-policy-to-practice_DECFREE01": {
+    "subscribers": 1998,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "data-literacy-for-product-owners_DECFREE02": {
+    "subscribers": 2326,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "agile-project-management-certification_181226_FREE": {
+    "subscribers": 50360,
+    "reviews": 4560,
+    "rating": "4.7",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Paul Ashun",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-17T22:48:00Z"
+    }
+  },
+  "nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations_DECFREE01": {
+    "subscribers": 8191,
+    "reviews": 58,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "meme-coins-explained-scams-hype-and-risk_DECFREE01": {
+    "subscribers": 880,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "certified-nvidia-ai-expert_DECFREE01": {
+    "subscribers": 13810,
+    "reviews": 234,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vivian Aranha, School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "chief-sustainability-officer-mastery-52-weeks_DECFREE02": {
+    "subscribers": 1173,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "School of AI, Arjun Vaid",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
   }
 }
