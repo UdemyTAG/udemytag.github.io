@@ -65,18 +65,18 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 | 25 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
 | 26 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
 | 27 | **Holistic Health, Happiness & Emotional Well-Being Course** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/holistic-health-happiness-emotional-well-being-course/) |
-| 28 | **Storytelling Masterclass - Business Storytelling for Leaders** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/storytelling-masterclass-business-storytelling-for-leaders/) |
-| 29 | **Build Complete 2023 PHP MySQL Food Ordering Ecommerce Store** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-complete-2023-php-mysql-food-ordering-ecommerce-store/) |
-| 30 | **Entrepreneurship: Build, Launch and Scale a Business** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/entrepreneurship-build-launch-and-scale-a-business/) |
-| 31 | **Startup Operations: Fix Chaos Before You Scale, 480+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/startup-operations-fix-chaos-before-you-scale-480-tools/) |
-| 32 | **Organizational Transformation: Make It Stick, 380+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-transformation-make-it-stick-380-tools/) |
-| 33 | **Performance Review Playbook: Evaluation Forms, 270+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-review-playbook-evaluation-forms-270-tools/) |
-| 34 | **Employee Engagement Gallup Q12: Boost Team Performance [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-engagement-gallup-q12-boost-team-performance-en/) |
-| 35 | **Organizational Development: OD, Change Management, 400 Tools** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-development-od-change-management-400-tools/) |
-| 36 | **Inclusive Leadership: Lead Diverse and Global Teams** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/inclusive-leadership-lead-diverse-and-global-teams/) |
-| 37 | **Senior HR Generalist: one step closer to HR Director [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-hr-generalist-one-step-closer-to-hr-director-en/) |
-| 38 | **Performance Appraisal: Employee Evaluation, 360, 320+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-appraisal-employee-evaluation-360-320-tools/) |
-| 39 | **Instructional Design: Training That Changes Work, 330+ Tools** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/instructional-design-training-that-changes-work-330-tools/) |
-| 40 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 28 | **Build Complete 2023 PHP MySQL Food Ordering Ecommerce Store** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-complete-2023-php-mysql-food-ordering-ecommerce-store/) |
+| 29 | **Entrepreneurship: Build, Launch and Scale a Business** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/entrepreneurship-build-launch-and-scale-a-business/) |
+| 30 | **Startup Operations: Fix Chaos Before You Scale, 480+ Tools** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/startup-operations-fix-chaos-before-you-scale-480-tools/) |
+| 31 | **Organizational Transformation: Make It Stick, 380+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-transformation-make-it-stick-380-tools/) |
+| 32 | **Performance Review Playbook: Evaluation Forms, 270+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-review-playbook-evaluation-forms-270-tools/) |
+| 33 | **Employee Engagement Gallup Q12: Boost Team Performance [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-engagement-gallup-q12-boost-team-performance-en/) |
+| 34 | **Organizational Development: OD, Change Management, 400 Tools** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-development-od-change-management-400-tools/) |
+| 35 | **Inclusive Leadership: Lead Diverse and Global Teams** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/inclusive-leadership-lead-diverse-and-global-teams/) |
+| 36 | **Senior HR Generalist: one step closer to HR Director [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-hr-generalist-one-step-closer-to-hr-director-en/) |
+| 37 | **Performance Appraisal: Employee Evaluation, 360, 320+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-appraisal-employee-evaluation-360-320-tools/) |
+| 38 | **Instructional Design: Training That Changes Work, 330+ Tools** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/instructional-design-training-that-changes-work-330-tools/) |
+| 39 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 40 | **Professional Diploma in Virtual Executive Assistant** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-virtual-executive-assistant/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*

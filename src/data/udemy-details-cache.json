@@ -54862,5 +54862,23 @@
       "rem": 15,
       "end": "2027-01-02T05:27:00Z"
     }
+  },
+  "virtual-executive-assistant_B5108FACF3C9007229FC": {
+    "subscribers": 3960,
+    "reviews": 55,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": null
+  },
+  "pgd-in-scom_EDE3B36EEA739C7E25AA": {
+    "subscribers": 3233,
+    "reviews": 59,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": null
   }
 }

@@ -1,6 +1,6 @@
 [
   {
-    "id": "course-2",
+    "id": "course-4",
     "slug": "ultimate-ansible-bootcamp-by-school-of-devops",
     "title": "Ultimate Ansible Bootcamp by School of Devops®",
     "url": "https://www.udemy.com/course/ultimate-ansible-bootcamp/?couponCode=2026DECAA",
@@ -22,7 +22,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-5",
+    "id": "course-7",
     "slug": "ultimate-devops-bootcamp-by-school-of-devops",
     "title": "Ultimate DevOps Bootcamp by School of Devops®",
     "url": "https://www.udemy.com/course/ultimate-devops-bootcamp-by-school-of-devops/?couponCode=2026DECAA",
@@ -44,7 +44,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-6",
+    "id": "course-8",
     "slug": "ultimate-terraform-and-opentofu-bootcamp-by-school-of-devops",
     "title": "Ultimate Terraform and OpenTofu Bootcamp by School of Devops",
     "url": "https://www.udemy.com/course/ultimate-terraform-bootcamp/?couponCode=2026DECAA",
@@ -66,7 +66,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-8",
+    "id": "course-10",
     "slug": "ultimate-istio-bootcamp-by-school-of-devops",
     "title": "Ultimate Istio Bootcamp by School of Devops®",
     "url": "https://www.udemy.com/course/ultimate-istio-bootcamp/?couponCode=2026DECAA",
@@ -88,7 +88,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-14",
+    "id": "course-15",
     "slug": "ultimate-devsecops-bootcamp-by-school-of-devops",
     "title": "Ultimate DevSecOps Bootcamp by School of Devops",
     "url": "https://www.udemy.com/course/ultimate_devsecops_bootcamp/?couponCode=2026DECAA",
@@ -110,7 +110,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-17",
+    "id": "course-18",
     "slug": "servicenow-javascript-for-servicenow-professionals",
     "title": "ServiceNow javascript for ServiceNow Professionals",
     "url": "https://www.udemy.com/course/servicenow-javascript-by-uday-gadiparthii/?couponCode=DECFREE3",
@@ -132,7 +132,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-18",
+    "id": "course-19",
     "slug": "html-css-for-freshers",
     "title": "HTML, CSS for freshers!",
     "url": "https://www.udemy.com/course/html-like-never-before/?couponCode=DECFREE3",
@@ -154,7 +154,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-19",
+    "id": "course-20",
     "slug": "servicenow-mock-interviews-500-interview-questions",
     "title": "ServiceNow Mock Interviews, 500 Interview Questions",
     "url": "https://www.udemy.com/course/servicenow-mock-interviews-interview-questions/?couponCode=DECFREE3",
@@ -176,7 +176,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-20",
+    "id": "course-21",
     "slug": "servicenow-integrations-for-servicenow-professionals",
     "title": "ServiceNow Integrations for ServiceNow Professionals",
     "url": "https://www.udemy.com/course/servicenow-integrations-explained-in-detail/?couponCode=DECFREE3",
@@ -198,7 +198,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-23",
+    "id": "course-24",
     "slug": "servicenow-catalog-item-and-record-producer-workflow-flows",
     "title": "ServiceNow Catalog Item and Record Producer, Workflow, Flows",
     "url": "https://www.udemy.com/course/servicenow-catalog-item-and-record-producer-workflow-flows/?couponCode=DECFREE3",
@@ -220,7 +220,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-24",
+    "id": "course-25",
     "slug": "servicenow-scripting-mastery-advanced-development",
     "title": "ServiceNow Scripting Mastery: Advanced Development",
     "url": "https://www.udemy.com/course/servicenow-scripting-mastery-advanced-development/?couponCode=DECFREE3",
@@ -242,7 +242,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-25",
+    "id": "course-26",
     "slug": "mastering-complete-servicenow-administration-course",
     "title": "Mastering Complete ServiceNow Administration Course!",
     "url": "https://www.udemy.com/course/mastering-servicenow-administration-from-basics-to-expert/?couponCode=DECFREE3",
@@ -264,7 +264,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-28",
+    "id": "course-29",
     "slug": "mastering-servicenow-human-resources-service-delivery-2026",
     "title": "Mastering Servicenow Human Resources Service Delivery 2026",
     "url": "https://www.udemy.com/course/mastering-servicenow-human-resources-service-delivery-hrsd/?couponCode=DECFREE3",
@@ -286,7 +286,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-34",
+    "id": "course-35",
     "slug": "k7-total-security-complete-course-best-antivirus",
     "title": "K7 Total Security Complete Course : Best Antivirus",
     "url": "https://www.udemy.com/course/k7-total-security-complete-course-best-antivirus/?couponCode=77AB471BBAA5ADE06CB0",
@@ -308,7 +308,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-35",
+    "id": "course-36",
     "slug": "html-5-with-quizzes-and-python-3-complete-course-2023",
     "title": "HTML 5 With Quizzes And Python 3 Complete Course 2023",
     "url": "https://www.udemy.com/course/html-5-with-quizzes-and-python-3-complete-course-2023/?couponCode=2CEEA201DC54A49F767F",
@@ -330,7 +330,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-36",
+    "id": "course-37",
     "slug": "smart-goals-parenting",
     "title": "SMART Goals Parenting",
     "url": "https://www.udemy.com/course/smart-goals-parenting/?couponCode=13THDEC",
@@ -352,7 +352,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-37",
+    "id": "course-38",
     "slug": "empathy-and-emotional-intelligence-for-project-managers",
     "title": "Empathy and Emotional Intelligence for Project Managers",
     "url": "https://www.udemy.com/course/empathy-and-emotional-intelligence-for-project-managers/?couponCode=13THDEC",
@@ -374,7 +374,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-38",
+    "id": "course-39",
     "slug": "leadership-for-successful-project-management-and-delivery",
     "title": "Leadership for Successful Project Management and Delivery",
     "url": "https://www.udemy.com/course/leadership-for-successful-project-management-and-delivery/?couponCode=13THDEC",
@@ -396,7 +396,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-39",
+    "id": "course-40",
     "slug": "introduction-to-financial-controls",
     "title": "Introduction to Financial Controls",
     "url": "https://www.udemy.com/course/introduction-to-financial-controls/?couponCode=13THDEC",
@@ -418,7 +418,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-40",
+    "id": "course-41",
     "slug": "organizational-influences-project-management-lifecycle",
     "title": "Organizational Influences & Project Management Lifecycle",
     "url": "https://www.udemy.com/course/organizational-influences-project-management-lifecycle-qi/?couponCode=13THDEC",
@@ -440,7 +440,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-41",
+    "id": "course-42",
     "slug": "financial-services-introduction-to-etfs",
     "title": "Financial Services: Introduction to ETFs",
     "url": "https://www.udemy.com/course/financial-services-introduction-to-etfs/?couponCode=13THDEC",
@@ -462,7 +462,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-42",
+    "id": "course-43",
     "slug": "financial-services-overview-of-central-banks",
     "title": "Financial Services - Overview of Central Banks",
     "url": "https://www.udemy.com/course/financial-services-overview-of-central-banks/?couponCode=13THDEC",
@@ -484,7 +484,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-43",
+    "id": "course-44",
     "slug": "financial-services-government-bonds-notes-treasuries",
     "title": "Financial Services - Government Bonds, Notes & Treasuries",
     "url": "https://www.udemy.com/course/financial-services-government-bonds-notes-treasuries/?couponCode=13THDEC",
@@ -506,7 +506,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-44",
+    "id": "course-45",
     "slug": "financial-services-overview-of-commodities",
     "title": "Financial Services: Overview of Commodities",
     "url": "https://www.udemy.com/course/financial-services-overview-of-commodities/?couponCode=13THDEC",
@@ -528,7 +528,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-45",
+    "id": "course-46",
     "slug": "audit-administration-effective-communication-in-audit",
     "title": "Audit Administration - Effective Communication in Audit",
     "url": "https://www.udemy.com/course/audit-administration-effective-communication-in-audit/?couponCode=13THDEC",
@@ -550,7 +550,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-46",
+    "id": "course-47",
     "slug": "employee-wellbeing-toolkit",
     "title": "Employee Wellbeing Toolkit",
     "url": "https://www.udemy.com/course/employee-wellbeing-toolkit/?couponCode=13THDEC",
@@ -572,7 +572,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-48",
+    "id": "course-49",
     "slug": "holistic-health-happiness-emotional-well-being-course",
     "title": "Holistic Health, Happiness & Emotional Well-Being Course",
     "url": "https://www.udemy.com/course/holistic-approach-to-health-and-wellness-course/?couponCode=H3E26DEC",
@@ -591,28 +591,6 @@
     "quota": 100,
     "remainingSlots": 42,
     "description": "Age Old Wisdom of Ayurveda on 4 Pillars of Wellness-Diet,Exercise,Sleep & Mental Wellness with Guided Meditations",
-    "expiryDate": "18/12/2026 16:19:22"
-  },
-  {
-    "id": "course-49",
-    "slug": "storytelling-masterclass-business-storytelling-for-leaders",
-    "title": "Storytelling Masterclass - Business Storytelling for Leaders",
-    "url": "https://www.udemy.com/course/story_telling/?couponCode=ST26DEC",
-    "image": "https://img-c.udemycdn.com/course/240x135/4001740_1b18_3.jpg",
-    "category": "Business",
-    "coupon": "ST26DEC",
-    "instructor": "Dr. Mathew Thomas",
-    "originalPrice": "$49.99",
-    "discountPrice": "Free",
-    "rating": "4.6",
-    "subscribers": 14415,
-    "reviews": 308,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 72,
-    "quota": 100,
-    "remainingSlots": 28,
-    "description": "Learn the Art and Science of Storytelling to influence, persuade and inspire others with step by step practical sessions",
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
@@ -858,7 +836,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-62",
+    "id": "course-61",
     "slug": "quantum-computing-for-decision-makers-executive-essentials",
     "title": "Quantum Computing for Decision Makers: Executive Essentials",
     "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE03",
@@ -881,6 +859,50 @@
   },
   {
     "id": "course-1",
+    "slug": "professional-diploma-in-virtual-executive-assistant",
+    "title": "Professional Diploma in Virtual Executive Assistant",
+    "url": "https://www.udemy.com/course/virtual-executive-assistant/?couponCode=B5108FACF3C9007229FC",
+    "image": "https://img-c.udemycdn.com/course/240x135/6241137_b43a_2.jpg",
+    "category": "Development",
+    "coupon": "B5108FACF3C9007229FC",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$19.99",
+    "discountPrice": "$19.99",
+    "rating": "3.9",
+    "subscribers": 3960,
+    "reviews": 55,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Master Virtual Executive Assistance: Boost Productivity, Manage Clients and Elevate Your Remote Career",
+    "expiryDate": "20/12/2026 4:02:43"
+  },
+  {
+    "id": "course-2",
+    "slug": "postgraduate-diploma-in-supply-chain-operations-management",
+    "title": "Postgraduate Diploma in Supply Chain & Operations Management",
+    "url": "https://www.udemy.com/course/pgd-in-scom/?couponCode=EDE3B36EEA739C7E25AA",
+    "image": "https://img-c.udemycdn.com/course/240x135/6609829_4ec7_2.jpg",
+    "category": "Business",
+    "coupon": "EDE3B36EEA739C7E25AA",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$19.99",
+    "discountPrice": "$19.99",
+    "rating": "4.5",
+    "subscribers": 3233,
+    "reviews": 59,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Master Global Supply Chain & Operations Management: Inventory, Logistics, Procurement, Lean, Six Sigma & SCM Strategies",
+    "expiryDate": "20/12/2026 4:02:43"
+  },
+  {
+    "id": "course-3",
     "slug": "supercourse-docker-kubernetes-argo-container-platform-2025",
     "title": "Supercourse: Docker,Kubernetes, Argo Container Platform 2025",
     "url": "https://www.udemy.com/course/zero-to-docker/?couponCode=2026DECAA",
@@ -902,7 +924,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-3",
+    "id": "course-5",
     "slug": "supercourse-ultimate-advanced-kubernetes-bootcamp",
     "title": "Supercourse - Ultimate Advanced Kubernetes Bootcamp",
     "url": "https://www.udemy.com/course/kubernetes-certified-administrator/?couponCode=2026DECAA",
@@ -924,7 +946,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-4",
+    "id": "course-6",
     "slug": "ultimate-aws-bootcamp-by-school-of-devops",
     "title": "Ultimate AWS Bootcamp by School of Devops ®",
     "url": "https://www.udemy.com/course/aws-devops-bootcamp/?couponCode=2026DECAA",
@@ -946,7 +968,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-7",
+    "id": "course-9",
     "slug": "ultimate-argo-bootcamp-by-school-of-devops-6-projects",
     "title": "Ultimate Argo Bootcamp by School of Devops® | 6 Projects",
     "url": "https://www.udemy.com/course/ultimate-argo-bootcamp-by-school-of-devops/?couponCode=2026DECAA",
@@ -968,7 +990,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-9",
+    "id": "course-11",
     "slug": "ci-cd-with-jenkins-and-docker",
     "title": "CI/CD with Jenkins and Docker",
     "url": "https://www.udemy.com/course/ultimate-jenkins-bootcamp-by-school-of-devops/?couponCode=2026DECAA",
@@ -990,29 +1012,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-10",
-    "slug": "ai-ml-foundations-for-absolute-beginners-agenticai-mlops",
-    "title": "AI/ML Foundations for Absolute Beginners (AgenticAI + MLOps)",
-    "url": "https://www.udemy.com/course/aiml-foundations-for-absolute-beginners-agenticai-mlops/?couponCode=2026DECAA",
-    "image": "https://img-c.udemycdn.com/course/240x135/6535141_5559_4.jpg",
-    "category": "Development",
-    "coupon": "2026DECAA",
-    "instructor": "Gourav J. Shah, Agentix Academy | School of Devops",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.5",
-    "subscribers": 22393,
-    "reviews": 581,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Build a Solid Conceptual Foundation on  Machine Learning, Large Language Models (LLMs) and Agentic AI along with MLOps",
-    "expiryDate": "19/12/2026 23:48:29"
-  },
-  {
-    "id": "course-11",
+    "id": "course-12",
     "slug": "ai-driven-infrastructure-as-code-iac-and-cloud-automation",
     "title": "AI-Driven Infrastructure as Code (IaC) and Cloud Automation",
     "url": "https://www.udemy.com/course/ai-driven-infrastructure-as-code-iac-and-cloud-automation/?couponCode=2026DECAA",
@@ -1034,7 +1034,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-12",
+    "id": "course-13",
     "slug": "new-ultimate-docker-bootcamp-for-ml-genai-and-agentic-ai",
     "title": "[New] Ultimate Docker Bootcamp for ML, GenAI and Agentic AI",
     "url": "https://www.udemy.com/course/mastering-aiml-with-docker/?couponCode=2026DECAA",
@@ -1056,7 +1056,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-13",
+    "id": "course-14",
     "slug": "ultimate-eks-bootcamp-by-school-of-devops",
     "title": "Ultimate EKS Bootcamp by School of Devops",
     "url": "https://www.udemy.com/course/ultimate-eks-bootcamp-school-of-devops/?couponCode=2026DECAA",
@@ -1078,7 +1078,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-15",
+    "id": "course-16",
     "slug": "ultimate-devops-to-mlops-bootcamp-build-ml-ci-cd-pipelines",
     "title": "Ultimate DevOps to MLOps Bootcamp - Build ML CI/CD Pipelines",
     "url": "https://www.udemy.com/course/devops-to-mlops-bootcamp/?couponCode=2026DECAA",
@@ -1100,7 +1100,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-16",
+    "id": "course-17",
     "slug": "agentic-ai-playbook-complete-guide-for-tech-leaders",
     "title": "Agentic AI Playbook: Complete Guide for Tech Leaders",
     "url": "https://www.udemy.com/course/agentic-ai-playbook-for-tech-leaders/?couponCode=2026DECAA",
@@ -1122,7 +1122,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-21",
+    "id": "course-22",
     "slug": "mastering-servicenow-admin-development-from-beginner-to-pro",
     "title": "Mastering ServiceNow Admin&Development From Beginner to Pro",
     "url": "https://www.udemy.com/course/total-servicenow-developer-and-admin-course-with-javascript/?couponCode=DECFREE3",
@@ -1144,7 +1144,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-22",
+    "id": "course-23",
     "slug": "javascript-for-freshers",
     "title": "Javascript for freshers!!",
     "url": "https://www.udemy.com/course/javascript-like-never-before/?couponCode=DECFREE3",
@@ -1166,7 +1166,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-26",
+    "id": "course-27",
     "slug": "google-ads-mastery-from-beginner-to-advanced-2026",
     "title": "Google Ads Mastery: From Beginner to Advanced 2026",
     "url": "https://www.udemy.com/course/google-ads-mastery-from-beginner-to-advanced-d/?couponCode=DECFREE3",
@@ -1188,7 +1188,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-27",
+    "id": "course-28",
     "slug": "mastering-seo-from-beginner-to-pro-in-digital-marketing",
     "title": "Mastering SEO: From Beginner to Pro in Digital Marketing",
     "url": "https://www.udemy.com/course/mastering-seo-from-beginner-to-pro-in-digital-marketing/?couponCode=DECFREE3",
@@ -1210,7 +1210,7 @@
     "expiryDate": "19/12/2026 23:48:29"
   },
   {
-    "id": "course-29",
+    "id": "course-30",
     "slug": "ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo",
     "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
     "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=Decfree19",
@@ -1232,7 +1232,7 @@
     "expiryDate": "19/12/2026 11:38:30"
   },
   {
-    "id": "course-30",
+    "id": "course-31",
     "slug": "forward-deployed-engineer-fde-crash-course-2027-28",
     "title": "Forward Deployed Engineer (FDE) Crash course 2027-28",
     "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=C59810997DCC16CFA760",
@@ -1254,7 +1254,7 @@
     "expiryDate": "19/12/2026 11:38:30"
   },
   {
-    "id": "course-31",
+    "id": "course-32",
     "slug": "become-master-in-uipath-world",
     "title": "Become Master in UiPath World",
     "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=Decfree19",
@@ -1276,7 +1276,7 @@
     "expiryDate": "19/12/2026 11:38:30"
   },
   {
-    "id": "course-32",
+    "id": "course-33",
     "slug": "bootcamp-az-900-microsoft-azure-fundamentals-course",
     "title": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course",
     "url": "https://www.udemy.com/course/bootcamp-az-900-microsoft-azure-fundamentals/?couponCode=C11E7F7101195CF49E67",
@@ -1298,7 +1298,7 @@
     "expiryDate": "19/12/2026 4:45:27"
   },
   {
-    "id": "course-33",
+    "id": "course-34",
     "slug": "write-article-content-for-seo-and-affiliate-marketing-course",
     "title": "Write Article Content for SEO and Affiliate Marketing Course",
     "url": "https://www.udemy.com/course/write-article-content-for-seo-and-affiliate-marketing-course/?couponCode=8EEA5AA8E436B9971E33",
@@ -1320,7 +1320,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-47",
+    "id": "course-48",
     "slug": "premiere-pro-masterclass-beginner-to-advanced-video-editing",
     "title": "Premiere Pro Masterclass: Beginner to Advanced Video Editing",
     "url": "https://www.udemy.com/course/premiere-pro-masterclass-beginner-to-advanced-video-editing/?couponCode=2896FABF43344DE34A51",
@@ -1339,28 +1339,6 @@
     "quota": 100,
     "remainingSlots": 0,
     "description": "Learn Professional Video Editing, Color Correction, Effects & Transitions Using Adobe Premiere Pro From Start To Finish.",
-    "expiryDate": "18/12/2026 16:19:22"
-  },
-  {
-    "id": "course-61",
-    "slug": "advanced-capcut-tutorial-for-social-media-video-editing",
-    "title": "Advanced Capcut Tutorial for Social Media Video Editing",
-    "url": "https://www.udemy.com/course/advanced-capcut-tutorial-for-social-media-video-editing/?couponCode=0BD55A20B3A581AB8803",
-    "image": "https://img-c.udemycdn.com/course/240x135/6258769_6151_2.jpg",
-    "category": "Design",
-    "coupon": "0BD55A20B3A581AB8803",
-    "instructor": "James Joab Soren, Hudson Dynamic Lab",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "3.5",
-    "subscribers": 11523,
-    "reviews": 60,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master Advanced Video Editing Techniques for Social Media and Make Eye Catching Videos, Shorts, Reels",
     "expiryDate": "18/12/2026 16:19:22"
   }
 ]
