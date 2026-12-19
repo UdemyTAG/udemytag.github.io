@@ -54558,5 +54558,309 @@
     "isFree": false,
     "instructors": "Learning Technologies [120000+ Students worldwide]",
     "campaign": null
+  },
+  "zero-to-docker_2026DECAA": {
+    "subscribers": 29043,
+    "reviews": 663,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "ultimate-ansible-bootcamp_2026DECAA": {
+    "subscribers": 22248,
+    "reviews": 713,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-19T15:26:00Z"
+    }
+  },
+  "kubernetes-certified-administrator_2026DECAA": {
+    "subscribers": 29184,
+    "reviews": 1239,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "aws-devops-bootcamp_2026DECAA": {
+    "subscribers": 22441,
+    "reviews": 152,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": null
+  },
+  "ultimate-devops-bootcamp-by-school-of-devops_2026DECAA": {
+    "subscribers": 24516,
+    "reviews": 406,
+    "rating": "4.3",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-19T15:26:00Z"
+    }
+  },
+  "ultimate-terraform-bootcamp_2026DECAA": {
+    "subscribers": 13483,
+    "reviews": 62,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-19T15:26:00Z"
+    }
+  },
+  "ultimate-argo-bootcamp-by-school-of-devops_2026DECAA": {
+    "subscribers": 13966,
+    "reviews": 74,
+    "rating": "4.2",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": null
+  },
+  "ultimate-istio-bootcamp_2026DECAA": {
+    "subscribers": 10811,
+    "reviews": 141,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-19T15:26:00Z"
+    }
+  },
+  "ultimate-jenkins-bootcamp-by-school-of-devops_2026DECAA": {
+    "subscribers": 19121,
+    "reviews": 138,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": null
+  },
+  "aiml-foundations-for-absolute-beginners-agenticai-mlops_2026DECAA": {
+    "subscribers": 22393,
+    "reviews": 581,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "ai-driven-infrastructure-as-code-iac-and-cloud-automation_2026DECAA": {
+    "subscribers": 12146,
+    "reviews": 191,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "mastering-aiml-with-docker_2026DECAA": {
+    "subscribers": 19790,
+    "reviews": 403,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "ultimate-eks-bootcamp-school-of-devops_2026DECAA": {
+    "subscribers": 8294,
+    "reviews": 23,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "ultimate_devsecops_bootcamp_2026DECAA": {
+    "subscribers": 15656,
+    "reviews": 24,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-19T15:26:00Z"
+    }
+  },
+  "devops-to-mlops-bootcamp_2026DECAA": {
+    "subscribers": 28040,
+    "reviews": 588,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gourav J. Shah, Agentix Academy | School of Devops",
+    "campaign": null
+  },
+  "agentic-ai-playbook-for-tech-leaders_2026DECAA": {
+    "subscribers": 13134,
+    "reviews": 132,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Agentix Academy | School of Devops, Gourav J. Shah",
+    "campaign": null
+  },
+  "servicenow-javascript-by-uday-gadiparthii_DECFREE3": {
+    "subscribers": 20137,
+    "reviews": 306,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "html-like-never-before_DECFREE3": {
+    "subscribers": 19560,
+    "reviews": 271,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "servicenow-mock-interviews-interview-questions_DECFREE3": {
+    "subscribers": 17790,
+    "reviews": 283,
+    "rating": "4.8",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "servicenow-integrations-explained-in-detail_DECFREE3": {
+    "subscribers": 21233,
+    "reviews": 792,
+    "rating": "4.7",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "total-servicenow-developer-and-admin-course-with-javascript_DECFREE3": {
+    "subscribers": 39257,
+    "reviews": 3040,
+    "rating": "4.5",
+    "price": "$79.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "javascript-like-never-before_DECFREE3": {
+    "subscribers": 17199,
+    "reviews": 110,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "servicenow-catalog-item-and-record-producer-workflow-flows_DECFREE3": {
+    "subscribers": 18506,
+    "reviews": 367,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "servicenow-scripting-mastery-advanced-development_DECFREE3": {
+    "subscribers": 22367,
+    "reviews": 208,
+    "rating": "4.4",
+    "price": "$74.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "mastering-servicenow-administration-from-basics-to-expert_DECFREE3": {
+    "subscribers": 23567,
+    "reviews": 809,
+    "rating": "4.5",
+    "price": "$79.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-02T05:27:00Z"
+    }
+  },
+  "google-ads-mastery-from-beginner-to-advanced-d_DECFREE3": {
+    "subscribers": 10613,
+    "reviews": 44,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "mastering-seo-from-beginner-to-pro-in-digital-marketing_DECFREE3": {
+    "subscribers": 12659,
+    "reviews": 87,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Uday Academy",
+    "campaign": null
+  },
+  "mastering-servicenow-human-resources-service-delivery-hrsd_DECFREE3": {
+    "subscribers": 12040,
+    "reviews": 413,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Uday Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-02T05:27:00Z"
+    }
   }
 }
