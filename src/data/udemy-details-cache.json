@@ -54514,5 +54514,31 @@
       "rem": 8,
       "end": "2027-01-18T16:58:00Z"
     }
+  },
+  "oddjobsdiploma_EA4C6D275205826EC7D4": {
+    "subscribers": 3013,
+    "reviews": 83,
+    "rating": "5.0",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-19T08:00:00Z"
+    }
+  },
+  "strategic-scm_60D22ECBB325A0161C4F": {
+    "subscribers": 3913,
+    "reviews": 43,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-18T18:25:00Z"
+    }
   }
 }

@@ -1,6 +1,28 @@
 [
   {
-    "id": "course-1",
+    "id": "course-3",
+    "slug": "professional-diploma-in-strategic-supply-chain-management",
+    "title": "Professional Diploma in Strategic Supply Chain Management",
+    "url": "https://www.udemy.com/course/strategic-scm/?couponCode=60D22ECBB325A0161C4F",
+    "image": "https://img-c.udemycdn.com/course/240x135/6482983_b140_2.jpg",
+    "category": "Business",
+    "coupon": "60D22ECBB325A0161C4F",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.2",
+    "subscribers": 3913,
+    "reviews": 43,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 53,
+    "quota": 100,
+    "remainingSlots": 47,
+    "description": "Master Strategic Supply Chain Management: Optimize Logistics, Procurement and Risk for Business Growth",
+    "expiryDate": "19/12/2026 4:45:27"
+  },
+  {
+    "id": "course-4",
     "slug": "microsoft-powerpoint-school-to-corporate-basic-to-advance",
     "title": "Microsoft PowerPoint School to Corporate : Basic to Advance",
     "url": "https://www.udemy.com/course/microsoft-powerpoint-from-beginner-to-advanced-with-project/?couponCode=80C61DFCE5B50ABA6D16",
@@ -22,7 +44,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-6",
+    "id": "course-8",
     "slug": "k7-total-security-complete-course-best-antivirus",
     "title": "K7 Total Security Complete Course : Best Antivirus",
     "url": "https://www.udemy.com/course/k7-total-security-complete-course-best-antivirus/?couponCode=77AB471BBAA5ADE06CB0",
@@ -44,7 +66,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-7",
+    "id": "course-9",
     "slug": "sqlite-ultimate-course-2025-from-zero-to-sql-expert",
     "title": "SQLite Ultimate Course 2025 : From Zero to SQL Expert",
     "url": "https://www.udemy.com/course/complete-sqlite-crash-course-from-zero-to-hero/?couponCode=86E3BB84F1E061A15096",
@@ -66,7 +88,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-10",
+    "id": "course-12",
     "slug": "html-5-with-quizzes-and-python-3-complete-course-2023",
     "title": "HTML 5 With Quizzes And Python 3 Complete Course 2023",
     "url": "https://www.udemy.com/course/html-5-with-quizzes-and-python-3-complete-course-2023/?couponCode=2CEEA201DC54A49F767F",
@@ -88,7 +110,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-12",
+    "id": "course-14",
     "slug": "smart-goals-parenting",
     "title": "SMART Goals Parenting",
     "url": "https://www.udemy.com/course/smart-goals-parenting/?couponCode=13THDEC",
@@ -110,7 +132,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-13",
+    "id": "course-15",
     "slug": "empathy-and-emotional-intelligence-for-project-managers",
     "title": "Empathy and Emotional Intelligence for Project Managers",
     "url": "https://www.udemy.com/course/empathy-and-emotional-intelligence-for-project-managers/?couponCode=13THDEC",
@@ -132,7 +154,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-14",
+    "id": "course-16",
     "slug": "leadership-for-successful-project-management-and-delivery",
     "title": "Leadership for Successful Project Management and Delivery",
     "url": "https://www.udemy.com/course/leadership-for-successful-project-management-and-delivery/?couponCode=13THDEC",
@@ -154,7 +176,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-15",
+    "id": "course-17",
     "slug": "introduction-to-financial-controls",
     "title": "Introduction to Financial Controls",
     "url": "https://www.udemy.com/course/introduction-to-financial-controls/?couponCode=13THDEC",
@@ -176,7 +198,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-16",
+    "id": "course-18",
     "slug": "organizational-influences-project-management-lifecycle",
     "title": "Organizational Influences & Project Management Lifecycle",
     "url": "https://www.udemy.com/course/organizational-influences-project-management-lifecycle-qi/?couponCode=13THDEC",
@@ -198,7 +220,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-17",
+    "id": "course-19",
     "slug": "financial-services-introduction-to-etfs",
     "title": "Financial Services: Introduction to ETFs",
     "url": "https://www.udemy.com/course/financial-services-introduction-to-etfs/?couponCode=13THDEC",
@@ -220,7 +242,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-18",
+    "id": "course-20",
     "slug": "financial-services-overview-of-central-banks",
     "title": "Financial Services - Overview of Central Banks",
     "url": "https://www.udemy.com/course/financial-services-overview-of-central-banks/?couponCode=13THDEC",
@@ -242,7 +264,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-19",
+    "id": "course-21",
     "slug": "financial-services-government-bonds-notes-treasuries",
     "title": "Financial Services - Government Bonds, Notes & Treasuries",
     "url": "https://www.udemy.com/course/financial-services-government-bonds-notes-treasuries/?couponCode=13THDEC",
@@ -264,7 +286,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-20",
+    "id": "course-22",
     "slug": "financial-services-overview-of-commodities",
     "title": "Financial Services: Overview of Commodities",
     "url": "https://www.udemy.com/course/financial-services-overview-of-commodities/?couponCode=13THDEC",
@@ -286,7 +308,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-21",
+    "id": "course-23",
     "slug": "audit-administration-effective-communication-in-audit",
     "title": "Audit Administration - Effective Communication in Audit",
     "url": "https://www.udemy.com/course/audit-administration-effective-communication-in-audit/?couponCode=13THDEC",
@@ -308,7 +330,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-22",
+    "id": "course-24",
     "slug": "employee-wellbeing-toolkit",
     "title": "Employee Wellbeing Toolkit",
     "url": "https://www.udemy.com/course/employee-wellbeing-toolkit/?couponCode=13THDEC",
@@ -330,7 +352,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-23",
+    "id": "course-25",
     "slug": "ms-powerpoint-course-present-with-confidence-creativity",
     "title": "MS PowerPoint Course: Present with Confidence & Creativity",
     "url": "https://www.udemy.com/course/ms-powerpoint-course-present-with-confidence-creativity/?couponCode=D7C5FACFC395ADD92B2F",
@@ -352,7 +374,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-27",
+    "id": "course-29",
     "slug": "holistic-health-happiness-emotional-well-being-course",
     "title": "Holistic Health, Happiness & Emotional Well-Being Course",
     "url": "https://www.udemy.com/course/holistic-approach-to-health-and-wellness-course/?couponCode=H3E26DEC",
@@ -374,7 +396,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-28",
+    "id": "course-30",
     "slug": "storytelling-masterclass-business-storytelling-for-leaders",
     "title": "Storytelling Masterclass - Business Storytelling for Leaders",
     "url": "https://www.udemy.com/course/story_telling/?couponCode=ST26DEC",
@@ -396,7 +418,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-30",
+    "id": "course-32",
     "slug": "learn-graphic-design-using-ai-canva-gemini-and-grok-imagine",
     "title": "Learn Graphic Design Using AI Canva Gemini and Grok Imagine",
     "url": "https://www.udemy.com/course/learn-graphic-design-using-ai-canva-gemini-and-grok-imagine/?couponCode=69E0EF55FF2F388526AF",
@@ -418,7 +440,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-31",
+    "id": "course-33",
     "slug": "build-complete-2023-php-mysql-food-ordering-ecommerce-store",
     "title": "Build Complete 2023 PHP MySQL Food Ordering Ecommerce Store",
     "url": "https://www.udemy.com/course/build-complete-2023-php-mysql-food-ordering-ecommerce-store/?couponCode=PHPFOODSTORE70",
@@ -440,7 +462,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-32",
+    "id": "course-34",
     "slug": "professional-ms-office-with-ai-chatgpt-gemini-copilot",
     "title": "Professional MS Office With AI - ChatGpt, Gemini Copilot",
     "url": "https://www.udemy.com/course/professional-ms-office-with-ai-chatgpt-gemini-copilot/?couponCode=4F803D45D16302263A58",
@@ -462,7 +484,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-33",
+    "id": "course-35",
     "slug": "ms-office-with-canva-word-excel-powerpoint-canva-all-in-one",
     "title": "MS Office With Canva Word Excel PowerPoint Canva All  in One",
     "url": "https://www.udemy.com/course/ms-office-with-canva-word-excel-powerpoint-canva-all-in-one/?couponCode=F3D1A471C2172B4C7D11",
@@ -484,7 +506,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-34",
+    "id": "course-36",
     "slug": "entrepreneurship-build-launch-and-scale-a-business",
     "title": "Entrepreneurship: Build, Launch and Scale a Business",
     "url": "https://www.udemy.com/course/hr-for-ceo/?couponCode=PAPAHR_DEC_361377",
@@ -506,7 +528,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-35",
+    "id": "course-37",
     "slug": "startup-operations-fix-chaos-before-you-scale-480-tools",
     "title": "Startup Operations: Fix Chaos Before You Scale, 480+ Tools",
     "url": "https://www.udemy.com/course/chatgpt-for-recruiters/?couponCode=PAPAHR_DEC_455991",
@@ -528,7 +550,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-36",
+    "id": "course-38",
     "slug": "organizational-transformation-make-it-stick-380-tools",
     "title": "Organizational Transformation: Make It Stick, 380+ Tools",
     "url": "https://www.udemy.com/course/organizational-development-ru/?couponCode=PAPAHR_DEC_511864",
@@ -550,7 +572,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-38",
+    "id": "course-40",
     "slug": "performance-review-playbook-evaluation-forms-270-tools",
     "title": "Performance Review Playbook: Evaluation Forms, 270+ Tools",
     "url": "https://www.udemy.com/course/performance-review-playbook-evaluation-forms-en/?couponCode=PAPAHR_DEC_825957",
@@ -572,7 +594,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-39",
+    "id": "course-41",
     "slug": "employee-engagement-gallup-q12-boost-team-performance-en",
     "title": "Employee Engagement Gallup Q12: Boost Team Performance [EN]",
     "url": "https://www.udemy.com/course/employee-engagement-gallup-q12-boost-team-performance/?couponCode=PAPAHR_DEC_120901",
@@ -594,7 +616,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-41",
+    "id": "course-43",
     "slug": "organizational-development-od-change-management-400-tools",
     "title": "Organizational Development: OD, Change Management, 400 Tools",
     "url": "https://www.udemy.com/course/organizational-development-transform-teams-and-strategy-od/?couponCode=PAPAHR_DEC_785593",
@@ -616,7 +638,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-42",
+    "id": "course-44",
     "slug": "executive-presence-stop-going-quiet-in-the-room-320-tools",
     "title": "Executive Presence: Stop Going Quiet in the Room, 320+ Tools",
     "url": "https://www.udemy.com/course/interview-skills-for-managers/?couponCode=PAPAHR_DEC_967805",
@@ -638,7 +660,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-43",
+    "id": "course-45",
     "slug": "internal-audit-risk-controls-and-the-audit-process-en",
     "title": "Internal Audit: Risk, Controls and the Audit Process [EN]",
     "url": "https://www.udemy.com/course/ai-performance-management/?couponCode=PAPAHR_DEC_305167",
@@ -660,7 +682,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-44",
+    "id": "course-46",
     "slug": "inclusive-leadership-lead-diverse-and-global-teams",
     "title": "Inclusive Leadership: Lead Diverse and Global Teams",
     "url": "https://www.udemy.com/course/diversity-and-inclusion-for-hr/?couponCode=PAPAHR_DEC_739858",
@@ -682,7 +704,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-45",
+    "id": "course-47",
     "slug": "future-of-work-ai-automation-and-the-human-advantage",
     "title": "Future of Work: AI, Automation and the Human Advantage",
     "url": "https://www.udemy.com/course/robots-and-hr/?couponCode=PAPAHR_DEC_944145",
@@ -704,7 +726,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-46",
+    "id": "course-48",
     "slug": "senior-hr-generalist-one-step-closer-to-hr-director-en",
     "title": "Senior HR Generalist: one step closer to HR Director [EN]",
     "url": "https://www.udemy.com/course/senior-hr-generalist-advanced-skills-and-practice/?couponCode=PAPAHR_DEC_809757",
@@ -726,7 +748,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-47",
+    "id": "course-49",
     "slug": "performance-appraisal-employee-evaluation-360-320-tools",
     "title": "Performance Appraisal: Employee Evaluation, 360, 320+ Tools",
     "url": "https://www.udemy.com/course/big-employee-evaluation-course-all-types-of-appraisal/?couponCode=PAPAHR_DEC_267109",
@@ -748,7 +770,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-48",
+    "id": "course-50",
     "slug": "instructional-design-training-that-changes-work-330-tools",
     "title": "Instructional Design: Training That Changes Work, 330+ Tools",
     "url": "https://www.udemy.com/course/how-to-create/?couponCode=PAPAHR_DEC_993547",
@@ -770,7 +792,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-50",
+    "id": "course-52",
     "slug": "ai-implementation-for-managers-pilot-first-100-tools",
     "title": "AI Implementation for Managers: Pilot First, 100+ Tools",
     "url": "https://www.udemy.com/course/people-management-for-hr-leading-developing-employees/?couponCode=PAPAHR_DEC_544319",
@@ -792,7 +814,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-51",
+    "id": "course-53",
     "slug": "fiverr-success-secrets-blueprint-from-beginner-to-top-seller",
     "title": "Fiverr Success Secrets Blueprint From Beginner to Top Seller",
     "url": "https://www.udemy.com/course/fiverr-success-secrets-blueprint-from-beginner-to-top-seller/?couponCode=4321094F8024703EABC8",
@@ -814,7 +836,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-52",
+    "id": "course-54",
     "slug": "crisis-communication-speak-first-protect-trust-310-tools",
     "title": "Crisis Communication: Speak First, Protect Trust, 310+ Tools",
     "url": "https://www.udemy.com/course/modern-recruiter-ru/?couponCode=PAPAHR_DEC_158209",
@@ -836,7 +858,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-54",
+    "id": "course-56",
     "slug": "small-business-finance-budget-pay-and-profitability",
     "title": "Small Business Finance: Budget, Pay and Profitability",
     "url": "https://www.udemy.com/course/senior-recruiter-ua/?couponCode=PAPAHR_DEC_942938",
@@ -858,7 +880,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-55",
+    "id": "course-57",
     "slug": "agile-project-management-certification-prep-agile-scrum-jira",
     "title": "Agile Project Management Certification Prep+Agile Scrum+Jira",
     "url": "https://www.udemy.com/course/agile-project-management-certification/?couponCode=181226_FREE",
@@ -880,7 +902,7 @@
     "expiryDate": "18/12/2026 7:19:21"
   },
   {
-    "id": "course-56",
+    "id": "course-58",
     "slug": "quantum-computing-for-decision-makers-executive-essentials",
     "title": "Quantum Computing for Decision Makers: Executive Essentials",
     "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE03",
@@ -902,7 +924,7 @@
     "expiryDate": "18/12/2026 7:19:21"
   },
   {
-    "id": "course-57",
+    "id": "course-59",
     "slug": "nca-aiio-soai-certified-associate-ai-infrastructure-ops",
     "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
     "url": "https://www.udemy.com/course/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations/?couponCode=DECFREE01",
@@ -924,7 +946,7 @@
     "expiryDate": "18/12/2026 7:19:21"
   },
   {
-    "id": "course-58",
+    "id": "course-60",
     "slug": "certified-infra-ai-expert-end-to-end-gpu-accelerated-ai",
     "title": "Certified Infra AI Expert: End-to-End GPU-Accelerated AI",
     "url": "https://www.udemy.com/course/certified-nvidia-ai-expert/?couponCode=DECFREE01",
@@ -946,7 +968,51 @@
     "expiryDate": "18/12/2026 7:19:21"
   },
   {
+    "id": "course-1",
+    "slug": "professional-diploma-in-odd-jobs-skills-for-every-situation",
+    "title": "Professional Diploma in Odd Jobs: Skills for Every Situation",
+    "url": "https://www.udemy.com/course/oddjobsdiploma/?couponCode=EA4C6D275205826EC7D4",
+    "image": "https://img-c.udemycdn.com/course/240x135/6160617_f212_4.jpg",
+    "category": "Development",
+    "coupon": "EA4C6D275205826EC7D4",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$34.99",
+    "discountPrice": "$34.99",
+    "rating": "5.0",
+    "subscribers": 3013,
+    "reviews": 83,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Master Essential Skills for Everyday Odd Jobs—From Basic Household Tasks to Advanced Service Industry Roles.",
+    "expiryDate": "19/12/2026 4:45:27"
+  },
+  {
     "id": "course-2",
+    "slug": "bootcamp-az-900-microsoft-azure-fundamentals-course",
+    "title": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course",
+    "url": "https://www.udemy.com/course/bootcamp-az-900-microsoft-azure-fundamentals/?couponCode=C11E7F7101195CF49E67",
+    "image": "https://img-c.udemycdn.com/course/240x135/7126561_0c10_10.jpg",
+    "category": "IT & Software",
+    "coupon": "C11E7F7101195CF49E67",
+    "instructor": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "originalPrice": "Free",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 9218,
+    "reviews": 194,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course | AZ-900, Microsoft Azure Fundamentals AZ900, Azure AZ900, AZ-900",
+    "expiryDate": "19/12/2026 4:45:27"
+  },
+  {
+    "id": "course-5",
     "slug": "html-and-css-for-beginners-from-basic-to-advance",
     "title": "HTML and CSS for Beginners From Basic to Advance",
     "url": "https://www.udemy.com/course/html-and-css-for-beginners-from-basic-to-advance/?couponCode=967802B8BA5202DA6EAB",
@@ -968,29 +1034,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-3",
-    "slug": "complete-power-bi-course-for-beginners-to-intermediate",
-    "title": "Complete Power BI Course For Beginners To Intermediate",
-    "url": "https://www.udemy.com/course/complete-power-bi-course-for-beginners-to-intermediate/?couponCode=2308F3B2F2C7443A5081",
-    "image": "https://img-c.udemycdn.com/course/240x135/5776788_4ddb.jpg",
-    "category": "Development",
-    "coupon": "2308F3B2F2C7443A5081",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.0",
-    "subscribers": 11725,
-    "reviews": 202,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn Complete Power BI Course For Beginners To Intermediate : From Zero To Hero",
-    "expiryDate": "19/12/2026 0:33:41"
-  },
-  {
-    "id": "course-4",
+    "id": "course-6",
     "slug": "write-article-content-for-seo-and-affiliate-marketing-course",
     "title": "Write Article Content for SEO and Affiliate Marketing Course",
     "url": "https://www.udemy.com/course/write-article-content-for-seo-and-affiliate-marketing-course/?couponCode=8EEA5AA8E436B9971E33",
@@ -1012,7 +1056,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-5",
+    "id": "course-7",
     "slug": "complete-5-machine-learning-projects-from-scratch",
     "title": "Complete 5+ Machine Learning Projects From Scratch",
     "url": "https://www.udemy.com/course/real-world-5-deep-learning-projects-complete-course/?couponCode=7D486E73F74902260A0A",
@@ -1034,7 +1078,7 @@
     "expiryDate": "19/12/2026 0:33:41"
   },
   {
-    "id": "course-8",
+    "id": "course-10",
     "slug": "ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo",
     "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
     "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=Decfree18",
@@ -1056,7 +1100,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-9",
+    "id": "course-11",
     "slug": "become-master-in-uipath-world",
     "title": "Become Master in UiPath World",
     "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=Decfree18",
@@ -1078,7 +1122,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-11",
+    "id": "course-13",
     "slug": "forward-deployed-engineer-fde-crash-course-2027-28",
     "title": "Forward Deployed Engineer (FDE) Crash course 2027-28",
     "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=NOVFREE03",
@@ -1100,7 +1144,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-24",
+    "id": "course-26",
     "slug": "premiere-pro-masterclass-beginner-to-advanced-video-editing",
     "title": "Premiere Pro Masterclass: Beginner to Advanced Video Editing",
     "url": "https://www.udemy.com/course/premiere-pro-masterclass-beginner-to-advanced-video-editing/?couponCode=2896FABF43344DE34A51",
@@ -1122,7 +1166,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-25",
+    "id": "course-27",
     "slug": "gemini-masterclass-boost-creativity-innovate-with-ai",
     "title": "Gemini Masterclass: Boost Creativity & Innovate with AI",
     "url": "https://www.udemy.com/course/gemini-masterclass-boost-creativity-innovate-with-ai/?couponCode=1E81054A1E8080FF9991",
@@ -1144,7 +1188,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-26",
+    "id": "course-28",
     "slug": "master-course-on-critical-thinking-skills-decision-making",
     "title": "Master Course on Critical Thinking Skills & Decision Making",
     "url": "https://www.udemy.com/course/critical-thinking-skills-and-decision-making/?couponCode=CT26DEC",
@@ -1166,7 +1210,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-29",
+    "id": "course-31",
     "slug": "master-class-creative-problem-solving-decision-making",
     "title": "Master Class - Creative Problem Solving & Decision Making",
     "url": "https://www.udemy.com/course/creativity-problem-solving-decision-making-course/?couponCode=PSDM26DEC",
@@ -1188,7 +1232,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-37",
+    "id": "course-39",
     "slug": "finance-for-non-financial-managers-budget-p-l-240-tools",
     "title": "Finance for Non-Financial Managers: Budget, P&L, 240+ Tools",
     "url": "https://www.udemy.com/course/cfo-new-ua/?couponCode=PAPAHR_DEC_085000",
@@ -1210,7 +1254,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-40",
+    "id": "course-42",
     "slug": "office-facility-manager-course-space-budget-190-tools",
     "title": "Office & Facility Manager Course: Space, Budget, 190+ Tools",
     "url": "https://www.udemy.com/course/office-facility-manager-course-space-budget-190-tools/?couponCode=PAPAHR_DEC_377995",
@@ -1232,7 +1276,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-49",
+    "id": "course-51",
     "slug": "advanced-capcut-tutorial-for-social-media-video-editing",
     "title": "Advanced Capcut Tutorial for Social Media Video Editing",
     "url": "https://www.udemy.com/course/advanced-capcut-tutorial-for-social-media-video-editing/?couponCode=0BD55A20B3A581AB8803",
@@ -1254,7 +1298,7 @@
     "expiryDate": "18/12/2026 16:19:22"
   },
   {
-    "id": "course-53",
+    "id": "course-55",
     "slug": "value-based-selling-b2b-sales-discovery-roi-negotiation",
     "title": "Value Based Selling: B2B Sales Discovery, ROI & Negotiation",
     "url": "https://www.udemy.com/course/value-based-selling-b2b-sales-discovery-roi-negotiation/?couponCode=PAPAHR_DEC_780479",
