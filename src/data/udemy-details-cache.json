@@ -54540,5 +54540,23 @@
       "rem": 47,
       "end": "2027-01-18T18:25:00Z"
     }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree19": {
+    "subscribers": 6649,
+    "reviews": 84,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree19": {
+    "subscribers": 3773,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
   }
 }
