@@ -54880,5 +54880,32 @@
     "isFree": false,
     "instructors": "Md. Aliful Islam",
     "campaign": null
+  },
+  "the-virtual-assistant-handbook-module-2_E4FBD78424033DAB87CA": {
+    "subscribers": 5885,
+    "reviews": 100,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Ejiro Igho",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree20": {
+    "subscribers": 3784,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree20": {
+    "subscribers": 6692,
+    "reviews": 84,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
   }
 }
