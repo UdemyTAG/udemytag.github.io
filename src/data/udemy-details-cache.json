@@ -54907,5 +54907,382 @@
     "isFree": false,
     "instructors": "Learning Technologies [120000+ Students worldwide]",
     "campaign": null
+  },
+  "keyword-research-masterclass-2026-find-profitable-keywords_3AE6AC313D72AEC3EE2E": {
+    "subscribers": 1098,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "microsoft-office-and-google-workspace-masterclass_16470F0E1CF8269896A5": {
+    "subscribers": 10817,
+    "reviews": 113,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-20T06:39:00Z"
+    }
+  },
+  "capcut-video-editing-bootcamp-for-social-media-and-creators_B6F53C31BC9F25F2287A": {
+    "subscribers": 11868,
+    "reviews": 86,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": null
+  },
+  "ms-office-with-ai-word-excel-powerpoint-chatgpt-gemini_B91B5F207D6647CAAFEC": {
+    "subscribers": 11424,
+    "reviews": 100,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": null
+  },
+  "capcut-with-canva-graphic-design-video-editing-masterclass_C1327BDC4282365427D2": {
+    "subscribers": 13034,
+    "reviews": 86,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-20T06:43:00Z"
+    }
+  },
+  "professional-powerpoint-ai-course-from-basic-to-advanced_7B5686259F17299B31B1": {
+    "subscribers": 6880,
+    "reviews": 70,
+    "rating": "3.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-20T07:09:00Z"
+    }
+  },
+  "essential-lightroom-course-for-beginner-to-advanced_1F3ED88D263085F86A42": {
+    "subscribers": 36402,
+    "reviews": 167,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": null
+  },
+  "data-analytics-ui-ux-machine-learning-complete-course_3CD1FEDAE2D51C2EEF8B": {
+    "subscribers": 13804,
+    "reviews": 53,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "ultimate-job-seeker-course-resume-cover-letter-interview_C9BC6D82A6C573FB03B7": {
+    "subscribers": 28970,
+    "reviews": 177,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": null
+  },
+  "capcut-mastery-from-beginner-to-pro_E1050FE9E656195661F5": {
+    "subscribers": 30575,
+    "reviews": 182,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": null
+  },
+  "complete-sql-crash-course-from-zero-to-hero_B2D6FA74595AA35D6C05": {
+    "subscribers": 10235,
+    "reviews": 141,
+    "rating": "4.4",
+    "price": "$22.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "complete-microsoft-office-masterclass-word-excel-powerpoint_B18EAD281B1018685850": {
+    "subscribers": 9227,
+    "reviews": 143,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": null
+  },
+  "data-structures-and-algorithms-in-practice-learn-by-coding_4259CCAE30DAF58B5938": {
+    "subscribers": 4473,
+    "reviews": 14,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "excel-data-analysis-from-beginner-to-advanced-techniques_25469AC35B0CE8597A6B": {
+    "subscribers": 1432,
+    "reviews": 14,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "the-complete-html-course-2023_HTMLCOURSE65": {
+    "subscribers": 28392,
+    "reviews": 509,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-20T08:00:00Z"
+    }
+  },
+  "master-microsoft-word-for-business-and-career-success_8191F0CC470C3E84A988": {
+    "subscribers": 1507,
+    "reviews": 7,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "write-article-content-for-seo-and-affiliate-marketing-course_33EF9FBD79FEA362ECB0": {
+    "subscribers": 28624,
+    "reviews": 220,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-20T07:34:00Z"
+    }
+  },
+  "essential-amazon-affiliate-marketing-for-beginners_38DB7005F9DCC556A57C": {
+    "subscribers": 31670,
+    "reviews": 176,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-20T07:34:00Z"
+    }
+  },
+  "facebook-ads-for-small-business-from-very-basic-to-advance_C1862FAA88B9F86ACC4C": {
+    "subscribers": 16071,
+    "reviews": 115,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Stephen Koel Soren",
+    "campaign": null
+  },
+  "wordpress-elementor-course-develop-site-without-coding_63E69E916E1C5C890D77": {
+    "subscribers": 40839,
+    "reviews": 297,
+    "rating": "4.5",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 40,
+      "end": "2027-01-20T07:35:00Z"
+    }
+  },
+  "master-full-stack-web-development-with-games-and-application_752BE1B88F405F873E52": {
+    "subscribers": 22922,
+    "reviews": 271,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "python-automation-mastery-automate-boring-tasks-like-a-pro_F66E500E28D20477D163": {
+    "subscribers": 10013,
+    "reviews": 32,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "python-oop-a-complete-course-in-object-oriented-programming_37F9ED50DA1A9A8F7267": {
+    "subscribers": 30900,
+    "reviews": 322,
+    "rating": "3.8",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2026-12-29T08:57:00Z"
+    }
+  },
+  "reactjs-the-complete-reactjs-course-for-beginners_04F5D031BD2CB0204EF0": {
+    "subscribers": 53585,
+    "reviews": 787,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-09T09:49:00Z"
+    }
+  },
+  "advanced-python-automation-for-excel-and-accounting_EBE49CF1FFDB8662EDA0": {
+    "subscribers": 17615,
+    "reviews": 60,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "master-data-analysis-with-python-from-beginner-to-pro_79D6EDCD95391CD9AEB0": {
+    "subscribers": 19086,
+    "reviews": 222,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "excel-data-visualization-and-dashboard-design-masterclass_E215EBEBEF5CAD693D8A": {
+    "subscribers": 5719,
+    "reviews": 44,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-04T05:39:00Z"
+    }
+  },
+  "complete-python-automation-bootcamp-automation-masterclass_1B94394C4511586BC0F5": {
+    "subscribers": 15692,
+    "reviews": 82,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "master-tally-prime-basic-to-advance_LEARNTALLY": {
+    "subscribers": 13206,
+    "reviews": 113,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ZK Tutorials",
+    "campaign": null
+  },
+  "perplexity-ai-transform-your-research-and-writing-workflow_9A5F69AD8DEEBA57CA28": {
+    "subscribers": 7893,
+    "reviews": 26,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-04T05:40:00Z"
+    }
+  },
+  "mastering-video-editing-with-ai-chatgpt-for-content-creators_E671D03F73E4A6AFC019": {
+    "subscribers": 19053,
+    "reviews": 112,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": null
+  },
+  "finance-for-non-finance-anyone-can-learn-finance_FINANCE100-DEC2026": {
+    "subscribers": 12854,
+    "reviews": 121,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Navin B",
+    "campaign": null
+  },
+  "javascript-fundamentals-to-advanced-full-stack-development_537014ACC705C1A0F9E4": {
+    "subscribers": 36475,
+    "reviews": 722,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": null
+  },
+  "hands-on-python-machine-learning-with-real-world-projects_A2DE739C8586496A136C": {
+    "subscribers": 35532,
+    "reviews": 531,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": null
+  },
+  "hands-on-python-data-science-data-science-bootcamp_36A741B9DDBC5F5A8820": {
+    "subscribers": 31765,
+    "reviews": 432,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": null
+  },
+  "master-of-essential-c-programming-beginner-to-advanced_1F811F6A6E71B5BEEBF0": {
+    "subscribers": 25548,
+    "reviews": 325,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": null
+  },
+  "ms-excel-masterclass-for-job-seekers-accounting-success_F036FFCD0772590445A1": {
+    "subscribers": 24557,
+    "reviews": 510,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": null
   }
 }

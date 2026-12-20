@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-aiio-soai-certified-associate-ai-infrastructure-ops/) |
-| 2 | **Certified Infra AI Expert: End-to-End GPU-Accelerated AI** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-infra-ai-expert-end-to-end-gpu-accelerated-ai/) |
-| 3 | **Ultimate Ansible Bootcamp by School of Devops®** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-ansible-bootcamp-by-school-of-devops/) |
-| 4 | **Ultimate DevOps Bootcamp by School of Devops®** | `IT & Software` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-devops-bootcamp-by-school-of-devops/) |
-| 5 | **Ultimate Terraform and OpenTofu Bootcamp by School of Devops** | `IT & Software` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-terraform-and-opentofu-bootcamp-by-school-of-devops/) |
-| 6 | **Ultimate Istio Bootcamp by School of Devops®** | `IT & Software` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-istio-bootcamp-by-school-of-devops/) |
-| 7 | **Ultimate DevSecOps Bootcamp by School of Devops** | `IT & Software` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-devsecops-bootcamp-by-school-of-devops/) |
-| 8 | **ServiceNow javascript for ServiceNow Professionals** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-javascript-for-servicenow-professionals/) |
-| 9 | **HTML, CSS for freshers!** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/html-css-for-freshers/) |
-| 10 | **ServiceNow Mock Interviews, 500 Interview Questions** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-mock-interviews-500-interview-questions/) |
-| 11 | **ServiceNow Integrations for ServiceNow Professionals** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-integrations-for-servicenow-professionals/) |
-| 12 | **ServiceNow Catalog Item and Record Producer, Workflow, Flows** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-catalog-item-and-record-producer-workflow-flows/) |
-| 13 | **ServiceNow Scripting Mastery: Advanced Development** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-scripting-mastery-advanced-development/) |
-| 14 | **Mastering Complete ServiceNow Administration Course!** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-complete-servicenow-administration-course/) |
-| 15 | **Mastering Servicenow Human Resources Service Delivery 2026** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-servicenow-human-resources-service-delivery-2026/) |
-| 16 | **HTML 5 With Quizzes And Python 3 Complete Course 2023** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/html-5-with-quizzes-and-python-3-complete-course-2023/) |
-| 17 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
-| 18 | **Empathy and Emotional Intelligence for Project Managers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/) |
-| 19 | **Leadership for Successful Project Management and Delivery** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-for-successful-project-management-and-delivery/) |
-| 20 | **Introduction to Financial Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-controls/) |
-| 21 | **Organizational Influences & Project Management Lifecycle** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-influences-project-management-lifecycle/) |
-| 22 | **Financial Services: Introduction to ETFs** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-introduction-to-etfs/) |
-| 23 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
-| 24 | **Financial Services - Government Bonds, Notes & Treasuries** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-government-bonds-notes-treasuries/) |
-| 25 | **Financial Services: Overview of Commodities** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-commodities/) |
-| 26 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
-| 27 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
-| 28 | **Holistic Health, Happiness & Emotional Well-Being Course** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/holistic-health-happiness-emotional-well-being-course/) |
-| 29 | **Build Complete 2023 PHP MySQL Food Ordering Ecommerce Store** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-complete-2023-php-mysql-food-ordering-ecommerce-store/) |
-| 30 | **Organizational Transformation: Make It Stick, 380+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-transformation-make-it-stick-380-tools/) |
-| 31 | **Performance Review Playbook: Evaluation Forms, 270+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-review-playbook-evaluation-forms-270-tools/) |
-| 32 | **Employee Engagement Gallup Q12: Boost Team Performance [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-engagement-gallup-q12-boost-team-performance-en/) |
-| 33 | **Organizational Development: OD, Change Management, 400 Tools** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-development-od-change-management-400-tools/) |
-| 34 | **Inclusive Leadership: Lead Diverse and Global Teams** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/inclusive-leadership-lead-diverse-and-global-teams/) |
-| 35 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
-| 36 | **The Virtual Assistant Handbook - Module 2** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-virtual-assistant-handbook-module-2/) |
-| 37 | **Become Master in UiPath World** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-master-in-uipath-world/) |
-| 38 | **Forward Deployed Engineer (FDE) Crash course 2027-28** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/forward-deployed-engineer-fde-crash-course-2027-28/) |
-| 39 | **MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/) |
-| 40 | **Professional Diploma in Virtual Executive Assistant** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-virtual-executive-assistant/) |
+| 1 | **Microsoft Office and Google Workspace Masterclass** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-office-and-google-workspace-masterclass/) |
+| 2 | **Capcut With Canva Graphic Design Video Editing Masterclass** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-with-canva-graphic-design-video-editing-masterclass/) |
+| 3 | **Professional PowerPoint AI Course: From Basic To Advanced** | `Development` | ⭐ 3.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-powerpoint-ai-course-from-basic-to-advanced/) |
+| 4 | **The Complete HTML Course** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-html-course/) |
+| 5 | **Write Article Content for SEO and Affiliate Marketing Course** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/write-article-content-for-seo-and-affiliate-marketing-course/) |
+| 6 | **Essential Amazon Affiliate Marketing for Beginners** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-amazon-affiliate-marketing-for-beginners/) |
+| 7 | **Wordpress Elementor Course: Develop Site Without Coding** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/wordpress-elementor-course-develop-site-without-coding/) |
+| 8 | **Python OOP: A Complete Course in Object Oriented Programming** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-oop-a-complete-course-in-object-oriented-programming/) |
+| 9 | **ReactJs - The Complete ReactJs Course For Beginners** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/reactjs-the-complete-reactjs-course-for-beginners/) |
+| 10 | **Excel Data Visualization and Dashboard Design Masterclass** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-visualization-and-dashboard-design-masterclass/) |
+| 11 | **Perplexity AI: Transform Your Research and Writing Workflow** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/perplexity-ai-transform-your-research-and-writing-workflow/) |
+| 12 | **Ultimate Ansible Bootcamp by School of Devops®** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-ansible-bootcamp-by-school-of-devops/) |
+| 13 | **Ultimate DevOps Bootcamp by School of Devops®** | `IT & Software` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-devops-bootcamp-by-school-of-devops/) |
+| 14 | **Ultimate Terraform and OpenTofu Bootcamp by School of Devops** | `IT & Software` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-terraform-and-opentofu-bootcamp-by-school-of-devops/) |
+| 15 | **Ultimate Istio Bootcamp by School of Devops®** | `IT & Software` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-istio-bootcamp-by-school-of-devops/) |
+| 16 | **Ultimate DevSecOps Bootcamp by School of Devops** | `IT & Software` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-devsecops-bootcamp-by-school-of-devops/) |
+| 17 | **ServiceNow Mock Interviews, 500 Interview Questions** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-mock-interviews-500-interview-questions/) |
+| 18 | **ServiceNow Integrations for ServiceNow Professionals** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-integrations-for-servicenow-professionals/) |
+| 19 | **ServiceNow Catalog Item and Record Producer, Workflow, Flows** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-catalog-item-and-record-producer-workflow-flows/) |
+| 20 | **ServiceNow Scripting Mastery: Advanced Development** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/servicenow-scripting-mastery-advanced-development/) |
+| 21 | **Mastering Servicenow Human Resources Service Delivery 2026** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-servicenow-human-resources-service-delivery-2026/) |
+| 22 | **Holistic Health, Happiness & Emotional Well-Being Course** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/holistic-health-happiness-emotional-well-being-course/) |
+| 23 | **Build Complete 2023 PHP MySQL Food Ordering Ecommerce Store** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-complete-2023-php-mysql-food-ordering-ecommerce-store/) |
+| 24 | **Organizational Transformation: Make It Stick, 380+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-transformation-make-it-stick-380-tools/) |
+| 25 | **Performance Review Playbook: Evaluation Forms, 270+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/performance-review-playbook-evaluation-forms-270-tools/) |
+| 26 | **Employee Engagement Gallup Q12: Boost Team Performance [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-engagement-gallup-q12-boost-team-performance-en/) |
+| 27 | **Organizational Development: OD, Change Management, 400 Tools** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-development-od-change-management-400-tools/) |
+| 28 | **Inclusive Leadership: Lead Diverse and Global Teams** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/inclusive-leadership-lead-diverse-and-global-teams/) |
+| 29 | **Keyword Research Masterclass 2026: Find Profitable Keywords** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/keyword-research-masterclass-2026-find-profitable-keywords/) |
+| 30 | **CapCut Video Editing Bootcamp for Social Media and Creators** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-video-editing-bootcamp-for-social-media-and-creators/) |
+| 31 | **MS Office with AI - Word Excel PowerPoint ChatGpt Gemini** | `Business` | ⭐ 3.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-office-with-ai-word-excel-powerpoint-chatgpt-gemini/) |
+| 32 | **Essential Lightroom Course for Beginner to Advanced** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-lightroom-course-for-beginner-to-advanced/) |
+| 33 | **Power BI , UI UX , Machine Learning : Ultimate Course** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/power-bi-ui-ux-machine-learning-ultimate-course/) |
+| 34 | **Ultimate Job Seeker Course - Resume, Cover Letter, Interview** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-job-seeker-course-resume-cover-letter-interview/) |
+| 35 | **CapCut Mastery: From Beginner to Pro** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-mastery-from-beginner-to-pro/) |
+| 36 | **Oracle Sql 2025 : Beginner to Sql Database Pro** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/oracle-sql-2025-beginner-to-sql-database-pro/) |
+| 37 | **Complete Microsoft Office Masterclass Word Excel PowerPoint** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-microsoft-office-masterclass-word-excel-powerpoint/) |
+| 38 | **Data Structures And Algorithms In Practice: Learn by Coding** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-structures-and-algorithms-in-practice-learn-by-coding/) |
+| 39 | **Excel Data Analysis: From Beginner to Advanced Techniques** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-analysis-from-beginner-to-advanced-techniques/) |
+| 40 | **Master Microsoft Word for Business and Career Success** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-microsoft-word-for-business-and-career-success/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
