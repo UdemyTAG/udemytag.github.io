@@ -55284,5 +55284,70 @@
     "isFree": false,
     "instructors": "Sayman Creative Institute",
     "campaign": null
+  },
+  "implementation-of-occupational-health-and-safety-in-industry_18134CB2F6E291CC18A9": {
+    "subscribers": 10467,
+    "reviews": 418,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "SARMAD YAHYA ASP®",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-20T13:13:00Z"
+    }
+  },
+  "introduction-to-occupational-health-and-safety-professional_825907A935C85791B2B0": {
+    "subscribers": 5590,
+    "reviews": 153,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "SARMAD YAHYA ASP®",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-20T13:15:00Z"
+    }
+  },
+  "financial-services-basics-of-regulation-compliance_10THDEC": {
+    "subscribers": 21853,
+    "reviews": 558,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Narelle Ferreira",
+    "campaign": {
+      "max": 100,
+      "rem": 51,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-stewardship-for-decision-makers-and-leaders_10THDEC": {
+    "subscribers": 20370,
+    "reviews": 142,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-services-understanding-interest-rates_10THDEC": {
+    "subscribers": 21555,
+    "reviews": 277,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-13T08:00:00Z"
+    }
   }
 }
