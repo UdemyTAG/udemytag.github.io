@@ -55401,5 +55401,560 @@
       "rem": null,
       "end": "2026-12-25T08:00:00Z"
     }
+  },
+  "develop-ai-automations-course_KHADINAKBAR1226": {
+    "subscribers": 27503,
+    "reviews": 185,
+    "rating": "4.4",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Muhammad Afzal, Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "convert-websites-into-mobile-apps-no-coding-course_KHADINAKBAR1226": {
+    "subscribers": 22576,
+    "reviews": 107,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-videos-course_KHADINAKBAR1226": {
+    "subscribers": 21670,
+    "reviews": 202,
+    "rating": "3.7",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "ai-cold-emails-lead-generation-sales-masterclass-2024_KHADINAKBAR1226": {
+    "subscribers": 8068,
+    "reviews": 72,
+    "rating": "4.3",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "chatbot-development-course_KHADINAKBAR1226": {
+    "subscribers": 15475,
+    "reviews": 116,
+    "rating": "4.1",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-cold-calling-course_KHADINAKBAR1226": {
+    "subscribers": 11913,
+    "reviews": 76,
+    "rating": "4.2",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-automation-course_KHADINAKBAR1226": {
+    "subscribers": 13769,
+    "reviews": 77,
+    "rating": "4.4",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Muhammad Afzal, Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 3,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "master-boldreports-enterprise-reporting-data-visualization_KHADINAKBAR1226": {
+    "subscribers": 5334,
+    "reviews": 15,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Afzal, Khadin Akbar, Bold Reports by Syncfusion",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "ai-online-reputation-management-and-public-relatations-agency-course_KHADINAKBAR1226": {
+    "subscribers": 3173,
+    "reviews": 13,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "ai-made-simple-for-kids_DECFREE01": {
+    "subscribers": 9688,
+    "reviews": 90,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "neural-signal-processing-applied-ai_DECFREE01": {
+    "subscribers": 6142,
+    "reviews": 20,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Data Science Academy, School of AI",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "from-idea-to-mvp-in-48-hours_DECFREE03": {
+    "subscribers": 2679,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "ultimate-guide-to-creating-presentations-with-powerpoint_F12A674FC3BECBE53B4B": {
+    "subscribers": 24162,
+    "reviews": 153,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-21T09:18:00Z"
+    }
+  },
+  "adobe-premiere-pro-cc-video-editing-course-beginners-to-professional_89D76B9889A6AF28166C": {
+    "subscribers": 136446,
+    "reviews": 1333,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-01-21T09:26:00Z"
+    }
+  },
+  "ultimate-job-seeker-course-resume-cover-letter-interview_9D328B5B1D5D3DB0C411": {
+    "subscribers": 28992,
+    "reviews": 177,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-21T09:15:00Z"
+    }
+  },
+  "mastering-social-media-marketing-a-comprehensive-guide_19B44DB7AAD5CA0F1635": {
+    "subscribers": 28734,
+    "reviews": 389,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-21T09:12:00Z"
+    }
+  },
+  "capcut-mastery-from-beginner-to-pro_1151EDDE0DCB43DA4734": {
+    "subscribers": 30597,
+    "reviews": 182,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "James Joab Soren, Hudson Dynamic Lab",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-21T09:16:00Z"
+    }
+  },
+  "basic-wordpress-web-development-course-for-beginner-zero-to-hero_972ECE2AD643D4DB93D5": {
+    "subscribers": 34276,
+    "reviews": 258,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-masteclass-chatgpt-gemini-midjourney-stable-diffusion_E74F96467664A1037AE1": {
+    "subscribers": 29678,
+    "reviews": 182,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "adobe-photoshop-cc-for-absolute-beginner-to-advanced_C81EB43EBA958EA6082C": {
+    "subscribers": 84004,
+    "reviews": 779,
+    "rating": "4.7",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "fiverr-freelancing-for-absolute-beginners-basic-to-advance_822B68E9205959422523": {
+    "subscribers": 23369,
+    "reviews": 136,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Stephen Koel Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "advanced-capcut-from-beginner-to-motion-graphics-master_68AEC07D2870435267B1": {
+    "subscribers": 30806,
+    "reviews": 268,
+    "rating": "4.1",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "instagram-marketing-bootcamp-from-zero-to-hero_2B3CE3E273B3F9C6BAE6": {
+    "subscribers": 25605,
+    "reviews": 162,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "the-complete-social-media-video-editing-masterclass_BD76F8053EA6625763A2": {
+    "subscribers": 34894,
+    "reviews": 507,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "python-for-everyone-master-the-basics-of-programming_2072737E63855BB80657": {
+    "subscribers": 37564,
+    "reviews": 784,
+    "rating": "4.5",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "quantum-computing-for-decision-makers-executive-essentials_DECFREE01": {
+    "subscribers": 14489,
+    "reviews": 377,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "ai-powered-admin-microsoft-copilot-for-sysadmins_6EB4DB099183D5995A48": {
+    "subscribers": 850,
+    "reviews": 10,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Dan Mill",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "social-media-marketing-strategy-course_AE2EA0BBB155B4631ED8": {
+    "subscribers": 207045,
+    "reviews": 3924,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Vlad Bogutskiy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "personal-branding-master-course_DEC2026FREE01": {
+    "subscribers": 71884,
+    "reviews": 477,
+    "rating": "4.3",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Susmita Dutta, Ash Akshay Goel",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-governance-build-a-managed-ai-system_61253591BB4EBED48D79": {
+    "subscribers": 1973,
+    "reviews": 46,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Thalita Milan | Marketing Automation & HubSpot expert, Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-for-cloud-infrastructure-automating-aws-with-stationops_A018BA4D47B595AEF06E": {
+    "subscribers": 13225,
+    "reviews": 84,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Conor O Codlatain Lachtna, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-literacy-for-all-employees-v_A55DF0B154286C38C71E": {
+    "subscribers": 5562,
+    "reviews": 393,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-21T09:21:00Z"
+    }
+  },
+  "account-based-marketing-increase-your-b2b-efficiency_FB39D235C0774C98B55F": {
+    "subscribers": 38379,
+    "reviews": 373,
+    "rating": "4.1",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Alisa Kyrychok",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-21T09:21:00Z"
+    }
+  },
+  "ab-100-microsoft-certified-agentic-ai-business-solutions-h_A420D3457EEC6567F2D1": {
+    "subscribers": 1634,
+    "reviews": 121,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "empathy-and-emotional-intelligence-for-project-managers_08THDEC": {
+    "subscribers": 28592,
+    "reviews": 231,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-01-07T08:00:00Z"
+    }
+  },
+  "workplace-productivity-coping-with-the-anxiety-of-leadership_10THDEC": {
+    "subscribers": 20682,
+    "reviews": 117,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "financial-services-overview-of-retail-banking_10THDEC": {
+    "subscribers": 21594,
+    "reviews": 359,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "complete-mysql-crash-course-from-zero-to-hero_4B0383076D91A9F8979A": {
+    "subscribers": 8259,
+    "reviews": 110,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "7-days-7-machine-learning-python-projects-from-scratch_CFF0AC20C65D42C0B1C5": {
+    "subscribers": 5951,
+    "reviews": 37,
+    "rating": "4.3",
+    "price": "$24.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "sql-coding-challenge-bootcamp-50-challenges-solved-complete_8107B5FAA24BBF61FC11": {
+    "subscribers": 5895,
+    "reviews": 35,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "financial-services-basics-of-business-corporate-banking_10THDEC": {
+    "subscribers": 25839,
+    "reviews": 1110,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "ethical-hacking-for-beginners-learn-the-core-phases-tools_B508BBC2F86A6283E01D": {
+    "subscribers": 8101,
+    "reviews": 90,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "financial-services-funds-flow-optimization-concepts_10THDEC": {
+    "subscribers": 22036,
+    "reviews": 197,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-13T08:00:00Z"
+    }
   }
 }
