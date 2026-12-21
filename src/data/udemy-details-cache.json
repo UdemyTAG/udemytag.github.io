@@ -55349,5 +55349,57 @@
       "rem": 49,
       "end": "2027-01-13T08:00:00Z"
     }
+  },
+  "javascript-and-php-and-python-programming-complete-course_110A6687C84320E47DA6": {
+    "subscribers": 123584,
+    "reviews": 1095,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "PROPER DOT INSTITUTE",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "css-javascriptphp-and-python-programming-all-in-one-course_2B3D30E4D2AE64D794FA": {
+    "subscribers": 121461,
+    "reviews": 1276,
+    "rating": "4.3",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "PROPER DOT INSTITUTE",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "cssbootstrapjavascriptreact-overview-course-for-beginners_146693144ECC128C1E4C": {
+    "subscribers": 64255,
+    "reviews": 1163,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PROPER DOT INSTITUTE",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-21T04:19:00Z"
+    }
+  },
+  "what-is-jira-agile-project-management_211226_FREE": {
+    "subscribers": 19601,
+    "reviews": 556,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Paul Ashun",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
   }
 }

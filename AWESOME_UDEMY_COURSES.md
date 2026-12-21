@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-aiio-soai-certified-associate-ai-infrastructure-ops/) |
-| 2 | **Certified Infra AI Expert: End-to-End GPU-Accelerated AI** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/certified-infra-ai-expert-end-to-end-gpu-accelerated-ai/) |
-| 3 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
-| 4 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
-| 5 | **Introduction to Financial Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-controls/) |
-| 6 | **Empathy and Emotional Intelligence for Project Managers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/) |
-| 7 | **Leadership for Successful Project Management and Delivery** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-for-successful-project-management-and-delivery/) |
-| 8 | **Organizational Influences & Project Management Lifecycle** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-influences-project-management-lifecycle/) |
-| 9 | **Financial Services: Introduction to ETFs** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-introduction-to-etfs/) |
-| 10 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
-| 11 | **Financial Services - Government Bonds, Notes & Treasuries** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-government-bonds-notes-treasuries/) |
-| 12 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
-| 13 | **Financial Services: Overview of Commodities** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-commodities/) |
-| 14 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
-| 15 | **Implementation of Occupational Health and Safety in Industry** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/implementation-of-occupational-health-and-safety-in-industry/) |
-| 16 | **Introduction to Occupational Health and Safety Professional** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-occupational-health-and-safety-professional/) |
-| 17 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
-| 18 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
-| 19 | **Financial Services - Understanding Interest Rates** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-understanding-interest-rates/) |
-| 20 | **Financial Services: Financial Wellbeing for Employees** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/) |
-| 21 | **Microsoft Office and Google Workspace Masterclass** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-office-and-google-workspace-masterclass/) |
-| 22 | **Capcut With Canva Graphic Design Video Editing Masterclass** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-with-canva-graphic-design-video-editing-masterclass/) |
-| 23 | **Professional PowerPoint AI Course: From Basic To Advanced** | `Development` | ⭐ 3.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-powerpoint-ai-course-from-basic-to-advanced/) |
-| 24 | **The Complete HTML Course** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-html-course/) |
+| 1 | **AI Made Simple for Kids: Fun Learning with Technology** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-made-simple-for-kids-fun-learning-with-technology/) |
+| 2 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
+| 3 | **Senior Executive Program: AI, Robotics, and Systems** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-executive-program-ai-robotics-and-systems/) |
+| 4 | **Foundations of Web Development: CSS, Bootstrap, JS, React** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/foundations-of-web-development-css-bootstrap-js-react/) |
+| 5 | **NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/nca-aiio-soai-certified-associate-ai-infrastructure-ops/) |
+| 6 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 7 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
+| 8 | **Introduction to Financial Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-controls/) |
+| 9 | **Empathy and Emotional Intelligence for Project Managers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/) |
+| 10 | **Leadership for Successful Project Management and Delivery** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-for-successful-project-management-and-delivery/) |
+| 11 | **Organizational Influences & Project Management Lifecycle** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-influences-project-management-lifecycle/) |
+| 12 | **Financial Services: Introduction to ETFs** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-introduction-to-etfs/) |
+| 13 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
+| 14 | **Financial Services - Government Bonds, Notes & Treasuries** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-government-bonds-notes-treasuries/) |
+| 15 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
+| 16 | **Financial Services: Overview of Commodities** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-commodities/) |
+| 17 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
+| 18 | **Implementation of Occupational Health and Safety in Industry** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/implementation-of-occupational-health-and-safety-in-industry/) |
+| 19 | **Introduction to Occupational Health and Safety Professional** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-occupational-health-and-safety-professional/) |
+| 20 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
+| 21 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
+| 22 | **Financial Services - Understanding Interest Rates** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-understanding-interest-rates/) |
+| 23 | **Financial Services: Financial Wellbeing for Employees** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/) |
+| 24 | **Professional PowerPoint AI Course: From Basic To Advanced** | `Development` | ⭐ 3.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-powerpoint-ai-course-from-basic-to-advanced/) |
 | 25 | **Write Article Content for SEO and Affiliate Marketing Course** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/write-article-content-for-seo-and-affiliate-marketing-course/) |
 | 26 | **Essential Amazon Affiliate Marketing for Beginners** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-amazon-affiliate-marketing-for-beginners/) |
 | 27 | **Wordpress Elementor Course: Develop Site Without Coding** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/wordpress-elementor-course-develop-site-without-coding/) |
-| 28 | **Python OOP: A Complete Course in Object Oriented Programming** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-oop-a-complete-course-in-object-oriented-programming/) |
-| 29 | **ReactJs - The Complete ReactJs Course For Beginners** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/reactjs-the-complete-reactjs-course-for-beginners/) |
-| 30 | **Excel Data Visualization and Dashboard Design Masterclass** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-visualization-and-dashboard-design-masterclass/) |
-| 31 | **Holistic Health, Happiness & Emotional Well-Being Course** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/holistic-health-happiness-emotional-well-being-course/) |
-| 32 | **Organizational Transformation: Make It Stick, 380+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-transformation-make-it-stick-380-tools/) |
-| 33 | **Employee Engagement Gallup Q12: Boost Team Performance [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-engagement-gallup-q12-boost-team-performance-en/) |
-| 34 | **Keyword Research Masterclass 2026: Find Profitable Keywords** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/keyword-research-masterclass-2026-find-profitable-keywords/) |
-| 35 | **Essential Lightroom Course for Beginner to Advanced** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-lightroom-course-for-beginner-to-advanced/) |
-| 36 | **Ultimate Job Seeker Course - Resume, Cover Letter, Interview** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-job-seeker-course-resume-cover-letter-interview/) |
-| 37 | **Complete Microsoft Office Masterclass Word Excel PowerPoint** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-microsoft-office-masterclass-word-excel-powerpoint/) |
-| 38 | **Data Structures And Algorithms In Practice: Learn by Coding** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-structures-and-algorithms-in-practice-learn-by-coding/) |
-| 39 | **Master Microsoft Word for Business and Career Success** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-microsoft-word-for-business-and-career-success/) |
+| 28 | **ReactJs - The Complete ReactJs Course For Beginners** | `Development` | ⭐ 3.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/reactjs-the-complete-reactjs-course-for-beginners/) |
+| 29 | **Holistic Health, Happiness & Emotional Well-Being Course** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/holistic-health-happiness-emotional-well-being-course/) |
+| 30 | **Organizational Transformation: Make It Stick, 380+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-transformation-make-it-stick-380-tools/) |
+| 31 | **Employee Engagement Gallup Q12: Boost Team Performance [EN]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-engagement-gallup-q12-boost-team-performance-en/) |
+| 32 | **Data Literacy for Product Owners** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-literacy-for-product-owners/) |
+| 33 | **AI Governance for Business Leaders: Policy to Practice** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-governance-for-business-leaders-policy-to-practice/) |
+| 34 | **Chief Sustainability Officer Mastery: 52 Weeks** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-sustainability-officer-mastery-52-weeks/) |
+| 35 | **JavaScript And PHP And Python Programming Complete Course** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/javascript-and-php-and-python-programming-complete-course/) |
+| 36 | **CSS, JavaScript,PHP And Python Programming All in One Course** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/css-javascript-php-and-python-programming-all-in-one-course/) |
+| 37 | **Atlassian JIRA+CONFLUENCE+Jira Agile Project Management** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/atlassian-jira-confluence-jira-agile-project-management/) |
+| 38 | **Essential Lightroom Course for Beginner to Advanced** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/essential-lightroom-course-for-beginner-to-advanced/) |
+| 39 | **Ultimate Job Seeker Course - Resume, Cover Letter, Interview** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-job-seeker-course-resume-cover-letter-interview/) |
 | 40 | **Facebook Ads For Small Business From Very Basic To Advance** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-for-small-business-from-very-basic-to-advance/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
