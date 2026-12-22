@@ -1,28 +1,28 @@
 [
   {
-    "id": "course-1",
-    "slug": "ai-x-chatgpt-for-productivity-101-masterclass",
-    "title": "AI x ChatGPT for Productivity 101 [Masterclass]",
-    "url": "https://www.udemy.com/course/ai-productivity/?couponCode=KHADINAKBAR1226",
-    "image": "https://img-c.udemycdn.com/course/240x135/5532792_ac69_5.jpg",
-    "category": "Personal Development",
-    "coupon": "KHADINAKBAR1226",
-    "instructor": "Khadin Akbar, Khadin Akbar Support",
-    "originalPrice": "$22.99",
+    "id": "course-5",
+    "slug": "postgraduate-diploma-in-supply-chain-engineering-management",
+    "title": "Postgraduate Diploma in Supply Chain Engineering Management",
+    "url": "https://www.udemy.com/course/pgdinscem/?couponCode=DCE942E067FA94A5894B",
+    "image": "https://img-c.udemycdn.com/course/240x135/6669423_321e_2.jpg",
+    "category": "Business",
+    "coupon": "DCE942E067FA94A5894B",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$19.99",
     "discountPrice": "Free",
-    "rating": "3.8",
-    "subscribers": 31963,
-    "reviews": 173,
+    "rating": "4.4",
+    "subscribers": 3505,
+    "reviews": 34,
     "isFree": true,
     "isExpired": false,
-    "claimedCount": 82,
+    "claimedCount": 93,
     "quota": 100,
-    "remainingSlots": 18,
-    "description": "Learn how to use Vondy AI to explore, create & sell ChatGPT AI apps for writing, coding, productivity, and lifestyle.",
-    "expiryDate": "22/12/2026 5:26:58"
+    "remainingSlots": 7,
+    "description": "Master Advanced Supply Chain Design, Logistics Engineering, Process Optimization, Analytics and Technology Integration",
+    "expiryDate": "22/12/2026 13:08:55"
   },
   {
-    "id": "course-3",
+    "id": "course-10",
     "slug": "ai-for-bloggers-seo-content-writing-optimization",
     "title": "AI for Bloggers: SEO, Content Writing & Optimization",
     "url": "https://www.udemy.com/course/ai-blogging/?couponCode=KHADINAKBAR1226",
@@ -44,7 +44,7 @@
     "expiryDate": "22/12/2026 5:26:58"
   },
   {
-    "id": "course-4",
+    "id": "course-11",
     "slug": "create-sell-online-courses-using-wordpress-lms",
     "title": "Create & Sell Online Courses using WordPress LMS",
     "url": "https://www.udemy.com/course/wordpress-lms-course/?couponCode=KHADINAKBAR1226",
@@ -66,7 +66,7 @@
     "expiryDate": "22/12/2026 5:26:58"
   },
   {
-    "id": "course-5",
+    "id": "course-12",
     "slug": "start-a-profitable-ai-automation-agency-aaa-blueprint",
     "title": "Start a Profitable AI Automation Agency [AAA Blueprint]",
     "url": "https://www.udemy.com/course/ai-automation-agency/?couponCode=KHADINAKBAR1226",
@@ -88,7 +88,7 @@
     "expiryDate": "22/12/2026 5:26:58"
   },
   {
-    "id": "course-6",
+    "id": "course-13",
     "slug": "shopify-seo-2024-boost-store-traffic-conversions-using-ai",
     "title": "Shopify SEO 2024: Boost Store Traffic & Conversions using AI",
     "url": "https://www.udemy.com/course/shopify-seo-course/?couponCode=KHADINAKBAR1226",
@@ -110,7 +110,7 @@
     "expiryDate": "22/12/2026 5:26:58"
   },
   {
-    "id": "course-7",
+    "id": "course-14",
     "slug": "building-a-personal-brand-on-linkedin-x-twitter-w-ai",
     "title": "Building a Personal Brand on Linkedin & X (Twitter) w/ AI",
     "url": "https://www.udemy.com/course/b2b-lead-generation/?couponCode=KHADINAKBAR1226",
@@ -132,51 +132,7 @@
     "expiryDate": "22/12/2026 5:26:58"
   },
   {
-    "id": "course-8",
-    "slug": "complete-guide-to-rpa-solution-architecture",
-    "title": "Complete Guide to RPA Solution Architecture",
-    "url": "https://www.udemy.com/course/become-rpa-solution-architect-in-30-days/?couponCode=DECFREE03",
-    "image": "https://img-c.udemycdn.com/course/240x135/6844181_19af_2.jpg",
-    "category": "Design",
-    "coupon": "DECFREE03",
-    "instructor": "Learning Technologies [120000+ Students Globally]",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 6896,
-    "reviews": 34,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 11,
-    "quota": 100,
-    "remainingSlots": 89,
-    "description": "Become RPA Solution Architect in 30 Days",
-    "expiryDate": "22/12/2026 5:26:58"
-  },
-  {
-    "id": "course-9",
-    "slug": "ab-100-microsoft-agentic-ai-business-solutions-architect",
-    "title": "AB-100: Microsoft Agentic AI Business Solutions Architect",
-    "url": "https://www.udemy.com/course/ab-100-microsoft-agentic-ai-business-solutions-architect-i/?couponCode=DECFREE03",
-    "image": "https://img-c.udemycdn.com/course/240x135/7092837_0957.jpg",
-    "category": "Business",
-    "coupon": "DECFREE03",
-    "instructor": "Learning Technologies [120000+ Students Globally]",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.0",
-    "subscribers": 1770,
-    "reviews": 9,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 25,
-    "quota": 100,
-    "remainingSlots": 75,
-    "description": "Build AI Agents, Automate Business Workflows & Design Enterprise Agentic AI Solutions, Prepare for AB-100 CertificationTotal:",
-    "expiryDate": "22/12/2026 5:26:58"
-  },
-  {
-    "id": "course-12",
+    "id": "course-17",
     "slug": "ai-video-creation-course-2024-generate-videos-using-ai",
     "title": "AI Video Creation Course 2024: Generate Videos using AI",
     "url": "https://www.udemy.com/course/ai-videos-course/?couponCode=KHADINAKBAR1226",
@@ -198,7 +154,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-13",
+    "id": "course-18",
     "slug": "ai-cold-emails-lead-generation-sales-masterclass-2024",
     "title": "AI Cold Emails, Lead Generation & Sales Masterclass 2024",
     "url": "https://www.udemy.com/course/ai-cold-emails-lead-generation-sales-masterclass-2024/?couponCode=KHADINAKBAR1226",
@@ -220,7 +176,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-15",
+    "id": "course-20",
     "slug": "mastering-ai-automation-with-mindstudio-build-ai-apps",
     "title": "Mastering AI Automation with MindStudio: Build AI Apps",
     "url": "https://www.udemy.com/course/ai-automation-course/?couponCode=KHADINAKBAR1226",
@@ -242,7 +198,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-16",
+    "id": "course-21",
     "slug": "data-visualization-reporting-w-boldreports-masterclass",
     "title": "Data Visualization & Reporting w/ BoldReports [Masterclass]",
     "url": "https://www.udemy.com/course/master-boldreports-enterprise-reporting-data-visualization/?couponCode=KHADINAKBAR1226",
@@ -264,7 +220,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-17",
+    "id": "course-22",
     "slug": "online-reputation-management-for-agencies-smbs-w-ai",
     "title": "Online Reputation Management for [Agencies & SMBs w/ AI]",
     "url": "https://www.udemy.com/course/ai-online-reputation-management-and-public-relatations-agency-course/?couponCode=KHADINAKBAR1226",
@@ -286,7 +242,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-18",
+    "id": "course-23",
     "slug": "ai-in-60-minutes-what-every-leader-should-know",
     "title": "AI in 60 Minutes: What Every Leader Should Know",
     "url": "https://www.udemy.com/course/ai-in-60-minutes/?couponCode=DECFREE02",
@@ -308,7 +264,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-19",
+    "id": "course-24",
     "slug": "ai-made-simple-for-kids-fun-learning-with-technology",
     "title": "AI Made Simple for Kids: Fun Learning with Technology",
     "url": "https://www.udemy.com/course/ai-made-simple-for-kids/?couponCode=DECFREE01",
@@ -330,7 +286,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-20",
+    "id": "course-25",
     "slug": "chief-ai-officer-caio-leading-enterprise-ai-transformation",
     "title": "Chief AI Officer (CAIO) Leading Enterprise AI Transformation",
     "url": "https://www.udemy.com/course/chief-ai-officer-caio-leading-enterprise-ai-transformation/?couponCode=DECFREE02",
@@ -352,29 +308,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-23",
-    "slug": "senior-executive-program-ai-robotics-and-systems",
-    "title": "Senior Executive Program: AI, Robotics, and Systems",
-    "url": "https://www.udemy.com/course/senior-executive-program-ai-robotics-and-systems/?couponCode=DECFREE02",
-    "image": "https://img-c.udemycdn.com/course/240x135/6896605_2ccd_4.jpg",
-    "category": "Development",
-    "coupon": "DECFREE02",
-    "instructor": "School of AI",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.2",
-    "subscribers": 8320,
-    "reviews": 29,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 14,
-    "quota": 100,
-    "remainingSlots": 86,
-    "description": "Lead the future of intelligent enterprises through mastery of AI, robotics, and complex system innovation",
-    "expiryDate": "21/12/2026 21:43:16"
-  },
-  {
-    "id": "course-24",
+    "id": "course-28",
     "slug": "ultimate-guide-to-creating-presentations-with-powerpoint",
     "title": "Ultimate Guide to Creating Presentations with PowerPoint",
     "url": "https://www.udemy.com/course/ultimate-guide-to-creating-presentations-with-powerpoint/?couponCode=F12A674FC3BECBE53B4B",
@@ -396,7 +330,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-25",
+    "id": "course-29",
     "slug": "adobe-premiere-pro-cc-video-editing-course-beginners-to-pro",
     "title": "Adobe Premiere Pro CC Video Editing Course Beginners To Pro",
     "url": "https://www.udemy.com/course/adobe-premiere-pro-cc-video-editing-course-beginners-to-professional/?couponCode=89D76B9889A6AF28166C",
@@ -418,7 +352,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-26",
+    "id": "course-30",
     "slug": "ultimate-job-seeker-course-resume-cover-letter-interview",
     "title": "Ultimate Job Seeker Course - Resume, Cover Letter, Interview",
     "url": "https://www.udemy.com/course/ultimate-job-seeker-course-resume-cover-letter-interview/?couponCode=9D328B5B1D5D3DB0C411",
@@ -440,7 +374,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-27",
+    "id": "course-31",
     "slug": "mastering-social-media-marketing-a-comprehensive-guide",
     "title": "Mastering Social Media Marketing: A Comprehensive Guide",
     "url": "https://www.udemy.com/course/mastering-social-media-marketing-a-comprehensive-guide/?couponCode=19B44DB7AAD5CA0F1635",
@@ -462,7 +396,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-28",
+    "id": "course-32",
     "slug": "capcut-mastery-from-beginner-to-pro",
     "title": "CapCut Mastery: From Beginner to Pro",
     "url": "https://www.udemy.com/course/capcut-mastery-from-beginner-to-pro/?couponCode=1151EDDE0DCB43DA4734",
@@ -484,7 +418,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-31",
+    "id": "course-35",
     "slug": "quantum-computing-for-decision-makers-executive-essentials",
     "title": "Quantum Computing for Decision Makers: Executive Essentials",
     "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE01",
@@ -506,7 +440,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-33",
+    "id": "course-37",
     "slug": "ai-literacy-for-all-employees",
     "title": "AI Literacy for All Employees",
     "url": "https://www.udemy.com/course/ai-literacy-for-all-employees-v/?couponCode=A55DF0B154286C38C71E",
@@ -528,7 +462,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-34",
+    "id": "course-38",
     "slug": "account-based-marketing-abm-increase-your-b2b-efficiency",
     "title": "Account-Based Marketing - ABM: Increase Your B2B Efficiency",
     "url": "https://www.udemy.com/course/account-based-marketing-increase-your-b2b-efficiency/?couponCode=FB39D235C0774C98B55F",
@@ -550,7 +484,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-35",
+    "id": "course-39",
     "slug": "authentic-leadership",
     "title": "Authentic Leadership",
     "url": "https://www.udemy.com/course/authentic-leadership-t/?couponCode=08THDEC",
@@ -572,7 +506,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-36",
+    "id": "course-40",
     "slug": "intentional-leadership",
     "title": "Intentional Leadership",
     "url": "https://www.udemy.com/course/intentional-leadership/?couponCode=08THDEC",
@@ -594,7 +528,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-37",
+    "id": "course-41",
     "slug": "workplace-stress-management-strategies",
     "title": "Workplace Stress Management Strategies",
     "url": "https://www.udemy.com/course/workplace-stress-management-strategies/?couponCode=08THDEC",
@@ -616,7 +550,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-38",
+    "id": "course-42",
     "slug": "currency-management-for-small-businesses-corporates",
     "title": "Currency Management for Small Businesses & Corporates",
     "url": "https://www.udemy.com/course/currency-management-for-small-businesses-corporates/?couponCode=08THDEC",
@@ -638,7 +572,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-39",
+    "id": "course-43",
     "slug": "empathy-and-emotional-intelligence-for-project-managers",
     "title": "Empathy and Emotional Intelligence for Project Managers",
     "url": "https://www.udemy.com/course/empathy-and-emotional-intelligence-for-project-managers/?couponCode=08THDEC",
@@ -660,7 +594,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-40",
+    "id": "course-44",
     "slug": "introduction-to-financial-controls",
     "title": "Introduction to Financial Controls",
     "url": "https://www.udemy.com/course/introduction-to-financial-controls/?couponCode=08THDEC",
@@ -682,7 +616,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-41",
+    "id": "course-45",
     "slug": "financial-services-overview-of-central-banks",
     "title": "Financial Services - Overview of Central Banks",
     "url": "https://www.udemy.com/course/financial-services-overview-of-central-banks/?couponCode=08THDEC",
@@ -704,7 +638,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-42",
+    "id": "course-46",
     "slug": "managing-social-anxiety-in-the-workplace",
     "title": "Managing Social Anxiety in the Workplace",
     "url": "https://www.udemy.com/course/managing-social-anxiety-in-the-workplace/?couponCode=08THDEC",
@@ -726,7 +660,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-43",
+    "id": "course-47",
     "slug": "financial-services-basics-of-regulation-compliance",
     "title": "Financial Services - Basics of Regulation & Compliance",
     "url": "https://www.udemy.com/course/financial-services-basics-of-regulation-compliance/?couponCode=08THDEC",
@@ -748,7 +682,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-44",
+    "id": "course-48",
     "slug": "financial-stewardship-for-decision-makers-and-leaders",
     "title": "Financial Stewardship for Decision Makers and Leaders",
     "url": "https://www.udemy.com/course/financial-stewardship-for-decision-makers-and-leaders/?couponCode=08THDEC",
@@ -770,7 +704,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-45",
+    "id": "course-49",
     "slug": "financial-services-understanding-interest-rates",
     "title": "Financial Services - Understanding Interest Rates",
     "url": "https://www.udemy.com/course/financial-services-understanding-interest-rates/?couponCode=08THDEC",
@@ -792,7 +726,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-46",
+    "id": "course-50",
     "slug": "workplace-productivity-coping-with-the-anxiety-of-leadership",
     "title": "Workplace Productivity-Coping with the Anxiety of Leadership",
     "url": "https://www.udemy.com/course/workplace-productivity-coping-with-the-anxiety-of-leadership/?couponCode=10THDEC",
@@ -814,7 +748,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-47",
+    "id": "course-51",
     "slug": "financial-services-overview-of-retail-banking",
     "title": "Financial Services - Overview of Retail Banking",
     "url": "https://www.udemy.com/course/financial-services-overview-of-retail-banking/?couponCode=10THDEC",
@@ -836,7 +770,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-48",
+    "id": "course-52",
     "slug": "financial-services-basics-of-business-corporate-banking",
     "title": "Financial Services - Basics of Business & Corporate Banking",
     "url": "https://www.udemy.com/course/financial-services-basics-of-business-corporate-banking/?couponCode=10THDEC",
@@ -858,7 +792,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-49",
+    "id": "course-53",
     "slug": "financial-services-funds-flow-optimization-concepts",
     "title": "Financial Services - Funds Flow Optimization Concepts",
     "url": "https://www.udemy.com/course/financial-services-funds-flow-optimization-concepts/?couponCode=10THDEC",
@@ -880,7 +814,161 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
+    "id": "course-1",
+    "slug": "ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo",
+    "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
+    "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=Decfree22",
+    "image": "https://img-c.udemycdn.com/course/240x135/6978899_34aa_2.jpg",
+    "category": "Development",
+    "coupon": "Decfree22",
+    "instructor": "Learning Technologies [120000+ Students worldwide]",
+    "originalPrice": "Free",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 6805,
+    "reviews": 86,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Building AI Agents With Microsoft Copilot Studio , Microsoft Foundry , Microsoft Agent Framework  and Claude Code",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
     "id": "course-2",
+    "slug": "forward-deployed-engineer-fde-crash-course-2027-28",
+    "title": "Forward Deployed Engineer (FDE) Crash course 2027-28",
+    "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=C59810997DCC16CFA760",
+    "image": "https://img-c.udemycdn.com/course/240x135/7435519_b835_3.jpg",
+    "category": "Development",
+    "coupon": "C59810997DCC16CFA760",
+    "instructor": "Learning Technologies [120000+ Students Globally]",
+    "originalPrice": "Free",
+    "discountPrice": "Free",
+    "rating": "4.8",
+    "subscribers": 993,
+    "reviews": 12,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Master Python, Generative AI, RAG, AI Agents, MCP, LangGraph, FastAPI, Docker and Enterprise AI Deployment",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
+    "id": "course-3",
+    "slug": "kanban-agile-kanban-productivity-efficiency-agile-scrum",
+    "title": "Kanban: Agile Kanban Productivity & Efficiency+Agile Scrum",
+    "url": "https://www.udemy.com/course/kanban-board/?couponCode=221226_FREE",
+    "image": "https://img-c.udemycdn.com/course/240x135/567564_cd9e.jpg",
+    "category": "Business",
+    "coupon": "221226_FREE",
+    "instructor": "Paul Ashun",
+    "originalPrice": "$64.99",
+    "discountPrice": "$64.99",
+    "rating": "4.2",
+    "subscribers": 57027,
+    "reviews": 1387,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Learn how to reduce bottlenecks, visualize workflow for kanban certification using the kanban board & combine with scrum",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
+    "id": "course-4",
+    "slug": "python-for-mlops",
+    "title": "Python for MLOPS",
+    "url": "https://www.udemy.com/course/python-for-mlops/?couponCode=BE5FAD1C60EA006BD16C",
+    "image": "https://img-c.udemycdn.com/course/240x135/6711069_b42c.jpg",
+    "category": "Development",
+    "coupon": "BE5FAD1C60EA006BD16C",
+    "instructor": "CloudsArk Academy, Mo Khalil",
+    "originalPrice": "$19.99",
+    "discountPrice": "$19.99",
+    "rating": "4.5",
+    "subscribers": 4594,
+    "reviews": 12,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Learn Python step by step with hands-on project, data analysis, and scripting for MLOps tasksTotal:",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
+    "id": "course-6",
+    "slug": "ml-model-evaluation-metrics-llm-evals-and-ship-decisions",
+    "title": "ML Model Evaluation: Metrics, LLM Evals and Ship Decisions",
+    "url": "https://www.udemy.com/course/ml-model-evaluation-metrics-llm-evals-and-ship-decisions/?couponCode=610D5679FE47AF301602",
+    "image": "https://img-c.udemycdn.com/course/240x135/7418071_fcd6.jpg",
+    "category": "Development",
+    "coupon": "610D5679FE47AF301602",
+    "instructor": "Dr. Amar Massoud",
+    "originalPrice": "$49.99",
+    "discountPrice": "$49.99",
+    "rating": "4.6",
+    "subscribers": 193,
+    "reviews": 0,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Pick the right metrics, validate honestly, check calibration, fairness and drift, and decide if a model should ship.Total:",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
+    "id": "course-7",
+    "slug": "become-master-in-uipath-world",
+    "title": "Become Master in UiPath World",
+    "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=Decfree22",
+    "image": "https://img-c.udemycdn.com/course/240x135/6901647_d207_2.jpg",
+    "category": "Design",
+    "coupon": "Decfree22",
+    "instructor": "Learning Technologies [120000+ Students worldwide]",
+    "originalPrice": "Free",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 3846,
+    "reviews": 34,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Learn RPA from Scratch with UiPath Projects ,Complete UiPath Guide for Beginners to Advanced",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
+    "id": "course-8",
+    "slug": "professional-diploma-in-office-management-pdom",
+    "title": "Professional Diploma in Office Management (PDOM)",
+    "url": "https://www.udemy.com/course/diploma-in-office-management/?couponCode=54BBD445840757E3FE83",
+    "image": "https://img-c.udemycdn.com/course/240x135/6716205_4e39_2.jpg",
+    "category": "Business",
+    "coupon": "54BBD445840757E3FE83",
+    "instructor": "Md. Aliful Islam",
+    "originalPrice": "$19.99",
+    "discountPrice": "$19.99",
+    "rating": "4.0",
+    "subscribers": 3142,
+    "reviews": 28,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Master Modern Office Administration, Communication, HR, IT and Workflow Systems for Efficient Business Operations",
+    "expiryDate": "22/12/2026 13:08:55"
+  },
+  {
+    "id": "course-9",
     "slug": "build-train-sell-ai-chatbots-no-code-x-chat-gpt",
     "title": "Build, Train & Sell AI Chatbots [No-code x Chat GPT]",
     "url": "https://www.udemy.com/course/ai-chatbots/?couponCode=KHADINAKBAR1226",
@@ -902,7 +990,7 @@
     "expiryDate": "22/12/2026 5:26:58"
   },
   {
-    "id": "course-10",
+    "id": "course-15",
     "slug": "develop-ai-apps-automations-chatbots-no-code-x-chatgpt",
     "title": "Develop AI Apps, Automations & Chatbots [No-code  x ChatGPT]",
     "url": "https://www.udemy.com/course/develop-ai-automations-course/?couponCode=KHADINAKBAR1226",
@@ -924,7 +1012,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-11",
+    "id": "course-16",
     "slug": "convert-websites-into-mobile-apps-no-coding",
     "title": "Convert Websites into Mobile Apps (No coding)",
     "url": "https://www.udemy.com/course/convert-websites-into-mobile-apps-no-coding-course/?couponCode=KHADINAKBAR1226",
@@ -946,7 +1034,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-14",
+    "id": "course-19",
     "slug": "ai-cold-calling-course-2024-automate-phone-calls-using-ai",
     "title": "AI Cold Calling Course 2024: Automate Phone Calls using AI",
     "url": "https://www.udemy.com/course/ai-cold-calling-course/?couponCode=KHADINAKBAR1226",
@@ -968,7 +1056,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-21",
+    "id": "course-26",
     "slug": "neural-signal-processing-applied-ai",
     "title": "Neural Signal Processing & Applied AI",
     "url": "https://www.udemy.com/course/neural-signal-processing-applied-ai/?couponCode=DECFREE01",
@@ -990,7 +1078,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-22",
+    "id": "course-27",
     "slug": "from-idea-to-mvp-in-48-hours",
     "title": "From Idea to MVP in 48 Hours",
     "url": "https://www.udemy.com/course/from-idea-to-mvp-in-48-hours/?couponCode=DECFREE03",
@@ -1012,7 +1100,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-29",
+    "id": "course-33",
     "slug": "wordpress-web-development-for-absolute-beginner-zero-to-hero",
     "title": "Wordpress Web Development for Absolute Beginner Zero to Hero",
     "url": "https://www.udemy.com/course/basic-wordpress-web-development-course-for-beginner-zero-to-hero/?couponCode=972ECE2AD643D4DB93D5",
@@ -1034,7 +1122,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-30",
+    "id": "course-34",
     "slug": "fiverr-freelancing-for-absolute-beginners-basic-to-advance",
     "title": "Fiverr Freelancing For Absolute Beginners: Basic to Advance",
     "url": "https://www.udemy.com/course/fiverr-freelancing-for-absolute-beginners-basic-to-advance/?couponCode=822B68E9205959422523",
@@ -1056,7 +1144,7 @@
     "expiryDate": "21/12/2026 21:43:16"
   },
   {
-    "id": "course-32",
+    "id": "course-36",
     "slug": "personal-branding-system-3-0-unique-secret-for-your-success",
     "title": "Personal Branding System 3.0: UNIQUE Secret for YOUR Success",
     "url": "https://www.udemy.com/course/personal-branding-master-course/?couponCode=DEC2026FREE01",

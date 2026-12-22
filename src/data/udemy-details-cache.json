@@ -56047,5 +56047,88 @@
       "rem": 20,
       "end": "2027-01-21T08:30:00Z"
     }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree22": {
+    "subscribers": 6805,
+    "reviews": 86,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "kanban-board_221226_FREE": {
+    "subscribers": 57027,
+    "reviews": 1387,
+    "rating": "4.2",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Paul Ashun",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "python-for-mlops_BE5FAD1C60EA006BD16C": {
+    "subscribers": 4594,
+    "reviews": 12,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "CloudsArk Academy, Mo Khalil",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "pgdinscem_DCE942E067FA94A5894B": {
+    "subscribers": 3505,
+    "reviews": 34,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-22T02:38:00Z"
+    }
+  },
+  "ml-model-evaluation-metrics-llm-evals-and-ship-decisions_610D5679FE47AF301602": {
+    "subscribers": 193,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Dr. Amar Massoud",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "become-master-in-uipath-world_Decfree22": {
+    "subscribers": 3846,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [120000+ Students worldwide]",
+    "campaign": null
+  },
+  "diploma-in-office-management_54BBD445840757E3FE83": {
+    "subscribers": 3142,
+    "reviews": 28,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
   }
 }
