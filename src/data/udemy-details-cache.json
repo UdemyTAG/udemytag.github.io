@@ -55956,5 +55956,96 @@
       "rem": 61,
       "end": "2027-01-13T08:00:00Z"
     }
+  },
+  "ai-productivity_KHADINAKBAR1226": {
+    "subscribers": 31963,
+    "reviews": 173,
+    "rating": "3.8",
+    "price": "$22.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "ai-chatbots_KHADINAKBAR1226": {
+    "subscribers": 35393,
+    "reviews": 514,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-blogging_KHADINAKBAR1226": {
+    "subscribers": 28202,
+    "reviews": 172,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "wordpress-lms-course_KHADINAKBAR1226": {
+    "subscribers": 23805,
+    "reviews": 66,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 35,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "ai-automation-agency_KHADINAKBAR1226": {
+    "subscribers": 25137,
+    "reviews": 266,
+    "rating": "4.1",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "shopify-seo-course_KHADINAKBAR1226": {
+    "subscribers": 18549,
+    "reviews": 115,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-21T08:30:00Z"
+    }
+  },
+  "b2b-lead-generation_KHADINAKBAR1226": {
+    "subscribers": 8638,
+    "reviews": 67,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Khadin Akbar, Khadin Akbar Support",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-21T08:30:00Z"
+    }
   }
 }
