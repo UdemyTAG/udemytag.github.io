@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **AI Video Creation Course 2024: Generate Videos using AI** | `Design` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-video-creation-course-2024-generate-videos-using-ai/) |
-| 2 | **AI Cold Emails, Lead Generation & Sales Masterclass 2024** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-cold-emails-lead-generation-sales-masterclass-2024/) |
-| 3 | **Mastering AI Automation with MindStudio: Build AI Apps** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-ai-automation-with-mindstudio-build-ai-apps/) |
-| 4 | **Data Visualization & Reporting w/ BoldReports [Masterclass]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-visualization-reporting-w-boldreports-masterclass/) |
-| 5 | **Online Reputation Management for [Agencies & SMBs w/ AI]** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/online-reputation-management-for-agencies-smbs-w-ai/) |
-| 6 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
-| 7 | **AI Made Simple for Kids: Fun Learning with Technology** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-made-simple-for-kids-fun-learning-with-technology/) |
-| 8 | **Chief AI Officer (CAIO) Leading Enterprise AI Transformation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-ai-officer-caio-leading-enterprise-ai-transformation/) |
-| 9 | **Senior Executive Program: AI, Robotics, and Systems** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-executive-program-ai-robotics-and-systems/) |
-| 10 | **Ultimate Guide to Creating Presentations with PowerPoint** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-guide-to-creating-presentations-with-powerpoint/) |
-| 11 | **Adobe Premiere Pro CC Video Editing Course Beginners To Pro** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-course-beginners-to-pro/) |
-| 12 | **Ultimate Job Seeker Course - Resume, Cover Letter, Interview** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-job-seeker-course-resume-cover-letter-interview/) |
-| 13 | **Mastering Social Media Marketing: A Comprehensive Guide** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-social-media-marketing-a-comprehensive-guide/) |
-| 14 | **CapCut Mastery: From Beginner to Pro** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-mastery-from-beginner-to-pro/) |
-| 15 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
-| 16 | **AI Literacy for All Employees** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-literacy-for-all-employees/) |
-| 17 | **Account-Based Marketing - ABM: Increase Your B2B Efficiency** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/account-based-marketing-abm-increase-your-b2b-efficiency/) |
-| 18 | **Authentic Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/authentic-leadership/) |
-| 19 | **Intentional Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/intentional-leadership/) |
-| 20 | **Workplace Stress Management Strategies** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-stress-management-strategies/) |
-| 21 | **Currency Management for Small Businesses & Corporates** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/currency-management-for-small-businesses-corporates/) |
-| 22 | **Empathy and Emotional Intelligence for Project Managers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/) |
-| 23 | **Introduction to Financial Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-controls/) |
-| 24 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
-| 25 | **Financial Services: Introduction to ETFs** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-introduction-to-etfs/) |
-| 26 | **Managing Social Anxiety in the Workplace** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/managing-social-anxiety-in-the-workplace/) |
-| 27 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
-| 28 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
-| 29 | **Financial Services - Understanding Interest Rates** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-understanding-interest-rates/) |
-| 30 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
-| 31 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
-| 32 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
-| 33 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
-| 34 | **Develop AI Apps, Automations & Chatbots [No-code  x ChatGPT]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/develop-ai-apps-automations-chatbots-no-code-x-chatgpt/) |
-| 35 | **Convert Websites into Mobile Apps (No coding)** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/convert-websites-into-mobile-apps-no-coding/) |
-| 36 | **Chatbot Development Course: Build AI Chatbots without Coding** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatbot-development-course-build-ai-chatbots-without-coding/) |
-| 37 | **AI Cold Calling Course 2024: Automate Phone Calls using AI** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-cold-calling-course-2024-automate-phone-calls-using-ai/) |
-| 38 | **Neural Signal Processing & Applied AI** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/neural-signal-processing-applied-ai/) |
-| 39 | **From Idea to MVP in 48 Hours** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/from-idea-to-mvp-in-48-hours/) |
-| 40 | **Wordpress Web Development for Absolute Beginner Zero to Hero** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/wordpress-web-development-for-absolute-beginner-zero-to-hero/) |
+| 1 | **AI x ChatGPT for Productivity 101 [Masterclass]** | `Personal Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-x-chatgpt-for-productivity-101-masterclass/) |
+| 2 | **AI for Bloggers: SEO, Content Writing & Optimization** | `Marketing` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-bloggers-seo-content-writing-optimization/) |
+| 3 | **Create & Sell Online Courses using WordPress LMS** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/create-sell-online-courses-using-wordpress-lms/) |
+| 4 | **Start a Profitable AI Automation Agency [AAA Blueprint]** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/start-a-profitable-ai-automation-agency-aaa-blueprint/) |
+| 5 | **Shopify SEO 2024: Boost Store Traffic & Conversions using AI** | `Marketing` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/shopify-seo-2024-boost-store-traffic-conversions-using-ai/) |
+| 6 | **Building a Personal Brand on Linkedin & X (Twitter) w/ AI** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/building-a-personal-brand-on-linkedin-x-twitter-w-ai/) |
+| 7 | **Complete Guide to RPA Solution Architecture** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-guide-to-rpa-solution-architecture/) |
+| 8 | **AB-100: Microsoft Agentic AI Business Solutions Architect** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ab-100-microsoft-agentic-ai-business-solutions-architect/) |
+| 9 | **AI Video Creation Course 2024: Generate Videos using AI** | `Design` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-video-creation-course-2024-generate-videos-using-ai/) |
+| 10 | **AI Cold Emails, Lead Generation & Sales Masterclass 2024** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-cold-emails-lead-generation-sales-masterclass-2024/) |
+| 11 | **Mastering AI Automation with MindStudio: Build AI Apps** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-ai-automation-with-mindstudio-build-ai-apps/) |
+| 12 | **Data Visualization & Reporting w/ BoldReports [Masterclass]** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-visualization-reporting-w-boldreports-masterclass/) |
+| 13 | **Online Reputation Management for [Agencies & SMBs w/ AI]** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/online-reputation-management-for-agencies-smbs-w-ai/) |
+| 14 | **AI in 60 Minutes: What Every Leader Should Know** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-in-60-minutes-what-every-leader-should-know/) |
+| 15 | **AI Made Simple for Kids: Fun Learning with Technology** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-made-simple-for-kids-fun-learning-with-technology/) |
+| 16 | **Chief AI Officer (CAIO) Leading Enterprise AI Transformation** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chief-ai-officer-caio-leading-enterprise-ai-transformation/) |
+| 17 | **Senior Executive Program: AI, Robotics, and Systems** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/senior-executive-program-ai-robotics-and-systems/) |
+| 18 | **Ultimate Guide to Creating Presentations with PowerPoint** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-guide-to-creating-presentations-with-powerpoint/) |
+| 19 | **Adobe Premiere Pro CC Video Editing Course Beginners To Pro** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-course-beginners-to-pro/) |
+| 20 | **Ultimate Job Seeker Course - Resume, Cover Letter, Interview** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ultimate-job-seeker-course-resume-cover-letter-interview/) |
+| 21 | **Mastering Social Media Marketing: A Comprehensive Guide** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-social-media-marketing-a-comprehensive-guide/) |
+| 22 | **CapCut Mastery: From Beginner to Pro** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/capcut-mastery-from-beginner-to-pro/) |
+| 23 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 24 | **AI Literacy for All Employees** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-literacy-for-all-employees/) |
+| 25 | **Account-Based Marketing - ABM: Increase Your B2B Efficiency** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/account-based-marketing-abm-increase-your-b2b-efficiency/) |
+| 26 | **Authentic Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/authentic-leadership/) |
+| 27 | **Intentional Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/intentional-leadership/) |
+| 28 | **Workplace Stress Management Strategies** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-stress-management-strategies/) |
+| 29 | **Currency Management for Small Businesses & Corporates** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/currency-management-for-small-businesses-corporates/) |
+| 30 | **Empathy and Emotional Intelligence for Project Managers** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/empathy-and-emotional-intelligence-for-project-managers/) |
+| 31 | **Introduction to Financial Controls** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-controls/) |
+| 32 | **Financial Services - Overview of Central Banks** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-central-banks/) |
+| 33 | **Managing Social Anxiety in the Workplace** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/managing-social-anxiety-in-the-workplace/) |
+| 34 | **Financial Services - Basics of Regulation & Compliance** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-regulation-compliance/) |
+| 35 | **Financial Stewardship for Decision Makers and Leaders** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-stewardship-for-decision-makers-and-leaders/) |
+| 36 | **Financial Services - Understanding Interest Rates** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-understanding-interest-rates/) |
+| 37 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
+| 38 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
+| 39 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
+| 40 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
