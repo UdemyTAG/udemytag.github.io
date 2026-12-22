@@ -56130,5 +56130,1002 @@
       "rem": null,
       "end": "2026-12-25T08:00:00Z"
     }
+  },
+  "adobe-graphics-design-video-editing_335F5F99512EECF3E07E": {
+    "subscribers": 47642,
+    "reviews": 333,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Ben Kemp, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "mastering-javascript-and-jquery-course-beginners-to-advanced_4F4099A3B3C9CEB759C5": {
+    "subscribers": 31432,
+    "reviews": 150,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "t-shirt-design-mastery-illustrator-photoshop-and-canva_B2A63F7D662662E4B020": {
+    "subscribers": 8873,
+    "reviews": 39,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-10T09:25:00Z"
+    }
+  },
+  "the-complete-google-forms-course-mastering-google-forms_9786C5022FED0E2CB9FA": {
+    "subscribers": 22177,
+    "reviews": 204,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "c-c-php-java-complete-guide-to-modern-programming_956B8D1A780B08B179CE": {
+    "subscribers": 20548,
+    "reviews": 156,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-09T09:48:00Z"
+    }
+  },
+  "social-media-graphics-design-and-video-editing-with-canva_0202C72C6D81A6B8A377": {
+    "subscribers": 17332,
+    "reviews": 166,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "web-design-for-beginner-to-advanced_8F8B5980A5CB473C1876": {
+    "subscribers": 44833,
+    "reviews": 710,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Manuel Tudu",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "essential-excel-for-beginner-to-advanced_FA5EE14D33F3100E7231": {
+    "subscribers": 54332,
+    "reviews": 1392,
+    "rating": "3.9",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Tech Bunny, Zechariah Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "capcut-mastery-create-stunning-social-media-videos_B4C4FD08B8D0D9174E17": {
+    "subscribers": 24997,
+    "reviews": 190,
+    "rating": "4.1",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Learnify IT",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "the-ultimate-c-bootcamp-build-modern-web-api-apps_9045D5559E7A664670FB": {
+    "subscribers": 6444,
+    "reviews": 30,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-04T05:48:00Z"
+    }
+  },
+  "hands-on-r-programming-build-real-world-data-projects_2C40A1739E74D6EA4C6B": {
+    "subscribers": 5674,
+    "reviews": 16,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 67,
+      "end": "2027-01-04T05:48:00Z"
+    }
+  },
+  "master-mongodb-cloud-based-nosql-database-management_9361D47EB2E39AFBC1B2": {
+    "subscribers": 8618,
+    "reviews": 45,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Brighter Futures Hub",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2027-01-04T05:48:00Z"
+    }
+  },
+  "php-with-mysql-2023-build-amazing-streaming-service_PHPSTREAMING64": {
+    "subscribers": 29002,
+    "reviews": 139,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "microsoft-word-essential-training-master-the-basics-to-pro_95BD3BC5A6E8CDB78B6E": {
+    "subscribers": 21140,
+    "reviews": 219,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": 10,
+      "rem": 7,
+      "end": "2026-12-27T06:44:00Z"
+    }
+  },
+  "apis-in-php-php-rest-api-crash-course-2026_PHPRESTAPI40": {
+    "subscribers": 3083,
+    "reviews": 7,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "canva-masterclass-social-media-t-shirt-video-edit-motion_845061501BF1A86B04E7": {
+    "subscribers": 30869,
+    "reviews": 294,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "microsoft-office-mastery-learn-word-excel-and-powerpoint_02CA126E82F0206B4659": {
+    "subscribers": 27830,
+    "reviews": 611,
+    "rating": "4.5",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "adobe-premiere-pro-101-learn-editing-effects-transitions_EABC8C6C04C69D4D4D23": {
+    "subscribers": 3746,
+    "reviews": 9,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "master-programming-with-c-and-c-from-beginner-to-advanced_5FE529B2978B2428CC65": {
+    "subscribers": 3899,
+    "reviews": 13,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Logic Labs",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "time-management-energy-optimization-for-peak-productivity_62E45A933D777B2BC422": {
+    "subscribers": 3033,
+    "reviews": 9,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Academy of Genius Graduates",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-07T04:37:00Z"
+    }
+  },
+  "master-filmora-editing-motion-graphics-and-color-grading_93A1AFAA1F058E88A7A6": {
+    "subscribers": 23044,
+    "reviews": 105,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "the-complete-da-vinci-resolve-course-beginner-to-filmmaker_9BBCFD2FEECC07CF0A1B": {
+    "subscribers": 27045,
+    "reviews": 170,
+    "rating": "3.3",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ultimate-youtube-blueprint-proven-tactics-channel-success_FA675CCDD6D06CD8EE0A": {
+    "subscribers": 29238,
+    "reviews": 173,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Sayman Creative Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "mastering-5s-a-complete-guide-with-hands-on-training_024E75E952BE9EE12C17": {
+    "subscribers": 7481,
+    "reviews": 71,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Randhir Singh",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-22T10:32:00Z"
+    }
+  },
+  "ai-for-product-management-innovation_DECFREE": {
+    "subscribers": 17552,
+    "reviews": 839,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "the-complete-cv-writing-tailoring-masterclass_DECFREE": {
+    "subscribers": 14129,
+    "reviews": 95,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 68,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "interview-resume-mastery-from-resume-to-job-offer_DECFREE": {
+    "subscribers": 9899,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "ai-for-business-analysts_DECFREE": {
+    "subscribers": 11630,
+    "reviews": 271,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "interview-cv-mastery-from-cv-to-job-offer_DECFREE": {
+    "subscribers": 11388,
+    "reviews": 77,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "chatgpt-for-product-managers_DECFREE": {
+    "subscribers": 9546,
+    "reviews": 56,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "build-product-management-deliverable-portfolio-using-chatgpt-o_DECFREE": {
+    "subscribers": 5056,
+    "reviews": 40,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 58,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "complete-resume-masterclass-for-developers-using-chatgpt_DECFREE": {
+    "subscribers": 1326,
+    "reviews": 25,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Codestars • over 2.7 million students worldwide!, Tony McBride, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "chatgpt-and-generative-ai-in-business-management-marketing_DECFREE": {
+    "subscribers": 43006,
+    "reviews": 450,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 20,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "product-management-using-chatgpt_DECFREE": {
+    "subscribers": 14629,
+    "reviews": 356,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "interview-mastery-land-the-offer_DECFREE": {
+    "subscribers": 8766,
+    "reviews": 39,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "professional-certificate-in-agile-and-scrum_DECFREE": {
+    "subscribers": 40396,
+    "reviews": 811,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 27,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "product-owner-certification-agileenterprisecoach_DECFREE": {
+    "subscribers": 17083,
+    "reviews": 210,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "presentations-with-chatgpt_DECFREE": {
+    "subscribers": 24185,
+    "reviews": 474,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 73,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "agile-coach-certification_DECFREE": {
+    "subscribers": 15787,
+    "reviews": 197,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "powerpoint-business-presentations-with-chatgpt-generative-ai_DECFREE": {
+    "subscribers": 25254,
+    "reviews": 409,
+    "rating": "4.4",
+    "price": "$27.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "presentation-expert-ai-gpt-pitch-decks-business-speech_DECFREE": {
+    "subscribers": 22560,
+    "reviews": 127,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "scrum-master-certification-exam-prep_DECFREE": {
+    "subscribers": 14453,
+    "reviews": 92,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "chatgpt-for-product-management-innovation-aece_DECFREE": {
+    "subscribers": 20831,
+    "reviews": 383,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 70,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "presentations-with-chatgpt-aece_DECFREE": {
+    "subscribers": 19510,
+    "reviews": 160,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 38,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "agile-trainer-certification_DECFREE": {
+    "subscribers": 15365,
+    "reviews": 140,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "product-owner-certification-exam-prep_DECFREE": {
+    "subscribers": 9874,
+    "reviews": 35,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 85,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "agile-fundamentals-certification_DECFREE": {
+    "subscribers": 26443,
+    "reviews": 280,
+    "rating": "4.6",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 75,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "safe-general-overview-course-aece_DECFREE": {
+    "subscribers": 9758,
+    "reviews": 338,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "build-product-management-deliverable-portfolio-using-chatgpt_DECFREE": {
+    "subscribers": 42428,
+    "reviews": 555,
+    "rating": "4.5",
+    "price": "$24.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 65,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "chatgpt-for-product-management-innovation-aec_DECFREE": {
+    "subscribers": 39780,
+    "reviews": 417,
+    "rating": "4.7",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 71,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "master-agile-scrum-basics_DECFREE": {
+    "subscribers": 37022,
+    "reviews": 489,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "chatgpt-for-product-management_DECFREE": {
+    "subscribers": 39738,
+    "reviews": 526,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "overview-agile-framework_DECFREE": {
+    "subscribers": 23650,
+    "reviews": 867,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "professional-diploma-in-agile-and-scrum_DECFREE": {
+    "subscribers": 28308,
+    "reviews": 387,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-01-21T19:44:00Z"
+    }
+  },
+  "agile-trainer-certification-i_DECFREE": {
+    "subscribers": 219,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 59,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "chatgpt-for-product-owners_DECFREE": {
+    "subscribers": 10114,
+    "reviews": 100,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "ai-for-product-management-innovation-r_DECFREE": {
+    "subscribers": 7763,
+    "reviews": 257,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "ai-for-business-analysts-z_DECFREE": {
+    "subscribers": 4723,
+    "reviews": 147,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "safe-product-owner_DECFREE": {
+    "subscribers": 1699,
+    "reviews": 136,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "leading-safe_DECFREE": {
+    "subscribers": 2053,
+    "reviews": 170,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "ai-for-scrum-masters_DECFREE": {
+    "subscribers": 1523,
+    "reviews": 100,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "build-product-management-deliverable-portfolio-using-chatgpt-aec_DECFREE": {
+    "subscribers": 21340,
+    "reviews": 219,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "safe-rte_DECFREE": {
+    "subscribers": 1113,
+    "reviews": 38,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 51,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "safe-product-management_DECFREE": {
+    "subscribers": 1122,
+    "reviews": 32,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "safe-scaled-agile-framework-overview_DECFREE": {
+    "subscribers": 1066,
+    "reviews": 62,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 47,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "a-csm-advanced-certified-scrum-master_DECFREE": {
+    "subscribers": 20614,
+    "reviews": 908,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "chatgpt-for-product-management-innovation-h_DECFREE": {
+    "subscribers": 23899,
+    "reviews": 275,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 82,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "complete-social-media-video-editing-masterclass-zero-to-hero_2E407452591A79F0741D": {
+    "subscribers": 15016,
+    "reviews": 81,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-22T11:22:00Z"
+    }
+  },
+  "safe-general-overview-course_DECFREE": {
+    "subscribers": 12848,
+    "reviews": 285,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-21T19:43:00Z"
+    }
+  },
+  "video-editing-with-chatgpt-adobe-premiere-pro-canva-capcut_1D99161FD1BD4CB32944": {
+    "subscribers": 13540,
+    "reviews": 46,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "all-in-one-video-editing-master-in-capcut-premiere-pro-canva_661D64EC08E2C8E57188": {
+    "subscribers": 12442,
+    "reviews": 76,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "complete-data-science-machine-learning-course_FAC97DAB8FD83DC58453": {
+    "subscribers": 13879,
+    "reviews": 206,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "facial-recognition-using-yolov7-deep-learning-project_5547B5C8124033FCB801": {
+    "subscribers": 10299,
+    "reviews": 62,
+    "rating": "4.0",
+    "price": "$27.99",
+    "isFree": true,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-22T16:31:00Z"
+    }
+  },
+  "complete-microsoft-office-word-excel-powerpoint-google-sheet_8EF99A20EAAAA6067BEE": {
+    "subscribers": 14552,
+    "reviews": 219,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sustoab Soren",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "brain-tumor-detection-using-yolov8-complete-project_3D789BDFC36F867E95F0": {
+    "subscribers": 5865,
+    "reviews": 180,
+    "rating": "4.1",
+    "price": "$29.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "5-days-5-machine-learning-projects-from-scratch_C90B0AF2089D1E65A31F": {
+    "subscribers": 4857,
+    "reviews": 22,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": 100,
+      "rem": 26,
+      "end": "2027-01-22T16:30:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185LF49E67": {
+    "subscribers": 9630,
+    "reviews": 206,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
   }
 }
