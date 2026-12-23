@@ -57127,5 +57127,53 @@
     "isFree": false,
     "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
     "campaign": null
+  },
+  "ethics-bias-trust-in-ai_DECFREE01": {
+    "subscribers": 2254,
+    "reviews": 2,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "School of AI",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-02T00:00:00Z"
+    }
+  },
+  "handling-sensitive-information-in-caregiving_BA62AC21A378557A8512": {
+    "subscribers": 2334,
+    "reviews": 9,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Global Skills Network",
+    "campaign": {
+      "max": 100,
+      "rem": 50,
+      "end": "2027-01-22T17:50:00Z"
+    }
+  },
+  "essential-workplace-first-aid-skills-for-employee-safety_F64CA101BAC3E27A2CC5": {
+    "subscribers": 998,
+    "reviews": 10,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Gilman Ahmed Chowdhury",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-22T17:47:00Z"
+    }
+  },
+  "ai-use-cases-across-industries_DECFREE03": {
+    "subscribers": 2352,
+    "reviews": 1,
+    "rating": "4.0",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
   }
 }

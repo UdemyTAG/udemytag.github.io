@@ -1,72 +1,94 @@
 [
   {
-    "id": "course-3",
-    "slug": "t-shirt-design-mastery-illustrator-photoshop-and-canva",
-    "title": "T-Shirt Design Mastery: Illustrator, Photoshop and Canva",
-    "url": "https://www.udemy.com/course/t-shirt-design-mastery-illustrator-photoshop-and-canva/?couponCode=B2A63F7D662662E4B020",
-    "image": "https://img-c.udemycdn.com/course/240x135/6038346_b339_4.jpg",
-    "category": "Design",
-    "coupon": "B2A63F7D662662E4B020",
-    "instructor": "Click Learning",
+    "id": "course-1",
+    "slug": "ethics-bias-trust-in-ai",
+    "title": "Ethics, Bias & Trust in AI",
+    "url": "https://www.udemy.com/course/ethics-bias-trust-in-ai/?couponCode=DECFREE01",
+    "image": "https://img-c.udemycdn.com/course/240x135/7194045_94f4.jpg",
+    "category": "Development",
+    "coupon": "DECFREE01",
+    "instructor": "School of AI",
     "originalPrice": "$19.99",
     "discountPrice": "Free",
-    "rating": "3.3",
-    "subscribers": 8873,
-    "reviews": 39,
+    "rating": "4.7",
+    "subscribers": 2254,
+    "reviews": 2,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 56,
+    "quota": 100,
+    "remainingSlots": 44,
+    "description": "Build ethical AI product judgment to reduce bias, protect trust, and lead responsible AI decisions.",
+    "expiryDate": "23/12/2026 5:52:19"
+  },
+  {
+    "id": "course-2",
+    "slug": "handling-sensitive-information-in-caregiving",
+    "title": "Handling Sensitive Information in Caregiving",
+    "url": "https://www.udemy.com/course/handling-sensitive-information-in-caregiving/?couponCode=BA62AC21A378557A8512",
+    "image": "https://img-c.udemycdn.com/course/240x135/6767315_6b9b.jpg",
+    "category": "Development",
+    "coupon": "BA62AC21A378557A8512",
+    "instructor": "Global Skills Network",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.7",
+    "subscribers": 2334,
+    "reviews": 9,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 50,
+    "quota": 100,
+    "remainingSlots": 50,
+    "description": "Protect patient data with best practices in confidentiality, consent, GDPR compliance, data security, and cybersecurity",
+    "expiryDate": "23/12/2026 5:52:19"
+  },
+  {
+    "id": "course-3",
+    "slug": "quantum-computing-for-decision-makers-executive-essentials",
+    "title": "Quantum Computing for Decision Makers: Executive Essentials",
+    "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE03",
+    "image": "https://img-c.udemycdn.com/course/240x135/6616381_436e_6.jpg",
+    "category": "Development",
+    "coupon": "DECFREE03",
+    "instructor": "School of AI",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 14305,
+    "reviews": 369,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 13,
+    "quota": 100,
+    "remainingSlots": 87,
+    "description": "What Every Business Leader Needs to Know About Quantum Computing",
+    "expiryDate": "23/12/2026 5:52:19"
+  },
+  {
+    "id": "course-4",
+    "slug": "emergency-first-aid-fire-safety-training-for-workplace",
+    "title": "Emergency First Aid & Fire Safety Training for Workplace",
+    "url": "https://www.udemy.com/course/essential-workplace-first-aid-skills-for-employee-safety/?couponCode=F64CA101BAC3E27A2CC5",
+    "image": "https://img-c.udemycdn.com/course/240x135/7052131_e471_2.jpg",
+    "category": "Development",
+    "coupon": "F64CA101BAC3E27A2CC5",
+    "instructor": "Gilman Ahmed Chowdhury",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.9",
+    "subscribers": 998,
+    "reviews": 10,
     "isFree": true,
     "isExpired": false,
     "claimedCount": 94,
     "quota": 100,
     "remainingSlots": 6,
-    "description": "Design Unique and Eye-Catching T-Shirts using Illustrator, Photoshop and Canva",
-    "expiryDate": "22/12/2026 23:34:21"
+    "description": "Short and precise | Bite-sized content | Easy to Learn Workplace Essential Training in one place",
+    "expiryDate": "23/12/2026 5:52:19"
   },
   {
-    "id": "course-5",
-    "slug": "c-c-php-java-complete-guide-to-modern-programming",
-    "title": "C, C++, PHP & Java: Complete Guide to Modern Programming",
-    "url": "https://www.udemy.com/course/c-c-php-java-complete-guide-to-modern-programming/?couponCode=956B8D1A780B08B179CE",
-    "image": "https://img-c.udemycdn.com/course/240x135/6132141_520f_2.jpg",
-    "category": "Development",
-    "coupon": "956B8D1A780B08B179CE",
-    "instructor": "Sara Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 20548,
-    "reviews": 156,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 78,
-    "quota": 100,
-    "remainingSlots": 22,
-    "description": "Learn to Build Robust Applications by Mastering C, C++, PHP, and Java in This Complete Guide to Modern Programming",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-10",
-    "slug": "the-ultimate-c-bootcamp-build-modern-web-api-apps",
-    "title": "The Ultimate C# Bootcamp: Build Modern Web & API Apps",
-    "url": "https://www.udemy.com/course/the-ultimate-c-bootcamp-build-modern-web-api-apps/?couponCode=9045D5559E7A664670FB",
-    "image": "https://img-c.udemycdn.com/course/240x135/6759675_85fa.jpg",
-    "category": "Development",
-    "coupon": "9045D5559E7A664670FB",
-    "instructor": "Brighter Futures Hub",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "3.7",
-    "subscribers": 6444,
-    "reviews": 30,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 43,
-    "quota": 100,
-    "remainingSlots": 57,
-    "description": "Become a confident C# developer by creating scalable, secure, and real world web applications.",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-11",
+    "id": "course-6",
     "slug": "hands-on-r-programming-build-real-world-data-projects",
     "title": "Hands-On R Programming: Build Real World Data Projects",
     "url": "https://www.udemy.com/course/hands-on-r-programming-build-real-world-data-projects/?couponCode=2C40A1739E74D6EA4C6B",
@@ -88,7 +110,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-12",
+    "id": "course-7",
     "slug": "master-mongodb-cloud-based-nosql-database-management",
     "title": "Master MongoDB: Cloud Based NoSQL Database Management",
     "url": "https://www.udemy.com/course/master-mongodb-cloud-based-nosql-database-management/?couponCode=9361D47EB2E39AFBC1B2",
@@ -110,7 +132,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-14",
+    "id": "course-9",
     "slug": "microsoft-word-essential-training-master-the-basics-to-pro",
     "title": "Microsoft Word Essential Training: Master the Basics to Pro",
     "url": "https://www.udemy.com/course/microsoft-word-essential-training-master-the-basics-to-pro/?couponCode=95BD3BC5A6E8CDB78B6E",
@@ -132,7 +154,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-20",
+    "id": "course-12",
     "slug": "time-management-energy-optimization-for-peak-productivity",
     "title": "Time Management & Energy Optimization for Peak Productivity",
     "url": "https://www.udemy.com/course/time-management-energy-optimization-for-peak-productivity/?couponCode=62E45A933D777B2BC422",
@@ -154,7 +176,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-24",
+    "id": "course-16",
     "slug": "mastering-5s-a-complete-guide-with-hands-on-training",
     "title": "Mastering 5S: A Complete Guide with Hands-On Training",
     "url": "https://www.udemy.com/course/mastering-5s-a-complete-guide-with-hands-on-training/?couponCode=024E75E952BE9EE12C17",
@@ -176,7 +198,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-25",
+    "id": "course-17",
     "slug": "ai-for-product-management-innovation",
     "title": "AI for Product Management & Innovation",
     "url": "https://www.udemy.com/course/ai-for-product-management-innovation/?couponCode=DECFREE",
@@ -198,7 +220,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-26",
+    "id": "course-18",
     "slug": "the-complete-cv-writing-tailoring-masterclass",
     "title": "The Complete CV Writing & Tailoring Masterclass",
     "url": "https://www.udemy.com/course/the-complete-cv-writing-tailoring-masterclass/?couponCode=DECFREE",
@@ -220,7 +242,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-27",
+    "id": "course-19",
     "slug": "interview-resume-mastery-from-resume-to-job-offer",
     "title": "Interview & Resume Mastery: From Resume to Job Offer",
     "url": "https://www.udemy.com/course/interview-resume-mastery-from-resume-to-job-offer/?couponCode=DECFREE",
@@ -242,7 +264,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-28",
+    "id": "course-20",
     "slug": "ai-for-business-analysts",
     "title": "AI for Business Analysts",
     "url": "https://www.udemy.com/course/ai-for-business-analysts/?couponCode=DECFREE",
@@ -264,7 +286,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-29",
+    "id": "course-21",
     "slug": "interview-cv-mastery-from-cv-to-job-offer",
     "title": "Interview & CV Mastery: From CV to Job Offer",
     "url": "https://www.udemy.com/course/interview-cv-mastery-from-cv-to-job-offer/?couponCode=DECFREE",
@@ -286,7 +308,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-30",
+    "id": "course-22",
     "slug": "chatgpt-for-product-management",
     "title": "ChatGPT for Product Management",
     "url": "https://www.udemy.com/course/chatgpt-for-product-managers/?couponCode=DECFREE",
@@ -308,7 +330,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-31",
+    "id": "course-23",
     "slug": "build-product-management-deliverable-portfolio-using-chatgpt",
     "title": "Build Product Management deliverable portfolio using ChatGPT",
     "url": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt-o/?couponCode=DECFREE",
@@ -330,7 +352,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-33",
+    "id": "course-24",
     "slug": "chatgpt-and-generative-ai-in-business-management-marketing",
     "title": "ChatGPT and Generative AI in Business, Management, Marketing",
     "url": "https://www.udemy.com/course/chatgpt-and-generative-ai-in-business-management-marketing/?couponCode=DECFREE",
@@ -352,7 +374,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-34",
+    "id": "course-25",
     "slug": "ai-for-product-managers",
     "title": "AI for Product Managers",
     "url": "https://www.udemy.com/course/product-management-using-chatgpt/?couponCode=DECFREE",
@@ -374,7 +396,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-35",
+    "id": "course-26",
     "slug": "interview-mastery-land-the-offer",
     "title": "Interview Mastery: Land the Offer",
     "url": "https://www.udemy.com/course/interview-mastery-land-the-offer/?couponCode=DECFREE",
@@ -396,7 +418,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-36",
+    "id": "course-27",
     "slug": "professional-certificate-in-agile-and-scrum",
     "title": "Professional Certificate in Agile and SCRUM",
     "url": "https://www.udemy.com/course/professional-certificate-in-agile-and-scrum/?couponCode=DECFREE",
@@ -418,7 +440,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-37",
+    "id": "course-28",
     "slug": "product-owner-certification",
     "title": "Product Owner Certification",
     "url": "https://www.udemy.com/course/product-owner-certification-agileenterprisecoach/?couponCode=DECFREE",
@@ -440,7 +462,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-38",
+    "id": "course-29",
     "slug": "presentations-with-chatgpt",
     "title": "Presentations with ChatGPT",
     "url": "https://www.udemy.com/course/presentations-with-chatgpt/?couponCode=DECFREE",
@@ -462,7 +484,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-39",
+    "id": "course-30",
     "slug": "agile-coach-certification",
     "title": "Agile Coach Certification",
     "url": "https://www.udemy.com/course/agile-coach-certification/?couponCode=DECFREE",
@@ -484,7 +506,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-40",
+    "id": "course-31",
     "slug": "powerpoint-business-presentations-with-chatgpt-generative-ai",
     "title": "PowerPoint Business Presentations with ChatGPT Generative AI",
     "url": "https://www.udemy.com/course/powerpoint-business-presentations-with-chatgpt-generative-ai/?couponCode=DECFREE",
@@ -506,7 +528,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-41",
+    "id": "course-32",
     "slug": "presentation-expert-ai-gpt-pitch-decks-business-speech",
     "title": "Presentation Expert: AI & GPT, Pitch Decks, Business Speech",
     "url": "https://www.udemy.com/course/presentation-expert-ai-gpt-pitch-decks-business-speech/?couponCode=DECFREE",
@@ -528,7 +550,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-42",
+    "id": "course-33",
     "slug": "scrum-master-certification-prep",
     "title": "Scrum Master Certification Prep",
     "url": "https://www.udemy.com/course/scrum-master-certification-exam-prep/?couponCode=DECFREE",
@@ -550,7 +572,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-43",
+    "id": "course-34",
     "slug": "chatgpt-for-product-management-innovation",
     "title": "ChatGPT for Product Management & Innovation",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management-innovation-aece/?couponCode=DECFREE",
@@ -572,7 +594,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-44",
+    "id": "course-35",
     "slug": "presentations-with-chatgpt-2",
     "title": "Presentations with ChatGPT",
     "url": "https://www.udemy.com/course/presentations-with-chatgpt-aece/?couponCode=DECFREE",
@@ -594,7 +616,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-45",
+    "id": "course-36",
     "slug": "agile-trainer-certification",
     "title": "Agile Trainer Certification",
     "url": "https://www.udemy.com/course/agile-trainer-certification/?couponCode=DECFREE",
@@ -616,7 +638,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-46",
+    "id": "course-37",
     "slug": "product-owner-exam-prep",
     "title": "Product Owner Exam Prep",
     "url": "https://www.udemy.com/course/product-owner-certification-exam-prep/?couponCode=DECFREE",
@@ -638,7 +660,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-47",
+    "id": "course-38",
     "slug": "agile-fundamentals-certification",
     "title": "Agile Fundamentals Certification",
     "url": "https://www.udemy.com/course/agile-fundamentals-certification/?couponCode=DECFREE",
@@ -660,7 +682,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-48",
+    "id": "course-39",
     "slug": "safe-6-0-fundamentals-scaled-agile-framework-safe-basics",
     "title": "SAFe 6.0 Fundamentals: Scaled Agile Framework (SAFe) Basics",
     "url": "https://www.udemy.com/course/safe-general-overview-course-aece/?couponCode=DECFREE",
@@ -682,7 +704,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-49",
+    "id": "course-40",
     "slug": "chatgpt-for-business-analysts",
     "title": "ChatGPT for Business Analysts",
     "url": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt/?couponCode=DECFREE",
@@ -704,7 +726,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-50",
+    "id": "course-41",
     "slug": "chatgpt-for-product-management-innovation-2",
     "title": "ChatGPT for Product Management & Innovation",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management-innovation-aec/?couponCode=DECFREE",
@@ -726,7 +748,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-51",
+    "id": "course-42",
     "slug": "master-agile-scrum-basics",
     "title": "Master Agile & Scrum Basics",
     "url": "https://www.udemy.com/course/master-agile-scrum-basics/?couponCode=DECFREE",
@@ -748,7 +770,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-52",
+    "id": "course-43",
     "slug": "chatgpt-for-product-management-2",
     "title": "ChatGPT for Product Management",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management/?couponCode=DECFREE",
@@ -770,7 +792,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-53",
+    "id": "course-44",
     "slug": "agile-overview",
     "title": "Agile Overview",
     "url": "https://www.udemy.com/course/overview-agile-framework/?couponCode=DECFREE",
@@ -792,7 +814,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-54",
+    "id": "course-45",
     "slug": "professional-diploma-in-agile-and-scrum",
     "title": "Professional Diploma in Agile and Scrum",
     "url": "https://www.udemy.com/course/professional-diploma-in-agile-and-scrum/?couponCode=DECFREE",
@@ -814,7 +836,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-55",
+    "id": "course-46",
     "slug": "agile-trainer-certification-2",
     "title": "Agile Trainer Certification",
     "url": "https://www.udemy.com/course/agile-trainer-certification-i/?couponCode=DECFREE",
@@ -836,7 +858,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-56",
+    "id": "course-47",
     "slug": "chatgpt-for-product-management-3",
     "title": "ChatGPT for Product Management",
     "url": "https://www.udemy.com/course/chatgpt-for-product-owners/?couponCode=DECFREE",
@@ -858,7 +880,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-57",
+    "id": "course-48",
     "slug": "ai-for-product-management-innovation-2",
     "title": "AI for Product Management & Innovation",
     "url": "https://www.udemy.com/course/ai-for-product-management-innovation-r/?couponCode=DECFREE",
@@ -880,7 +902,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-58",
+    "id": "course-49",
     "slug": "ai-for-business-analysts-2",
     "title": "AI for Business Analysts",
     "url": "https://www.udemy.com/course/ai-for-business-analysts-z/?couponCode=DECFREE",
@@ -902,7 +924,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-59",
+    "id": "course-50",
     "slug": "safe-product-owner",
     "title": "SAFe Product Owner",
     "url": "https://www.udemy.com/course/safe-product-owner/?couponCode=DECFREE",
@@ -924,7 +946,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-60",
+    "id": "course-51",
     "slug": "leading-safe",
     "title": "Leading SAFe",
     "url": "https://www.udemy.com/course/leading-safe/?couponCode=DECFREE",
@@ -946,7 +968,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-62",
+    "id": "course-53",
     "slug": "build-product-management-deliverable-portfolio-using-chatgpt-2",
     "title": "Build Product Management deliverable portfolio using ChatGPT",
     "url": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt-aec/?couponCode=DECFREE",
@@ -968,7 +990,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-63",
+    "id": "course-54",
     "slug": "safe-rte",
     "title": "SAFe RTE",
     "url": "https://www.udemy.com/course/safe-rte/?couponCode=DECFREE",
@@ -990,7 +1012,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-64",
+    "id": "course-55",
     "slug": "safe-product-management",
     "title": "SAFe Product Management",
     "url": "https://www.udemy.com/course/safe-product-management/?couponCode=DECFREE",
@@ -1012,7 +1034,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-65",
+    "id": "course-56",
     "slug": "safe-scaled-agile-framework-overview",
     "title": "SAFe (Scaled Agile Framework) Overview",
     "url": "https://www.udemy.com/course/safe-scaled-agile-framework-overview/?couponCode=DECFREE",
@@ -1034,7 +1056,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-66",
+    "id": "course-57",
     "slug": "product-owner-certification-2",
     "title": "Product Owner Certification",
     "url": "https://www.udemy.com/course/a-csm-advanced-certified-scrum-master/?couponCode=DECFREE",
@@ -1056,7 +1078,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-67",
+    "id": "course-58",
     "slug": "chatgpt-for-product-owners",
     "title": "ChatGPT for Product Owners",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management-innovation-h/?couponCode=DECFREE",
@@ -1078,7 +1100,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-68",
+    "id": "course-59",
     "slug": "complete-social-media-video-editing-masterclass-zero-to-hero",
     "title": "Complete Social Media Video Editing MasterClass Zero to Hero",
     "url": "https://www.udemy.com/course/complete-social-media-video-editing-masterclass-zero-to-hero/?couponCode=2E407452591A79F0741D",
@@ -1100,7 +1122,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-69",
+    "id": "course-60",
     "slug": "safe-general-overview-course",
     "title": "SAFe®: General Overview course",
     "url": "https://www.udemy.com/course/safe-general-overview-course/?couponCode=DECFREE",
@@ -1122,7 +1144,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-73",
+    "id": "course-62",
     "slug": "facial-recognition-using-yolov7-deep-learning-project",
     "title": "Facial Recognition Using YOLOv7 Deep Learning Project",
     "url": "https://www.udemy.com/course/facial-recognition-using-yolov7-deep-learning-project/?couponCode=5547B5C8124033FCB801",
@@ -1144,7 +1166,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-76",
+    "id": "course-64",
     "slug": "5-days-5-machine-learning-projects-from-scratch",
     "title": "5 Days 5 Machine Learning Projects From Scratch",
     "url": "https://www.udemy.com/course/5-days-5-machine-learning-projects-from-scratch/?couponCode=C90B0AF2089D1E65A31F",
@@ -1166,183 +1188,29 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-81",
-    "slug": "postgraduate-diploma-in-supply-chain-engineering-management",
-    "title": "Postgraduate Diploma in Supply Chain Engineering Management",
-    "url": "https://www.udemy.com/course/pgdinscem/?couponCode=DCE942E067FA94A5894B",
-    "image": "https://img-c.udemycdn.com/course/240x135/6669423_321e_2.jpg",
-    "category": "Business",
-    "coupon": "DCE942E067FA94A5894B",
-    "instructor": "Md. Aliful Islam",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.4",
-    "subscribers": 3505,
-    "reviews": 34,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 93,
-    "quota": 100,
-    "remainingSlots": 7,
-    "description": "Master Advanced Supply Chain Design, Logistics Engineering, Process Optimization, Analytics and Technology Integration",
-    "expiryDate": "22/12/2026 13:08:55"
-  },
-  {
-    "id": "course-1",
-    "slug": "essential-photoshop-course-beginner-to-intermediate",
-    "title": "Essential Photoshop Course Beginner to Intermediate",
-    "url": "https://www.udemy.com/course/adobe-graphics-design-video-editing/?couponCode=335F5F99512EECF3E07E",
-    "image": "https://img-c.udemycdn.com/course/240x135/5048144_f746_3.jpg",
-    "category": "Design",
-    "coupon": "335F5F99512EECF3E07E",
-    "instructor": "Ben Kemp, Zechariah Tech",
-    "originalPrice": "$44.99",
-    "discountPrice": "$44.99",
-    "rating": "4.4",
-    "subscribers": 47642,
-    "reviews": 333,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn Photoshop Layer, Color, Tools, Adjustment, Blur, Retouch",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-2",
-    "slug": "mastering-javascript-and-jquery-course-beginners-to-advanced",
-    "title": "Mastering JavaScript and jQuery Course Beginners to Advanced",
-    "url": "https://www.udemy.com/course/mastering-javascript-and-jquery-course-beginners-to-advanced/?couponCode=4F4099A3B3C9CEB759C5",
-    "image": "https://img-c.udemycdn.com/course/240x135/5652818_10f1_2.jpg",
+    "id": "course-5",
+    "slug": "ai-use-cases-across-industries",
+    "title": "AI Use Cases Across Industries",
+    "url": "https://www.udemy.com/course/ai-use-cases-across-industries/?couponCode=DECFREE03",
+    "image": "https://img-c.udemycdn.com/course/240x135/7193985_e15f.jpg",
     "category": "Development",
-    "coupon": "4F4099A3B3C9CEB759C5",
-    "instructor": "Sara Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.4",
-    "subscribers": 31432,
-    "reviews": 150,
+    "coupon": "DECFREE03",
+    "instructor": "School of AI",
+    "originalPrice": "$11.99",
+    "discountPrice": "$11.99",
+    "rating": "4.0",
+    "subscribers": 2352,
+    "reviews": 1,
     "isFree": false,
     "isExpired": true,
     "claimedCount": 100,
     "quota": 100,
     "remainingSlots": 0,
-    "description": "Create Dynamic Interactive Website With  JavaScript & jQuery Coding.",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-4",
-    "slug": "the-complete-google-forms-course-mastering-google-forms",
-    "title": "The Complete Google Forms Course - Mastering Google Forms",
-    "url": "https://www.udemy.com/course/the-complete-google-forms-course-mastering-google-forms/?couponCode=9786C5022FED0E2CB9FA",
-    "image": "https://img-c.udemycdn.com/course/240x135/5638900_8e10.jpg",
-    "category": "Development",
-    "coupon": "9786C5022FED0E2CB9FA",
-    "instructor": "Click Learning",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "3.6",
-    "subscribers": 22177,
-    "reviews": 204,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "The Most Complete Google Forms Course. A Useful Skill For Teachers, Student, Employees, Business And Everyone!",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-6",
-    "slug": "social-media-graphics-design-and-video-editing-with-canva",
-    "title": "Social Media Graphics Design and Video Editing with Canva",
-    "url": "https://www.udemy.com/course/social-media-graphics-design-and-video-editing-with-canva/?couponCode=0202C72C6D81A6B8A377",
-    "image": "https://img-c.udemycdn.com/course/240x135/6038488_d144_5.jpg",
-    "category": "Design",
-    "coupon": "0202C72C6D81A6B8A377",
-    "instructor": "Click Learning",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.1",
-    "subscribers": 17332,
-    "reviews": 166,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Social Media Graphics Design and Video Editing with Canva. Take your social media presence to the next level with Canva!",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-7",
-    "slug": "web-design-course-for-beginner-to-advanced",
-    "title": "Web Design Course For Beginner to Advanced",
-    "url": "https://www.udemy.com/course/web-design-for-beginner-to-advanced/?couponCode=8F8B5980A5CB473C1876",
-    "image": "https://img-c.udemycdn.com/course/240x135/5026508_76f2_2.jpg",
-    "category": "Development",
-    "coupon": "8F8B5980A5CB473C1876",
-    "instructor": "Manuel Tudu",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.3",
-    "subscribers": 44833,
-    "reviews": 710,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn Elements, Attributes, Headings, Paragraphs, Styles, Responsive, Iframes, Images, Colors, Box Model, Class",
-    "expiryDate": "22/12/2026 23:34:21"
+    "description": "Patterns that repeat across sectors",
+    "expiryDate": "23/12/2026 5:52:19"
   },
   {
     "id": "course-8",
-    "slug": "essential-microsoft-excel-from-beginner-to-advance-level",
-    "title": "Essential Microsoft Excel from Beginner to Advance level",
-    "url": "https://www.udemy.com/course/essential-excel-for-beginner-to-advanced/?couponCode=FA5EE14D33F3100E7231",
-    "image": "https://img-c.udemycdn.com/course/240x135/5002062_aa6a.jpg",
-    "category": "Business",
-    "coupon": "FA5EE14D33F3100E7231",
-    "instructor": "Tech Bunny, Zechariah Tech",
-    "originalPrice": "$54.99",
-    "discountPrice": "$54.99",
-    "rating": "3.9",
-    "subscribers": 54332,
-    "reviews": 1392,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Microsoft Excel Beginner to Professional. Includes Pivot Tables, Power Query, NEW Formulas,Excel Charts,Projects & More",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-9",
-    "slug": "capcut-mastery-create-stunning-social-media-videos",
-    "title": "Capcut Mastery: Create Stunning Social Media Videos",
-    "url": "https://www.udemy.com/course/capcut-mastery-create-stunning-social-media-videos/?couponCode=B4C4FD08B8D0D9174E17",
-    "image": "https://img-c.udemycdn.com/course/240x135/6285257_8aeb_3.jpg",
-    "category": "Design",
-    "coupon": "B4C4FD08B8D0D9174E17",
-    "instructor": "Learnify IT",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "4.1",
-    "subscribers": 24997,
-    "reviews": 190,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn professional video editing techniques",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-13",
     "slug": "php-with-mysql-2023-build-amazing-streaming-service",
     "title": "PHP with MySQL 2023: Build Amazing Streaming Service",
     "url": "https://www.udemy.com/course/php-with-mysql-2023-build-amazing-streaming-service/?couponCode=PHPSTREAMING64",
@@ -1364,29 +1232,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-15",
-    "slug": "apis-in-php-php-rest-api-crash-course-2026",
-    "title": "APIs in PHP: PHP Rest API Crash Course 2026",
-    "url": "https://www.udemy.com/course/apis-in-php-php-rest-api-crash-course-2026/?couponCode=PHPRESTAPI40",
-    "image": "https://img-c.udemycdn.com/course/240x135/6873679_c863_6.jpg",
-    "category": "Development",
-    "coupon": "PHPRESTAPI40",
-    "instructor": "Web Coding",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "3.5",
-    "subscribers": 3083,
-    "reviews": 7,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Build and Secure RESTful APIs with Native PHP OOP, MySQL, PDO, JSON, and Master Modern API Design",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-16",
+    "id": "course-10",
     "slug": "canva-masterclass-social-media-t-shirt-video-edit-motion",
     "title": "Canva Masterclass: Social Media, T-Shirt, Video Edit, Motion",
     "url": "https://www.udemy.com/course/canva-masterclass-social-media-t-shirt-video-edit-motion/?couponCode=845061501BF1A86B04E7",
@@ -1408,29 +1254,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-17",
-    "slug": "microsoft-office-mastery-learn-word-excel-and-powerpoint",
-    "title": "Microsoft Office Mastery Learn Word Excel and PowerPoint",
-    "url": "https://www.udemy.com/course/microsoft-office-mastery-learn-word-excel-and-powerpoint/?couponCode=02CA126E82F0206B4659",
-    "image": "https://img-c.udemycdn.com/course/240x135/5985834_0eb9_3.jpg",
-    "category": "Business",
-    "coupon": "02CA126E82F0206B4659",
-    "instructor": "Sayman Creative Institute",
-    "originalPrice": "$59.99",
-    "discountPrice": "$59.99",
-    "rating": "4.5",
-    "subscribers": 27830,
-    "reviews": 611,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn Essential Office Skills: Create Stunning Documents, Analyze Data, and Deliver Impactful Presentations",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-18",
+    "id": "course-11",
     "slug": "adobe-premiere-pro-101-learn-editing-effects-transitions",
     "title": "Adobe Premiere Pro 101: Learn Editing, Effects & Transitions",
     "url": "https://www.udemy.com/course/adobe-premiere-pro-101-learn-editing-effects-transitions/?couponCode=EABC8C6C04C69D4D4D23",
@@ -1452,29 +1276,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-19",
-    "slug": "master-programming-with-c-and-c-from-beginner-to-advanced",
-    "title": "Master Programming with C and C++: From Beginner to Advanced",
-    "url": "https://www.udemy.com/course/master-programming-with-c-and-c-from-beginner-to-advanced/?couponCode=5FE529B2978B2428CC65",
-    "image": "https://img-c.udemycdn.com/course/240x135/7007057_99c9_4.jpg",
-    "category": "Development",
-    "coupon": "5FE529B2978B2428CC65",
-    "instructor": "Logic Labs",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.6",
-    "subscribers": 3899,
-    "reviews": 13,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn C Programming, C++ Programming, OOP, Pointers, STL, and Build Real-World Applications.Total:",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-21",
+    "id": "course-13",
     "slug": "master-filmora-editing-motion-graphics-and-color-grading",
     "title": "Master Filmora: Editing, Motion Graphics, and Color Grading",
     "url": "https://www.udemy.com/course/master-filmora-editing-motion-graphics-and-color-grading/?couponCode=93A1AFAA1F058E88A7A6",
@@ -1496,7 +1298,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-22",
+    "id": "course-14",
     "slug": "the-complete-da-vinci-resolve-course-beginner-to-filmmaker",
     "title": "The Complete Da Vinci Resolve Course: Beginner to Filmmaker",
     "url": "https://www.udemy.com/course/the-complete-da-vinci-resolve-course-beginner-to-filmmaker/?couponCode=9BBCFD2FEECC07CF0A1B",
@@ -1518,7 +1320,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-23",
+    "id": "course-15",
     "slug": "ultimate-youtube-blueprint-proven-tactics-channel-success",
     "title": "Ultimate YouTube Blueprint: Proven Tactics Channel Success",
     "url": "https://www.udemy.com/course/ultimate-youtube-blueprint-proven-tactics-channel-success/?couponCode=FA675CCDD6D06CD8EE0A",
@@ -1540,29 +1342,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-32",
-    "slug": "complete-resume-masterclass-for-developers-using-chatgpt",
-    "title": "Complete Resume Masterclass for Developers Using ChatGPT",
-    "url": "https://www.udemy.com/course/complete-resume-masterclass-for-developers-using-chatgpt/?couponCode=DECFREE",
-    "image": "https://img-c.udemycdn.com/course/240x135/6898789_681b.jpg",
-    "category": "Development",
-    "coupon": "DECFREE",
-    "instructor": "Codestars • over 2.7 million students worldwide!, Tony McBride, Vipesh Singla, MBA, Certified SAFe Agile Coach",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.6",
-    "subscribers": 1326,
-    "reviews": 25,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Using ChatGPT to create a unique resume that will help you stand out from the crowd and secure your next roleTotal:",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-61",
+    "id": "course-52",
     "slug": "ai-for-scrum-masters",
     "title": "AI for Scrum Masters",
     "url": "https://www.udemy.com/course/ai-for-scrum-masters/?couponCode=DECFREE",
@@ -1584,29 +1364,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-70",
-    "slug": "video-editing-with-chatgpt-adobe-premiere-pro-canva-capcut",
-    "title": "Video Editing with ChatGPT Adobe Premiere Pro Canva CapCut",
-    "url": "https://www.udemy.com/course/video-editing-with-chatgpt-adobe-premiere-pro-canva-capcut/?couponCode=1D99161FD1BD4CB32944",
-    "image": "https://img-c.udemycdn.com/course/240x135/6713845_7001.jpg",
-    "category": "Design",
-    "coupon": "1D99161FD1BD4CB32944",
-    "instructor": "Sustoab Soren",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.0",
-    "subscribers": 13540,
-    "reviews": 46,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Turn Ideas into Viral Videos – AI Editing with ChatGPT and Powerful Tools with CapCut, Canva and Adobe Premiere Pro",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-71",
+    "id": "course-61",
     "slug": "all-in-one-video-editing-master-in-capcut-premiere-pro-canva",
     "title": "All In One Video Editing Master In CapCut Premiere Pro Canva",
     "url": "https://www.udemy.com/course/all-in-one-video-editing-master-in-capcut-premiere-pro-canva/?couponCode=661D64EC08E2C8E57188",
@@ -1628,51 +1386,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-72",
-    "slug": "data-science-machine-learning-ultimate-course-bootcamp",
-    "title": "Data Science , Machine Learning : Ultimate Course Bootcamp",
-    "url": "https://www.udemy.com/course/complete-data-science-machine-learning-course/?couponCode=FAC97DAB8FD83DC58453",
-    "image": "https://img-c.udemycdn.com/course/240x135/5969512_389f_2.jpg",
-    "category": "Development",
-    "coupon": "FAC97DAB8FD83DC58453",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "4.3",
-    "subscribers": 13879,
-    "reviews": 206,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Data Science , Machine Learning Concepts | Data Science , Machine Learning : Ultimate Course For All",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-74",
-    "slug": "complete-microsoft-office-word-excel-powerpoint-google-sheet",
-    "title": "Complete Microsoft Office Word Excel PowerPoint Google Sheet",
-    "url": "https://www.udemy.com/course/complete-microsoft-office-word-excel-powerpoint-google-sheet/?couponCode=8EF99A20EAAAA6067BEE",
-    "image": "https://img-c.udemycdn.com/course/240x135/6706909_cafa.jpg",
-    "category": "Business",
-    "coupon": "8EF99A20EAAAA6067BEE",
-    "instructor": "Sustoab Soren",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.2",
-    "subscribers": 14552,
-    "reviews": 219,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "All in One Microsoft Office and Google Sheets Course  Learn Word, Excel, PowerPoint and Google Sheets for Real World Use",
-    "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-75",
+    "id": "course-63",
     "slug": "deep-learning-recognition-using-yolov8-complete-project",
     "title": "Deep Learning Recognition Using YOLOv8 Complete Project",
     "url": "https://www.udemy.com/course/brain-tumor-detection-using-yolov8-complete-project/?couponCode=3D789BDFC36F867E95F0",
@@ -1694,7 +1408,7 @@
     "expiryDate": "22/12/2026 23:34:21"
   },
   {
-    "id": "course-77",
+    "id": "course-65",
     "slug": "bootcamp-az-900-microsoft-azure-fundamentals-course",
     "title": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course",
     "url": "https://www.udemy.com/course/bootcamp-az-900-microsoft-azure-fundamentals/?couponCode=C11E7F7101185LF49E67",
@@ -1714,115 +1428,5 @@
     "remainingSlots": 0,
     "description": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course | AZ-900, Microsoft Azure Fundamentals AZ900, Azure AZ900, AZ-900",
     "expiryDate": "22/12/2026 23:34:21"
-  },
-  {
-    "id": "course-78",
-    "slug": "ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo",
-    "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
-    "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=Decfree22",
-    "image": "https://img-c.udemycdn.com/course/240x135/6978899_34aa_2.jpg",
-    "category": "Development",
-    "coupon": "Decfree22",
-    "instructor": "Learning Technologies [120000+ Students worldwide]",
-    "originalPrice": "Free",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 6805,
-    "reviews": 86,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Building AI Agents With Microsoft Copilot Studio , Microsoft Foundry , Microsoft Agent Framework  and Claude Code",
-    "expiryDate": "22/12/2026 13:08:55"
-  },
-  {
-    "id": "course-79",
-    "slug": "forward-deployed-engineer-fde-crash-course-2027-28",
-    "title": "Forward Deployed Engineer (FDE) Crash course 2027-28",
-    "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=C59810997DCC16CFA760",
-    "image": "https://img-c.udemycdn.com/course/240x135/7435519_b835_3.jpg",
-    "category": "Development",
-    "coupon": "C59810997DCC16CFA760",
-    "instructor": "Learning Technologies [120000+ Students Globally]",
-    "originalPrice": "Free",
-    "discountPrice": "Free",
-    "rating": "4.8",
-    "subscribers": 993,
-    "reviews": 12,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master Python, Generative AI, RAG, AI Agents, MCP, LangGraph, FastAPI, Docker and Enterprise AI Deployment",
-    "expiryDate": "22/12/2026 13:08:55"
-  },
-  {
-    "id": "course-80",
-    "slug": "kanban-agile-kanban-productivity-efficiency-agile-scrum",
-    "title": "Kanban: Agile Kanban Productivity & Efficiency+Agile Scrum",
-    "url": "https://www.udemy.com/course/kanban-board/?couponCode=221226_FREE",
-    "image": "https://img-c.udemycdn.com/course/240x135/567564_cd9e.jpg",
-    "category": "Business",
-    "coupon": "221226_FREE",
-    "instructor": "Paul Ashun",
-    "originalPrice": "$64.99",
-    "discountPrice": "$64.99",
-    "rating": "4.2",
-    "subscribers": 57027,
-    "reviews": 1387,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn how to reduce bottlenecks, visualize workflow for kanban certification using the kanban board & combine with scrum",
-    "expiryDate": "22/12/2026 13:08:55"
-  },
-  {
-    "id": "course-82",
-    "slug": "become-master-in-uipath-world",
-    "title": "Become Master in UiPath World",
-    "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=Decfree22",
-    "image": "https://img-c.udemycdn.com/course/240x135/6901647_d207_2.jpg",
-    "category": "Design",
-    "coupon": "Decfree22",
-    "instructor": "Learning Technologies [120000+ Students worldwide]",
-    "originalPrice": "Free",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 3846,
-    "reviews": 34,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn RPA from Scratch with UiPath Projects ,Complete UiPath Guide for Beginners to Advanced",
-    "expiryDate": "22/12/2026 13:08:55"
-  },
-  {
-    "id": "course-83",
-    "slug": "professional-diploma-in-office-management-pdom",
-    "title": "Professional Diploma in Office Management (PDOM)",
-    "url": "https://www.udemy.com/course/diploma-in-office-management/?couponCode=54BBD445840757E3FE83",
-    "image": "https://img-c.udemycdn.com/course/240x135/6716205_4e39_2.jpg",
-    "category": "Business",
-    "coupon": "54BBD445840757E3FE83",
-    "instructor": "Md. Aliful Islam",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.0",
-    "subscribers": 3142,
-    "reviews": 28,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master Modern Office Administration, Communication, HR, IT and Workflow Systems for Efficient Business Operations",
-    "expiryDate": "22/12/2026 13:08:55"
   }
 ]
