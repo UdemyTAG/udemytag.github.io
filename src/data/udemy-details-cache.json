@@ -57271,5 +57271,1043 @@
     "isFree": false,
     "instructors": "Learning Technologies [130000+ Students worldwide]",
     "campaign": null
+  },
+  "amazon-fba-guide_10F47709BE229F8E8EBE": {
+    "subscribers": 28794,
+    "reviews": 214,
+    "rating": "4.4",
+    "price": "$24.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Yuliiya Hubanova, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-01-23T08:01:00Z"
+    }
+  },
+  "agentic-coding-full-stack-java-apps-with-cursor-and-copilot_35FB210BBA3244B7AC56": {
+    "subscribers": 11642,
+    "reviews": 263,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Mariana Kolodzheieva, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-23T08:00:00Z"
+    }
+  },
+  "ai-powered-tutorial-creation-make-videos-with-trupeer_39BA47EF0728BE994BBA": {
+    "subscribers": 15183,
+    "reviews": 112,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-to-empower-your-marketing-team_2150A3854C11153F10B4": {
+    "subscribers": 14853,
+    "reviews": 103,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2027-01-23T07:56:00Z"
+    }
+  },
+  "the-ultimate-gamma-guide-master-ai-presentation-creation_D43865C6903E14689D36": {
+    "subscribers": 16044,
+    "reviews": 241,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-23T07:55:00Z"
+    }
+  },
+  "ai-powered-seo-audit_8B6144DB15FF206A3970": {
+    "subscribers": 15240,
+    "reviews": 87,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-23T07:55:00Z"
+    }
+  },
+  "ai-powered-project-management-with-clickup_9F49D387D88B6002BE0D": {
+    "subscribers": 10728,
+    "reviews": 126,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-powered-email-marketing-a-complete-guide_69699CDE7E42B8166532": {
+    "subscribers": 25329,
+    "reviews": 213,
+    "rating": "4.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, GetResponse Email Marketing Software",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-23T07:54:00Z"
+    }
+  },
+  "ai-image-generation-for-business-marketing_2D970D8A7BED7CDD7AB1": {
+    "subscribers": 4942,
+    "reviews": 27,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-for-creative-marketing_8D528D9D11256CD30B54": {
+    "subscribers": 2645,
+    "reviews": 130,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Video School, Anton Voroniuk• 1.250.000+ Students, Phil Ebiner, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-for-creative-leaders-d_56E59B53E9E6E652A346": {
+    "subscribers": 875,
+    "reviews": 17,
+    "rating": "4.5",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "Thalita Milan | Marketing Automation & HubSpot expert, Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": null
+  },
+  "ai-for-customer-experience_004E92128E1AAC0A8FC4": {
+    "subscribers": 4031,
+    "reviews": 161,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Video School, Anton Voroniuk• 1.250.000+ Students, Phil Ebiner, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "content-marketing-strategy-course_0426DBEE55F635286D4B": {
+    "subscribers": 130741,
+    "reviews": 1467,
+    "rating": "4.4",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ai-driven-market-analysis-prediction-av_E3F22F003828827D1B8E": {
+    "subscribers": 22121,
+    "reviews": 197,
+    "rating": "4.2",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-23T07:45:00Z"
+    }
+  },
+  "php-with-laravel-2023-build-cms-blog-with-admin-panel_LARABLOG78": {
+    "subscribers": 27684,
+    "reviews": 168,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-23T08:22:00Z"
+    }
+  },
+  "php-codeigniter-4-build-travel-agency-management-system_CITRAVELANDTOURS69": {
+    "subscribers": 4799,
+    "reviews": 14,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-23T08:21:00Z"
+    }
+  },
+  "cracking-cpp-interview_6DC6D2D564F309B9E15F": {
+    "subscribers": 201330,
+    "reviews": 2799,
+    "rating": "4.6",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar",
+    "campaign": null
+  },
+  "hybrid-work-environments-manage-remote-hybrid-teams_PAPAHR_DEC_670815": {
+    "subscribers": 10601,
+    "reviews": 23,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "hr-business-acumen-master-finance-business-strategy_PAPAHR_DEC_009714": {
+    "subscribers": 7515,
+    "reviews": 33,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "employee-surveys-design-analyze-act-on-feedback_PAPAHR_DEC_522731": {
+    "subscribers": 8322,
+    "reviews": 22,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "international-talent-acquisition_PAPAHR_DEC_693493": {
+    "subscribers": 3190,
+    "reviews": 2,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "process-optimization_PAPAHR_DEC_913112": {
+    "subscribers": 3095,
+    "reviews": 6,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "360-degree-feedback-ru_PAPAHR_DEC_807452": {
+    "subscribers": 3110,
+    "reviews": 5,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "360-degree-feedback-competency-assessment-full-hr-guide_PAPAHR_DEC_401835": {
+    "subscribers": 3465,
+    "reviews": 13,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "mass-recruitment-ua_PAPAHR_DEC_008172": {
+    "subscribers": 639,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "people-management-mba-build-and-lead-high-performing-teams_PAPAHR_DEC_105426": {
+    "subscribers": 5969,
+    "reviews": 48,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "competency-and-skill-model-development-approach-and-library_PAPAHR_DEC_134808": {
+    "subscribers": 3283,
+    "reviews": 21,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "how-to-ace-an-hr-interview-from-resume-to-job-offer-en_PAPAHR_DEC_120654": {
+    "subscribers": 645,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "generative-ai-for-sales-execution-and-engagement-en_PAPAHR_DEC_935253": {
+    "subscribers": 392,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "employee-learning-and-development_PAPAHR_DEC_460322": {
+    "subscribers": 3090,
+    "reviews": 15,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "english-for-hr-global-hr-terminology-communication-skills_PAPAHR_DEC_300174": {
+    "subscribers": 4654,
+    "reviews": 26,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "ceos-hr-toolkit-2025-hiring-onboarding-and-strategy_PAPAHR_DEC_611759": {
+    "subscribers": 3153,
+    "reviews": 7,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 19,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "performance-management-ru_PAPAHR_DEC_340308": {
+    "subscribers": 3136,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "boolean-search-x-ray_PAPAHR_DEC_623238": {
+    "subscribers": 3170,
+    "reviews": 7,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "hr-business-partner-20-ua_PAPAHR_DEC_939615": {
+    "subscribers": 2345,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "google-sheets-new_PAPAHR_DEC_575518": {
+    "subscribers": 3151,
+    "reviews": 8,
+    "rating": "3.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "job-grading-playbook-grades-and-salary-ranges-en_PAPAHR_DEC_605046": {
+    "subscribers": 748,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-23T08:05:00Z"
+    }
+  },
+  "training-effectiveness-measure-learning-impact-at-work_PAPAHR_DEC_966350": {
+    "subscribers": 259,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "certified-finops-managing-cloud-costs-in-it-en_PAPAHR_DEC_417834": {
+    "subscribers": 830,
+    "reviews": 3,
+    "rating": "4.1",
+    "price": "$9.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "generative-ai-for-leaders-and-managers-a-strategic-guide_9D56E935C7DDB0699E40": {
+    "subscribers": 11947,
+    "reviews": 330,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Gopaluni Sai Karthik",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "from-basics-to-advanced-data-analysis-using-chatgpt_6CAF535B602C374A55C1": {
+    "subscribers": 30088,
+    "reviews": 732,
+    "rating": "4.0",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Gopaluni Sai Karthik",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "chatgpt-for-developers-ai-coding-crash-course_B95B481755B2109F5C8D": {
+    "subscribers": 10571,
+    "reviews": 122,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Dmytro Vasyliev | 225,000+ Students, Anton Voroniuk Support, Dmytro Vasyliev Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "chatgpt-digital-marketing_2553B335405CDBCB29B9": {
+    "subscribers": 72910,
+    "reviews": 1176,
+    "rating": "4.6",
+    "price": "$79.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Eugene Voroniuk, Eugene Vyborov, Dmytro Vasyliev | 225,000+ Students",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-23T08:10:00Z"
+    }
+  },
+  "ceo-playbook-generative-ai-_21377942229B7581B28B": {
+    "subscribers": 16773,
+    "reviews": 242,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Eugene Vyborov, Dmytro Vasyliev | 225,000+ Students",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-23T08:10:00Z"
+    }
+  },
+  "b2b-outbound-lead-generation-mastery_1DA1EE2AE13E23E31E83": {
+    "subscribers": 30534,
+    "reviews": 494,
+    "rating": "4.5",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Joshua Pratt, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-23T08:09:00Z"
+    }
+  },
+  "ai-agents-flowise_9F43FA0E4070492D4278": {
+    "subscribers": 4800,
+    "reviews": 172,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Diogo Alves de Resende, Anton Voroniuk• 1.250.000+ Students",
+    "campaign": null
+  },
+  "cold-marketing-strategy_28F9DB131783C5AA077E": {
+    "subscribers": 45114,
+    "reviews": 378,
+    "rating": "4.5",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2027-01-23T08:08:00Z"
+    }
+  },
+  "building-ai-voice-agents-with-elevenlabs_BAF9BF17D947353E879B": {
+    "subscribers": 2224,
+    "reviews": 32,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "introduction-to-docker-containerization-microservices-t_1B04983FCC9173E386CB": {
+    "subscribers": 7098,
+    "reviews": 33,
+    "rating": "3.9",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "CloudsArk Academy, Mo Khalil",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "c-basics-from-zero-to-first-applications_7A505D8518624DD8150F": {
+    "subscribers": 42733,
+    "reviews": 555,
+    "rating": "4.4",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Roman Malyi, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 23,
+      "end": "2027-01-23T09:01:00Z"
+    }
+  },
+  "chatgpt-ads-for-beginners-start-advertising-in-ai_833A03ED36E7C5A91FE9": {
+    "subscribers": 2129,
+    "reviews": 30,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "dall-e-101-a-comprehensive-guide-to-creating-art-with-ai_7483F6AC61CD79430625": {
+    "subscribers": 19550,
+    "reviews": 101,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 36,
+      "end": "2027-01-23T09:01:00Z"
+    }
+  },
+  "cursor-ai-for-beginners-ai-coding-crash-course_15E25C1C1145B0A7EC56": {
+    "subscribers": 22649,
+    "reviews": 924,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Dmytro Vasyliev | 225,000+ Students, Anton Voroniuk Support, Dmytro Vasyliev Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "wordpress-and-hosting-for-beginners_C5C42EAF180C94C0FE5A": {
+    "subscribers": 76895,
+    "reviews": 586,
+    "rating": "3.7",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 34,
+      "end": "2027-01-23T08:52:00Z"
+    }
+  },
+  "craft-marketing-strategy-with-your-ai-copilot_9D842FB57D0986FA0758": {
+    "subscribers": 13349,
+    "reviews": 103,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-01-23T08:47:00Z"
+    }
+  },
+  "complete-notion-ai-guide-productivity-prompts-templates_A1CF9101DE905E7281C9": {
+    "subscribers": 3365,
+    "reviews": 50,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "complete-freelance-mba-2024-digitalize-service-businesses_0627CFC4DA5D479771CD": {
+    "subscribers": 32880,
+    "reviews": 298,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "David-Benjamin Brakha, Anton Voroniuk• 1.250.000+ Students",
+    "campaign": {
+      "max": 100,
+      "rem": 5,
+      "end": "2027-01-23T08:25:00Z"
+    }
+  },
+  "figma-practical-design_2984075A314F6330F004": {
+    "subscribers": 116628,
+    "reviews": 3397,
+    "rating": "4.5",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Željko Milivojević, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "complete-agentkit-guide-hands-on-ai-agents-for-any-workflow_0947902502506B80771B": {
+    "subscribers": 2519,
+    "reviews": 36,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Codestars • over 2.7 million students worldwide!, Anton Voroniuk• 1.250.000+ Students, Dmytro Vasyliev | 225,000+ Students, Anton Voroniuk Support, Dmytro Vasyliev Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "claude-skills-build-automate-business-workflows_A4A59AC57C6296F2A9FA": {
+    "subscribers": 666,
+    "reviews": 6,
+    "rating": "4.5",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": null
+  },
+  "claude-for-sales-teams-from-first-prompt-to-closed-deals_0DB34B836570AD96B67B": {
+    "subscribers": 1376,
+    "reviews": 71,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Thalita Milan | Marketing Automation & HubSpot expert, Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "facebook-ads-improvement-make-your-ads-breathtaking_B345E7B478C77364088F": {
+    "subscribers": 33264,
+    "reviews": 258,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Daryna Proshak, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-23T10:28:00Z"
+    }
+  },
+  "claude-for-project-management-o_5AC150CBAFB212909F91": {
+    "subscribers": 1084,
+    "reviews": 106,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Diego Davila, Diego Davila Support, Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "facebook-ads-run-your-first-ad-campaign_08CF3CD8C28A7610A6F1": {
+    "subscribers": 63976,
+    "reviews": 700,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-23T10:28:00Z"
+    }
+  },
+  "facebook-ads-launch-pro-advertising-campaigns_9C47EBE71E6D10230B89": {
+    "subscribers": 73801,
+    "reviews": 1231,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Vlad Bogutskiy, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-23T10:27:00Z"
+    }
+  },
+  "email-marketing-for-beginners-course_A63953A09A3F334F135A": {
+    "subscribers": 97515,
+    "reviews": 1345,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, SendPulse Academy, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 46,
+      "end": "2027-01-23T10:25:00Z"
+    }
+  },
+  "etsy-promotion_FB7946D750BE61CC5810": {
+    "subscribers": 52921,
+    "reviews": 316,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Yuliiya Hubanova, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-23T10:27:00Z"
+    }
+  },
+  "effective-cold-email-outreach-from-strategy-to-execution_649AF09FB498405F2411": {
+    "subscribers": 15643,
+    "reviews": 121,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-01-23T10:25:00Z"
+    }
+  },
+  "email-sms-marketing-system-for-ecommerce_A6082BDC1EA966101B11": {
+    "subscribers": 940,
+    "reviews": 15,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-23T10:26:00Z"
+    }
+  },
+  "discover-google-gemini-for-marketing-success_042F7C2A3C278F9FC391": {
+    "subscribers": 32545,
+    "reviews": 236,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-23T10:25:00Z"
+    }
+  },
+  "digital-marketing-automation-one-step-ahead-of-competitors_40EEF519965A8E0929E7": {
+    "subscribers": 51121,
+    "reviews": 521,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-23T10:22:00Z"
+    }
+  },
+  "digital-retail-marketing-ai-data-growth_19D4A724A51027BF656E": {
+    "subscribers": 2844,
+    "reviews": 50,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "design-with-canva-ai-a-scalable-workflow-for-creators_2F150018C0DFB0D55EF9": {
+    "subscribers": 15682,
+    "reviews": 177,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "deep-dive-into-openai-models-master-o3-o4-mini-beyond_CABA1C334675B862BF57": {
+    "subscribers": 18642,
+    "reviews": 163,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "deepseek-ai-for-business-build-a-strategy-with-ai-insights_A8427713B4566F7ADAED": {
+    "subscribers": 18983,
+    "reviews": 230,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "deepseek-r1-for-business-and-marketing-harness-ai-insights_D5A6F89EA01DE16D2AE8": {
+    "subscribers": 31693,
+    "reviews": 409,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "from-prompt-engineering-to-agent-engineering_6CBF30E4B4001EB87560": {
+    "subscribers": 64559,
+    "reviews": 4279,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Eugene Vyborov, Thalita Milan | Marketing Automation & HubSpot expert, Diogo Alves de Resende",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "facebook-marketing-course-for-beginners_52BD7D0F210688D4F8B1": {
+    "subscribers": 104939,
+    "reviews": 1164,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Vlad Bogutskiy, Anton Voroniuk Support",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-23T10:28:00Z"
+    }
+  },
+  "from-prompt-to-photorealism-midjourney-image-creation-guide_0D2AC33B8765619C0967": {
+    "subscribers": 14019,
+    "reviews": 103,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Anna Podvoiska",
+    "campaign": {
+      "max": 100,
+      "rem": 11,
+      "end": "2027-01-23T10:45:00Z"
+    }
+  },
+  "design-smarter-using-figma-ai-from-idea-to-handoff_B173492AB93054E0C002": {
+    "subscribers": 15171,
+    "reviews": 622,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Željko Milivojević",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-23T10:42:00Z"
+    }
+  },
+  "figjam-mastery-from-visual-brainstorms-to-product-launches_380976869E17EEC04440": {
+    "subscribers": 7863,
+    "reviews": 46,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support, Skillademia Academy (400,000+ students)",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-23T10:42:00Z"
+    }
+  },
+  "data-analysis-and-data-visualization-with-microsoft-copilot_AEBD19EBCEFC44CED772": {
+    "subscribers": 21330,
+    "reviews": 795,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Anton Voroniuk• 1.250.000+ Students, Anton Voroniuk Support",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
   }
 }
