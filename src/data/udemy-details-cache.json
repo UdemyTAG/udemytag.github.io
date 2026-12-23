@@ -57175,5 +57175,101 @@
     "isFree": false,
     "instructors": "School of AI",
     "campaign": null
+  },
+  "general-bacteriology-a-concise-course_D1D99EBF2E0E47051A1C": {
+    "subscribers": 20828,
+    "reviews": 119,
+    "rating": "4.0",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Mohamed AL ashram",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2026-12-27T23:29:00Z"
+    }
+  },
+  "practical-bacteriology-from-scratch_60E5D78831138E9B853C": {
+    "subscribers": 20600,
+    "reviews": 141,
+    "rating": "3.8",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Mohamed AL ashram",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2026-12-28T00:45:00Z"
+    }
+  },
+  "pmp-certification-cost-price-bootcamp_231226_FREE": {
+    "subscribers": 2204,
+    "reviews": 10,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Paul Ashun",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "machine-learning-ml-mlops-data-science-model-deployment_ED4265B4BEDC3B055B18": {
+    "subscribers": 1828,
+    "reviews": 33,
+    "rating": "4.8",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Temotec Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "master-layer-farm-management-the-business-of-millionaires_1B6055FFF5EE7BFB5E41": {
+    "subscribers": 22832,
+    "reviews": 109,
+    "rating": "3.7",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Mohamed AL ashram",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2026-12-28T00:30:00Z"
+    }
+  },
+  "python-for-beginners-demonstration-course_6C90EB7AF3AC456251EC": {
+    "subscribers": 217807,
+    "reviews": 1597,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "become-master-in-uipath-world_Decfree23": {
+    "subscribers": 3861,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree23": {
+    "subscribers": 6842,
+    "reviews": 86,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
   }
 }
