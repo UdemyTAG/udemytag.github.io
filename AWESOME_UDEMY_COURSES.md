@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Amazon FBA Guide: From Zero to Seller** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/amazon-fba-guide-from-zero-to-seller/) |
-| 2 | **Agentic Coding: Full-Stack Java Apps with Cursor and Copilot** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/agentic-coding-full-stack-java-apps-with-cursor-and-copilot/) |
-| 3 | **AI to Empower your Marketing Team** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-to-empower-your-marketing-team/) |
-| 4 | **The Ultimate Gamma Guide: Master AI Presentation Creation** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-gamma-guide-master-ai-presentation-creation/) |
-| 5 | **AI-Powered SEO Audit: Diagnose, Optimize and Rank Fast** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-powered-seo-audit-diagnose-optimize-and-rank-fast/) |
-| 6 | **AI-Powered Email Marketing: A Complete Guide** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-powered-email-marketing-a-complete-guide/) |
-| 7 | **AI-Driven Market Analysis & Prediction** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-driven-market-analysis-prediction/) |
-| 8 | **PHP with Laravel: Build CMS Blog with Admin Panel** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-with-laravel-build-cms-blog-with-admin-panel/) |
-| 9 | **PHP CodeIgniter 4: Build Travel Agency Management System** | `Business` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-codeigniter-4-build-travel-agency-management-system/) |
-| 10 | **Remote Work, Hybrid Team Management: Leadership, 270+ Tools** | `Business` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/remote-work-hybrid-team-management-leadership-270-tools/) |
-| 11 | **HR Business Acumen: Finance for HR, Strategy, 140+ Tools** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-business-acumen-finance-for-hr-strategy-140-tools/) |
-| 12 | **Employee Survey Design: Engagement, Satisfaction, 280+ Tools** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-survey-design-engagement-satisfaction-280-tools/) |
-| 13 | **Global Career: Get Hired Abroad and Fit In, 210+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/global-career-get-hired-abroad-and-fit-in-210-tools/) |
-| 14 | **Problem Solving: Fix the Cause, Not the Symptom, 370+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/problem-solving-fix-the-cause-not-the-symptom-370-tools/) |
-| 15 | **Cross-Functional Leadership: Lead Without Authority** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/cross-functional-leadership-lead-without-authority/) |
-| 16 | **360 Degree Feedback: Assessment, Competency, 300+ Tools** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/360-degree-feedback-assessment-competency-300-tools/) |
-| 17 | **People Management MBA Build Lead High Performing Teams [EN]** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/people-management-mba-build-lead-high-performing-teams-en/) |
-| 18 | **Competency Framework: Model, Mapping, Assessment, 390+ Tools** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/competency-framework-model-mapping-assessment-390-tools/) |
-| 19 | **English for HR Terminology and Communication Skills [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/english-for-hr-terminology-and-communication-skills-en/) |
-| 20 | **CEO’s HR Toolkit 2025: Hiring, Onboarding, and Strategy [EN]** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/ceo-s-hr-toolkit-2025-hiring-onboarding-and-strategy-en/) |
-| 21 | **Strategy Execution: OKR, KPI and Real Business Results** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategy-execution-okr-kpi-and-real-business-results/) |
-| 22 | **Outbound Recruiting: Find and Reach Passive Talent [EN]** | `Design` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/outbound-recruiting-find-and-reach-passive-talent-en/) |
-| 23 | **Business Partnering: Be a Partner, Not a Service Desk** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/business-partnering-be-a-partner-not-a-service-desk/) |
-| 24 | **KPI Dashboards: Numbers That Change Decisions, 330 Tools** | `Development` | ⭐ 3.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/kpi-dashboards-numbers-that-change-decisions-330-tools/) |
-| 25 | **Job Grading Playbook: Grades and Salary Ranges, 330+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/job-grading-playbook-grades-and-salary-ranges-330-tools/) |
-| 26 | **ChatGPT, DeepSeek, Grok and 30+ More AI Marketing Assistants** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-deepseek-grok-and-30-more-ai-marketing-assistants/) |
-| 27 | **CEO Playbook: Generative AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ceo-playbook-generative-ai/) |
-| 28 | **B2B Outbound Lead Generation Mastery** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/b2b-outbound-lead-generation-mastery/) |
-| 29 | **Build Your Best Cold Email Strategy!** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-your-best-cold-email-strategy/) |
-| 30 | **C# Basics: From Zero to First Applications** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/c-basics-from-zero-to-first-applications/) |
-| 31 | **DALL-E 101: A Comprehensive Guide to Creating Art with AI** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/dall-e-101-a-comprehensive-guide-to-creating-art-with-ai/) |
-| 32 | **Create a WordPress website with Hostinger!** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/create-a-wordpress-website-with-hostinger/) |
-| 33 | **Craft Marketing Strategy in 5 Steps With Your AI-Copilot** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/craft-marketing-strategy-in-5-steps-with-your-ai-copilot/) |
-| 34 | **Complete Freelance MBA 2024: Digitalize Service Businesses** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-freelance-mba-2024-digitalize-service-businesses/) |
-| 35 | **Facebook Ads Improvement: Make Your Ads Breathtaking** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-improvement-make-your-ads-breathtaking/) |
-| 36 | **Facebook Ads: Run Your First Ad Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-run-your-first-ad-campaign/) |
-| 37 | **Facebook Ads 2025: Launch Your Best Advertising Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-2025-launch-your-best-advertising-campaign/) |
-| 38 | **Email Marketing. Increase Sales With Email Marketing!** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/email-marketing-increase-sales-with-email-marketing/) |
-| 39 | **Etsy: The Ultimate Guide to Boosting Your Business** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/etsy-the-ultimate-guide-to-boosting-your-business/) |
-| 40 | **Effective Cold Email Outreach: From Strategy to Execution** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/effective-cold-email-outreach-from-strategy-to-execution/) |
+| 1 | **Strategic Partnerships and Collaborations** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-partnerships-and-collaborations/) |
+| 2 | **Fire Up Creativity in Your Child** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fire-up-creativity-in-your-child/) |
+| 3 | **Your WORDS, Powerful Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/your-words-powerful-tools/) |
+| 4 | **Time Management, Productivity, Decision Making Tools &  Aids** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/time-management-productivity-decision-making-tools-aids/) |
+| 5 | **Gratitude** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/gratitude/) |
+| 6 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
+| 7 | **Financial Services: Private Banking & Wealth Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-private-banking-wealth-management/) |
+| 8 | **Economics for Everyone in a Digital First World** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/economics-for-everyone-in-a-digital-first-world/) |
+| 9 | **AI -Ethics, Governance & Other Considerations for Businesses** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-ethics-governance-other-considerations-for-businesses/) |
+| 10 | **Visualization Techniques for Decision Makers and Leaders** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/visualization-techniques-for-decision-makers-and-leaders/) |
+| 11 | **Cognitive & Productivity Management - Leaders, Professionals** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/cognitive-productivity-management-leaders-professionals/) |
+| 12 | **Artificial Intelligence Basics for Employees** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/artificial-intelligence-basics-for-employees/) |
+| 13 | **Introduction to Risk Management - Decision Makers & Leaders** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-decision-makers-leaders/) |
+| 14 | **Introduction to Risk Management in Financial Services** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-in-financial-services/) |
+| 15 | **Introduction to Financial Products & Services** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-products-services/) |
+| 16 | **Developing successful Professional Relationships** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/developing-successful-professional-relationships/) |
+| 17 | **Workplace Productivity - Supporting Others Through Change** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/) |
+| 18 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
+| 19 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
+| 20 | **Mental Health for the Workplace** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mental-health-for-the-workplace/) |
+| 21 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
+| 22 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
+| 23 | **Emotional Intelligence in Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/emotional-intelligence-in-leadership/) |
+| 24 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
+| 25 | **Interior Design Using Plants: Biophilic Interior Designs A-Z** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/interior-design-using-plants-biophilic-interior-designs-a-z/) |
+| 26 | **YOLOv11 : Complete Machine Learning Project From Scratch** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/yolov11-complete-machine-learning-project-from-scratch/) |
+| 27 | **Remote Work, Hybrid Team Management: Leadership, 270+ Tools** | `Business` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/remote-work-hybrid-team-management-leadership-270-tools/) |
+| 28 | **HR Business Acumen: Finance for HR, Strategy, 140+ Tools** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-business-acumen-finance-for-hr-strategy-140-tools/) |
+| 29 | **Employee Survey Design: Engagement, Satisfaction, 280+ Tools** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-survey-design-engagement-satisfaction-280-tools/) |
+| 30 | **Global Career: Get Hired Abroad and Fit In, 210+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/global-career-get-hired-abroad-and-fit-in-210-tools/) |
+| 31 | **Cross-Functional Leadership: Lead Without Authority** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/cross-functional-leadership-lead-without-authority/) |
+| 32 | **360 Degree Feedback: Assessment, Competency, 300+ Tools** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/360-degree-feedback-assessment-competency-300-tools/) |
+| 33 | **People Management MBA Build Lead High Performing Teams [EN]** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/people-management-mba-build-lead-high-performing-teams-en/) |
+| 34 | **Competency Framework: Model, Mapping, Assessment, 390+ Tools** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/competency-framework-model-mapping-assessment-390-tools/) |
+| 35 | **English for HR Terminology and Communication Skills [EN]** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/english-for-hr-terminology-and-communication-skills-en/) |
+| 36 | **CEO’s HR Toolkit 2025: Hiring, Onboarding, and Strategy [EN]** | `Development` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/ceo-s-hr-toolkit-2025-hiring-onboarding-and-strategy-en/) |
+| 37 | **Strategy Execution: OKR, KPI and Real Business Results** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategy-execution-okr-kpi-and-real-business-results/) |
+| 38 | **Outbound Recruiting: Find and Reach Passive Talent [EN]** | `Design` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/outbound-recruiting-find-and-reach-passive-talent-en/) |
+| 39 | **Business Partnering: Be a Partner, Not a Service Desk** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/business-partnering-be-a-partner-not-a-service-desk/) |
+| 40 | **KPI Dashboards: Numbers That Change Decisions, 330 Tools** | `Development` | ⭐ 3.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/kpi-dashboards-numbers-that-change-decisions-330-tools/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
