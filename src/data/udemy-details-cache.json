@@ -58621,5 +58621,75 @@
       "rem": null,
       "end": "2026-12-25T08:00:00Z"
     }
+  },
+  "building-company-budget-a-comprehensive-guide-for-financial_984A5FA5122018BE9CA8": {
+    "subscribers": 9286,
+    "reviews": 88,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Financial Analysts, Controlling Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "financial-accounting-bookkeeping-beginners-to-advanced_8E08C614C7C1963A8899": {
+    "subscribers": 10687,
+    "reviews": 208,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Financial Analysts, Controlling Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "ethics-bias-trust-in-ai_DECFREE02": {
+    "subscribers": 2340,
+    "reviews": 3,
+    "rating": "4.7",
+    "price": "$11.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "accounting-for-fixed-assets-and-depreciation_0AC76C86965C3C00561C": {
+    "subscribers": 6089,
+    "reviews": 81,
+    "rating": "3.8",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Financial Analysts, Controlling Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-23T20:19:00Z"
+    }
+  },
+  "revenue-recognition-under-ifrs-15-asc-606_373BAA62498B83D513E4": {
+    "subscribers": 4251,
+    "reviews": 43,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Financial Analysts",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-23T20:17:00Z"
+    }
+  },
+  "claude-certified-architect-cca-f-zero-to-certification_3D7C2C1771479BC0CE5A": {
+    "subscribers": 718,
+    "reviews": 10,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Happy Bots Future of AI, Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
   }
 }
