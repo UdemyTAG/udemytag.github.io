@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Healthcare Facility Infection Prevention: Operations Guide** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/healthcare-facility-infection-prevention-operations-guide/) |
-| 2 | **PHP Laravel 2023: Build Travel Agency Management System** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-2023-build-travel-agency-management-system/) |
-| 3 | **Strategic Leadership: Direction and Execution, 360+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-leadership-direction-and-execution-360-tools/) |
-| 4 | **Accounting for Fixed Assets and Depreciation.** | `Business` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/accounting-for-fixed-assets-and-depreciation/) |
-| 5 | **Revenue Recognition under IFRS 15 & ASC 606** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/revenue-recognition-under-ifrs-15-asc-606/) |
-| 6 | **Strategic Partnerships and Collaborations** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-partnerships-and-collaborations/) |
-| 7 | **Fire Up Creativity in Your Child** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fire-up-creativity-in-your-child/) |
-| 8 | **Your WORDS, Powerful Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/your-words-powerful-tools/) |
-| 9 | **Time Management, Productivity, Decision Making Tools &  Aids** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/time-management-productivity-decision-making-tools-aids/) |
-| 10 | **Gratitude** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/gratitude/) |
-| 11 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
-| 12 | **Financial Services: Private Banking & Wealth Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-private-banking-wealth-management/) |
-| 13 | **Economics for Everyone in a Digital First World** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/economics-for-everyone-in-a-digital-first-world/) |
-| 14 | **AI -Ethics, Governance & Other Considerations for Businesses** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-ethics-governance-other-considerations-for-businesses/) |
-| 15 | **Visualization Techniques for Decision Makers and Leaders** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/visualization-techniques-for-decision-makers-and-leaders/) |
-| 16 | **Cognitive & Productivity Management - Leaders, Professionals** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/cognitive-productivity-management-leaders-professionals/) |
-| 17 | **Introduction to Risk Management - Decision Makers & Leaders** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-decision-makers-leaders/) |
-| 18 | **Introduction to Risk Management in Financial Services** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-in-financial-services/) |
-| 19 | **Introduction to Financial Products & Services** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-products-services/) |
-| 20 | **Developing successful Professional Relationships** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/developing-successful-professional-relationships/) |
-| 21 | **Workplace Productivity - Supporting Others Through Change** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/) |
-| 22 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
-| 23 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
-| 24 | **Mental Health for the Workplace** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mental-health-for-the-workplace/) |
-| 25 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
-| 26 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
-| 27 | **Emotional Intelligence in Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/emotional-intelligence-in-leadership/) |
-| 28 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
-| 29 | **YOLOv11 : Complete Machine Learning Project From Scratch** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/yolov11-complete-machine-learning-project-from-scratch/) |
-| 30 | **Facebook Ads Improvement: Make Your Ads Breathtaking** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-improvement-make-your-ads-breathtaking/) |
-| 31 | **Facebook Ads: Run Your First Ad Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-run-your-first-ad-campaign/) |
-| 32 | **Facebook Ads 2025: Launch Your Best Advertising Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-2025-launch-your-best-advertising-campaign/) |
-| 33 | **Email Marketing. Increase Sales With Email Marketing!** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/email-marketing-increase-sales-with-email-marketing/) |
-| 34 | **Etsy: The Ultimate Guide to Boosting Your Business** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/etsy-the-ultimate-guide-to-boosting-your-business/) |
-| 35 | **Effective Cold Email Outreach: From Strategy to Execution** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/effective-cold-email-outreach-from-strategy-to-execution/) |
-| 36 | **Email & SMS Marketing System for eCommerce** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/email-sms-marketing-system-for-ecommerce/) |
-| 37 | **Discover Google Gemini for Marketing Success** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/discover-google-gemini-for-marketing-success/) |
-| 38 | **Digital Marketing Automation: One Step Ahead of Competitors** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/digital-marketing-automation-one-step-ahead-of-competitors/) |
-| 39 | **Facebook Marketing 2024. Promote Your Business on Facebook!** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-marketing-2024-promote-your-business-on-facebook/) |
-| 40 | **From Prompt to Photorealism: Midjourney Image Creation Guide** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/from-prompt-to-photorealism-midjourney-image-creation-guide/) |
+| 1 | **CEO Playbook: Generative AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ceo-playbook-generative-ai/) |
+| 2 | **B2B Outbound Lead Generation Mastery** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/b2b-outbound-lead-generation-mastery/) |
+| 3 | **Build Your Best Cold Email Strategy!** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-your-best-cold-email-strategy/) |
+| 4 | **Create a WordPress website with Hostinger!** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/create-a-wordpress-website-with-hostinger/) |
+| 5 | **DALL-E for Beginners: Learn to Create Art with AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/dall-e-for-beginners-learn-to-create-art-with-ai/) |
+| 6 | **C# Basics: From Zero to First Applications** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/c-basics-from-zero-to-first-applications/) |
+| 7 | **Craft Marketing Strategy in 5 Steps With Your AI-Copilot** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/craft-marketing-strategy-in-5-steps-with-your-ai-copilot/) |
+| 8 | **Postgraduate Diploma in Capital Market (PGDCM)** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/postgraduate-diploma-in-capital-market-pgdcm/) |
+| 9 | **Healthcare Facility Infection Prevention: Operations Guide** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/healthcare-facility-infection-prevention-operations-guide/) |
+| 10 | **PHP Laravel 2023: Build Travel Agency Management System** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-2023-build-travel-agency-management-system/) |
+| 11 | **Strategic Leadership: Direction and Execution, 360+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-leadership-direction-and-execution-360-tools/) |
+| 12 | **Revenue Recognition under IFRS 15 & ASC 606** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/revenue-recognition-under-ifrs-15-asc-606/) |
+| 13 | **Strategic Partnerships and Collaborations** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-partnerships-and-collaborations/) |
+| 14 | **Fire Up Creativity in Your Child** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fire-up-creativity-in-your-child/) |
+| 15 | **Your WORDS, Powerful Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/your-words-powerful-tools/) |
+| 16 | **Time Management, Productivity, Decision Making Tools &  Aids** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/time-management-productivity-decision-making-tools-aids/) |
+| 17 | **Gratitude** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/gratitude/) |
+| 18 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
+| 19 | **Financial Services: Private Banking & Wealth Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-private-banking-wealth-management/) |
+| 20 | **Economics for Everyone in a Digital First World** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/economics-for-everyone-in-a-digital-first-world/) |
+| 21 | **AI -Ethics, Governance & Other Considerations for Businesses** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-ethics-governance-other-considerations-for-businesses/) |
+| 22 | **Visualization Techniques for Decision Makers and Leaders** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/visualization-techniques-for-decision-makers-and-leaders/) |
+| 23 | **Cognitive & Productivity Management - Leaders, Professionals** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/cognitive-productivity-management-leaders-professionals/) |
+| 24 | **Introduction to Risk Management - Decision Makers & Leaders** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-decision-makers-leaders/) |
+| 25 | **Introduction to Risk Management in Financial Services** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-risk-management-in-financial-services/) |
+| 26 | **Introduction to Financial Products & Services** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/introduction-to-financial-products-services/) |
+| 27 | **Developing successful Professional Relationships** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/developing-successful-professional-relationships/) |
+| 28 | **Workplace Productivity - Supporting Others Through Change** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/) |
+| 29 | **SMART Goals Parenting** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/smart-goals-parenting/) |
+| 30 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
+| 31 | **Mental Health for the Workplace** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mental-health-for-the-workplace/) |
+| 32 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
+| 33 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
+| 34 | **Emotional Intelligence in Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/emotional-intelligence-in-leadership/) |
+| 35 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
+| 36 | **Facebook Ads Improvement: Make Your Ads Breathtaking** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-improvement-make-your-ads-breathtaking/) |
+| 37 | **Facebook Ads: Run Your First Ad Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-run-your-first-ad-campaign/) |
+| 38 | **Facebook Ads 2025: Launch Your Best Advertising Campaign** | `Marketing` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/facebook-ads-2025-launch-your-best-advertising-campaign/) |
+| 39 | **Email Marketing. Increase Sales With Email Marketing!** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/email-marketing-increase-sales-with-email-marketing/) |
+| 40 | **Etsy: The Ultimate Guide to Boosting Your Business** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/etsy-the-ultimate-guide-to-boosting-your-business/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
