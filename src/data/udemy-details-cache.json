@@ -58917,5 +58917,58 @@
     "isFree": false,
     "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
     "campaign": null
+  },
+  "complete-machine-learning-advanced-course-teachable-machine_28DCA142B8680FA70EB8": {
+    "subscribers": 7458,
+    "reviews": 32,
+    "rating": "4.1",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "pgdincapitalmarket_00799FE478FECA3E0305": {
+    "subscribers": 3629,
+    "reviews": 30,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 43,
+      "end": "2027-01-24T18:16:00Z"
+    }
+  },
+  "fundamentals-of-scm_A7CF45DDEA5394B73D4E": {
+    "subscribers": 3931,
+    "reviews": 55,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-25T08:00:00Z"
+    }
+  },
+  "become-master-in-uipath-world_Decfree24": {
+    "subscribers": 3875,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree24": {
+    "subscribers": 6893,
+    "reviews": 86,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
   }
 }
