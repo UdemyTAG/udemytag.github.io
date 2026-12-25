@@ -58970,5 +58970,330 @@
     "isFree": false,
     "instructors": "Learning Technologies [130000+ Students worldwide]",
     "campaign": null
+  },
+  "complete-machine-learning-advanced-course-teachable-machine_100% OFF": {
+    "subscribers": 7490,
+    "reviews": 32,
+    "rating": "4.1",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree25": {
+    "subscribers": 6913,
+    "reviews": 86,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree25": {
+    "subscribers": 3880,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "jumpstart-your-project-management-career_CHRISTMASDAY": {
+    "subscribers": 29016,
+    "reviews": 306,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Anju Aggarwal",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-25T05:48:00Z"
+    }
+  },
+  "how-to-add-value-in-the-project-management-role_CHRISTMASDAY": {
+    "subscribers": 17219,
+    "reviews": 76,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anju Aggarwal",
+    "campaign": {
+      "max": 100,
+      "rem": 32,
+      "end": "2027-01-25T05:47:00Z"
+    }
+  },
+  "the-3cs-to-become-an-ai-ready-project-manager_CHRISTMASDAY": {
+    "subscribers": 6717,
+    "reviews": 18,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Anju Aggarwal",
+    "campaign": {
+      "max": 100,
+      "rem": 6,
+      "end": "2027-01-25T05:46:00Z"
+    }
+  },
+  "php-laravel-2023-build-real-estate-management-system_LARAREALESTATE76": {
+    "subscribers": 27078,
+    "reviews": 159,
+    "rating": "4.2",
+    "price": "$64.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 4,
+      "end": "2027-01-25T08:34:00Z"
+    }
+  },
+  "ai-model-risk-management-validate-monitor-and-govern-ai_2BE465E15FB6A2E2CCE9": {
+    "subscribers": 206,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Dr. Amar Massoud",
+    "campaign": null
+  },
+  "claude-for-project-management-cowork-excel-reporting_EC35FCC2098A3F61F794": {
+    "subscribers": 206,
+    "reviews": 1,
+    "rating": "3.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Dr. Amar Massoud",
+    "campaign": null
+  },
+  "financial-literacy-for-business-efficiency-driven-strategy_PAPAHR_DEC_994819": {
+    "subscribers": 3383,
+    "reviews": 9,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "php-codeigniter-4-build-food-ordering-ecommerce-store-2025_CIFOODSTORE64": {
+    "subscribers": 1792,
+    "reviews": 9,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": null
+  },
+  "gamification-in-hr-boost-engagement-recruitment-culture_PAPAHR_DEC_992230": {
+    "subscribers": 8081,
+    "reviews": 28,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "kpi-development-for-hr-build-effective-performance-systems_PAPAHR_DEC_741420": {
+    "subscribers": 8734,
+    "reviews": 45,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "certified-operations-manager-business-efficiency-pro-en_PAPAHR_DEC_995538": {
+    "subscribers": 794,
+    "reviews": 6,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "chien-luoc-thuong-hieu-tuyen-dung-va-employer-branding-vi_PAPAHR_DEC_129675": {
+    "subscribers": 545,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "social-media-recruitment-from-linkedin-to-facebook-github_PAPAHR_DEC_902640": {
+    "subscribers": 12802,
+    "reviews": 47,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 24,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "linkedin-boolean-x-ray-ai_PAPAHR_DEC_177685": {
+    "subscribers": 3195,
+    "reviews": 4,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 7,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "mastering-cross-cultural-communication-in-global-teams_PAPAHR_DEC_655329": {
+    "subscribers": 7530,
+    "reviews": 32,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 33,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "coaching-skills-for-hr-google-approach-icf-ecf-model_PAPAHR_DEC_799187": {
+    "subscribers": 5355,
+    "reviews": 25,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "gen-z-hr-mastery-hire-engage-retain-zoomers-generation_PAPAHR_DEC_457313": {
+    "subscribers": 8019,
+    "reviews": 43,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "cto-chief-technology-officer-en_PAPAHR_DEC_711659": {
+    "subscribers": 2672,
+    "reviews": 9,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "facilitation-skills-lead-productive-engaging-meetings_PAPAHR_DEC_150792": {
+    "subscribers": 8960,
+    "reviews": 38,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 17,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "hr-bots-ru_PAPAHR_DEC_812486": {
+    "subscribers": 3067,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 18,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "a-player-employee-training-personal-effectiveness_PAPAHR_DEC_931450": {
+    "subscribers": 5958,
+    "reviews": 17,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "okr-for-managers-and-employees_PAPAHR_DEC_636766": {
+    "subscribers": 3224,
+    "reviews": 5,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "cipd-level-3-complete-preparation-for-hr-certification-en_PAPAHR_DEC_661073": {
+    "subscribers": 1875,
+    "reviews": 18,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 41,
+      "end": "2027-01-25T08:05:00Z"
+    }
+  },
+  "product-owner-course-backlog-roadmap-230-tools_PAPAHR_DEC_942729": {
+    "subscribers": 276,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "chatgpt-for-hr_PAPAHR_DEC_886557": {
+    "subscribers": 3156,
+    "reviews": 2,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "sales-operations-director-forecast-pipeline-quotas-crm_PAPAHR_DEC_969356": {
+    "subscribers": 360,
+    "reviews": 1,
+    "rating": "4.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
   }
 }
