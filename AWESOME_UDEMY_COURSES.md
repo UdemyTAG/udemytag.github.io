@@ -38,17 +38,17 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **CEO Playbook: Generative AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ceo-playbook-generative-ai/) |
-| 2 | **B2B Outbound Lead Generation Mastery** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/b2b-outbound-lead-generation-mastery/) |
-| 3 | **Build Your Best Cold Email Strategy!** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-your-best-cold-email-strategy/) |
-| 4 | **Create a WordPress website with Hostinger!** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/create-a-wordpress-website-with-hostinger/) |
-| 5 | **DALL-E for Beginners: Learn to Create Art with AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/dall-e-for-beginners-learn-to-create-art-with-ai/) |
-| 6 | **C# Basics: From Zero to First Applications** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/c-basics-from-zero-to-first-applications/) |
-| 7 | **Craft Marketing Strategy in 5 Steps With Your AI-Copilot** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/craft-marketing-strategy-in-5-steps-with-your-ai-copilot/) |
-| 8 | **Postgraduate Diploma in Capital Market (PGDCM)** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/postgraduate-diploma-in-capital-market-pgdcm/) |
-| 9 | **Healthcare Facility Infection Prevention: Operations Guide** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/healthcare-facility-infection-prevention-operations-guide/) |
-| 10 | **PHP Laravel 2023: Build Travel Agency Management System** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-2023-build-travel-agency-management-system/) |
-| 11 | **Strategic Leadership: Direction and Execution, 360+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-leadership-direction-and-execution-360-tools/) |
+| 1 | **Job Grading Playbook: Grades and Salary Ranges, 330+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/job-grading-playbook-grades-and-salary-ranges-330-tools/) |
+| 2 | **CEO Playbook: Generative AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ceo-playbook-generative-ai/) |
+| 3 | **B2B Outbound Lead Generation Mastery** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/b2b-outbound-lead-generation-mastery/) |
+| 4 | **Build Your Best Cold Email Strategy!** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-your-best-cold-email-strategy/) |
+| 5 | **Create a WordPress website with Hostinger!** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/create-a-wordpress-website-with-hostinger/) |
+| 6 | **DALL-E for Beginners: Learn to Create Art with AI** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/dall-e-for-beginners-learn-to-create-art-with-ai/) |
+| 7 | **C# Basics: From Zero to First Applications** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/c-basics-from-zero-to-first-applications/) |
+| 8 | **Craft Marketing Strategy in 5 Steps With Your AI-Copilot** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/craft-marketing-strategy-in-5-steps-with-your-ai-copilot/) |
+| 9 | **Postgraduate Diploma in Capital Market (PGDCM)** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/postgraduate-diploma-in-capital-market-pgdcm/) |
+| 10 | **Healthcare Facility Infection Prevention: Operations Guide** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/healthcare-facility-infection-prevention-operations-guide/) |
+| 11 | **PHP Laravel 2023: Build Travel Agency Management System** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-2023-build-travel-agency-management-system/) |
 | 12 | **Revenue Recognition under IFRS 15 & ASC 606** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/revenue-recognition-under-ifrs-15-asc-606/) |
 | 13 | **Strategic Partnerships and Collaborations** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/strategic-partnerships-and-collaborations/) |
 | 14 | **Fire Up Creativity in Your Child** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fire-up-creativity-in-your-child/) |
