@@ -59295,5 +59295,72 @@
     "isFree": false,
     "instructors": "PapaHR ★ 180K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
     "campaign": null
+  },
+  "senior-executive-program-ai-robotics-and-systems_DECFREE01": {
+    "subscribers": 8545,
+    "reviews": 30,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "iot-security-beginners_A648890443731C4C35D6": {
+    "subscribers": 20981,
+    "reviews": 208,
+    "rating": "4.3",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Hassan Shafiq",
+    "campaign": null
+  },
+  "virtual-executive-assistant_0EA38BD8385123CBD364": {
+    "subscribers": 3960,
+    "reviews": 55,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 29,
+      "end": "2027-01-25T18:11:00Z"
+    }
+  },
+  "complete-facial-recognition-system-using-deep-face-model_30C8F290D616293D6888": {
+    "subscribers": 7523,
+    "reviews": 49,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "complete-python-game-development-course-from-zero-to-hero_25ED1946D8FD040AF3AC": {
+    "subscribers": 7481,
+    "reviews": 53,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185KF49E67": {
+    "subscribers": 9712,
+    "reviews": 207,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "claude-certified-architect-cca-f-zero-to-certification_Decfree25": {
+    "subscribers": 1122,
+    "reviews": 11,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Happy Bots Future of AI, Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
   }
 }
