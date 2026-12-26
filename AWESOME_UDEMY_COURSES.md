@@ -38,36 +38,36 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Emotional Intelligence in Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/emotional-intelligence-in-leadership/) |
-| 2 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
-| 3 | **Professional Diploma in Virtual Executive Assistant** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-virtual-executive-assistant/) |
-| 4 | **Jumpstart your Project Management career** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/jumpstart-your-project-management-career/) |
-| 5 | **How to Add Value in the Project Management Role** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-add-value-in-the-project-management-role/) |
-| 6 | **The 3C’s to Become an AI-Ready Project Manager** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-3c-s-to-become-an-ai-ready-project-manager/) |
-| 7 | **PHP Laravel: Build Real Estate Management System** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-build-real-estate-management-system/) |
-| 8 | **AI for Learning Design: Training That Adapts, 230+ Tools** | `Design` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-learning-design-training-that-adapts-230-tools/) |
-| 9 | **KPI Development: Build Effective Performance Systems [EN]** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/kpi-development-build-effective-performance-systems-en/) |
-| 10 | **Social Recruiting: LinkedIn Recruiter, GitHub, 230+ Tools** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-recruiting-linkedin-recruiter-github-230-tools/) |
-| 11 | **Project Manager Interview: Beat the Scorecard, 320+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-manager-interview-beat-the-scorecard-320-tools/) |
-| 12 | **Cross-Cultural Communication: When Yes Means No, 400 Tools** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/cross-cultural-communication-when-yes-means-no-400-tools/) |
-| 13 | **Coaching Skills for HR Google Approach ICF ECF Model [EN]** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/coaching-skills-for-hr-google-approach-icf-ecf-model-en/) |
-| 14 | **Gen Z HR Mastery: Hire, Engage, Retain Zoomers  [EN]** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/gen-z-hr-mastery-hire-engage-retain-zoomers-en/) |
-| 15 | **Facilitation Skills: Lead Productive Engaging Meetings [EN]** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/facilitation-skills-lead-productive-engaging-meetings-en/) |
-| 16 | **Facilitation for Trainers: Make the Group Do the Work** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/facilitation-for-trainers-make-the-group-do-the-work/) |
-| 17 | **How to become A-player: Productivity Checklist for HiPo [EN]** | `Personal Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-become-a-player-productivity-checklist-for-hipo-en/) |
-| 18 | **Prioritization, Decision Making: Focus on What Counts** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/prioritization-decision-making-focus-on-what-counts/) |
+| 1 | **Workplace Productivity - Supporting Others Through Change** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-supporting-others-through-change/) |
+| 2 | **Mental Health for the Workplace** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/mental-health-for-the-workplace/) |
+| 3 | **PHP Master Class - The Complete PHP Developer Course** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-master-class-the-complete-php-developer-course/) |
+| 4 | **Emotional Intelligence in Leadership** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/emotional-intelligence-in-leadership/) |
+| 5 | **Quantum Computing for Decision Makers: Executive Essentials** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/quantum-computing-for-decision-makers-executive-essentials/) |
+| 6 | **Professional Diploma in Virtual Executive Assistant** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-virtual-executive-assistant/) |
+| 7 | **Jumpstart your Project Management career** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/jumpstart-your-project-management-career/) |
+| 8 | **How to Add Value in the Project Management Role** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-add-value-in-the-project-management-role/) |
+| 9 | **AI for Learning Design: Training That Adapts, 230+ Tools** | `Design` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-learning-design-training-that-adapts-230-tools/) |
+| 10 | **KPI Development: Build Effective Performance Systems [EN]** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/kpi-development-build-effective-performance-systems-en/) |
+| 11 | **Social Recruiting: LinkedIn Recruiter, GitHub, 230+ Tools** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/social-recruiting-linkedin-recruiter-github-230-tools/) |
+| 12 | **Project Manager Interview: Beat the Scorecard, 320+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-manager-interview-beat-the-scorecard-320-tools/) |
+| 13 | **Cross-Cultural Communication: When Yes Means No, 400 Tools** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/cross-cultural-communication-when-yes-means-no-400-tools/) |
+| 14 | **Coaching Skills for HR Google Approach ICF ECF Model [EN]** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/coaching-skills-for-hr-google-approach-icf-ecf-model-en/) |
+| 15 | **Gen Z HR Mastery: Hire, Engage, Retain Zoomers  [EN]** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/gen-z-hr-mastery-hire-engage-retain-zoomers-en/) |
+| 16 | **Facilitation Skills: Lead Productive Engaging Meetings [EN]** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/facilitation-skills-lead-productive-engaging-meetings-en/) |
+| 17 | **Facilitation for Trainers: Make the Group Do the Work** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/facilitation-for-trainers-make-the-group-do-the-work/) |
+| 18 | **How to become A-player: Productivity Checklist for HiPo [EN]** | `Personal Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-become-a-player-productivity-checklist-for-hipo-en/) |
 | 19 | **CIPD Level 3 Course: UK HR Certification Prep, 400+ Tools** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/cipd-level-3-course-uk-hr-certification-prep-400-tools/) |
-| 20 | **Postgraduate Diploma in Capital Market (PGDCM)** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/postgraduate-diploma-in-capital-market-pgdcm/) |
-| 21 | **Revenue Recognition under IFRS 15 & ASC 606** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/revenue-recognition-under-ifrs-15-asc-606/) |
-| 22 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
-| 23 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
-| 24 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
-| 25 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
-| 26 | **Marketing Psychology Mastery: Digital Persuasion & Behavior** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/marketing-psychology-mastery-digital-persuasion-behavior/) |
-| 27 | **Fundamentals of Marketing and Brand Management Masterclass** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/fundamentals-of-marketing-and-brand-management-masterclass/) |
-| 28 | **B2B Strategy: The Ultimate Guide to Business Negotiation** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/b2b-strategy-the-ultimate-guide-to-business-negotiation/) |
-| 29 | **Marketing Strategy Masterclass: Build a Winning Growth Plan** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/marketing-strategy-masterclass-build-a-winning-growth-plan/) |
-| 30 | **Digital Marketing: Crisis & Reputation Management** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/digital-marketing-crisis-reputation-management/) |
+| 20 | **Revenue Recognition under IFRS 15 & ASC 606** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/revenue-recognition-under-ifrs-15-asc-606/) |
+| 21 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
+| 22 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
+| 23 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
+| 24 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
+| 25 | **PHP CodeIgniter 4: Build Coffee Shop Management System 2025** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-codeigniter-4-build-coffee-shop-management-system-2025/) |
+| 26 | **Java Fundamentals Course For Beginners** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/java-fundamentals-course-for-beginners/) |
+| 27 | **PHP Laravel: Build Amazing Streaming Service** | `Design` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-build-amazing-streaming-service/) |
+| 28 | **Microsoft Excel Masterclass: From Beginner to Advanced** | `Business` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/microsoft-excel-masterclass-from-beginner-to-advanced/) |
+| 29 | **Excel Data Analysis and Pivot Table: Build Smart Dashboards** | `Business` | ⭐ 3.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-analysis-and-pivot-table-build-smart-dashboards/) |
+| 30 | **Graphics Design and Video Editing: All in One Course** | `Design` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/graphics-design-and-video-editing-all-in-one-course/) |
 | 31 | **Bootcamp AZ-900: Microsoft Azure Fundamentals Course** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/bootcamp-az-900-microsoft-azure-fundamentals-course/) |
 | 32 | **Claude Certified Architect (CCA-F): Zero to Certification** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/claude-certified-architect-cca-f-zero-to-certification/) |
 | 33 | **Machine Learning Project Using : Google Teachable Machine** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/machine-learning-project-using-google-teachable-machine/) |
