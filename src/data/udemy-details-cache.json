@@ -59474,5 +59474,40 @@
     "isFree": false,
     "instructors": "Muhammad Riaz Uddin",
     "campaign": null
+  },
+  "fundamentals-of-financial-services_22NDDEC26": {
+    "subscribers": 55942,
+    "reviews": 3523,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 62,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "self-discipline-will-change-your-life-for-good_22NDDEC26": {
+    "subscribers": 54619,
+    "reviews": 336,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF79E67": {
+    "subscribers": 9740,
+    "reviews": 207,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
   }
 }
