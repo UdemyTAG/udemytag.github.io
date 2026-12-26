@@ -59407,5 +59407,72 @@
     "isFree": false,
     "instructors": "Erioluwa Olajide",
     "campaign": null
+  },
+  "php-codeigniter-4-build-coffee-shop-management-system-2025_CICOFFEESHOP66": {
+    "subscribers": 3696,
+    "reviews": 14,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": null
+  },
+  "java-fundamentals-course-for-beginners_B529DB56AF5D9B78A1D9": {
+    "subscribers": 34998,
+    "reviews": 690,
+    "rating": "3.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "php-laravel-2023-build-amazing-streaming-service_LARAVELSTREAMING107": {
+    "subscribers": 21079,
+    "reviews": 92,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": null
+  },
+  "php-master-class-the-complete-php-developer-course_36751BBDBD28A48E7AD0": {
+    "subscribers": 37093,
+    "reviews": 277,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-09T09:50:00Z"
+    }
+  },
+  "microsoft-excel-masterclass-from-beginner-to-advanced_3B1F14F6B4B1F864DCD1": {
+    "subscribers": 1715,
+    "reviews": 14,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "excel-data-analysis-and-pivot-table-build-smart-dashboards_9CC6DC7967055E7C1402": {
+    "subscribers": 1839,
+    "reviews": 8,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "graphics-design-and-video-editing-all-in-one-course_0569885911A35D1B30D7": {
+    "subscribers": 2140,
+    "reviews": 4,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
   }
 }
