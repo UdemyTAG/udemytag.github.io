@@ -1,6 +1,6 @@
 [
   {
-    "id": "course-1",
+    "id": "course-3",
     "slug": "american-english-vowels-for-chinese-professionals",
     "title": "American English Vowels for Chinese Professionals",
     "url": "https://www.udemy.com/course/vowels-for-advanced-chinese-learners-of-american-english/?couponCode=REALDISCDEC26",
@@ -20,50 +20,6 @@
     "remainingSlots": 42,
     "description": "American Vowels for Advanced Students with a Chinese Language Background",
     "expiryDate": "27/12/2026 4:34:49"
-  },
-  {
-    "id": "course-2",
-    "slug": "time-management-productivity-decision-making-tools-aids",
-    "title": "Time Management, Productivity, Decision Making Tools &  Aids",
-    "url": "https://www.udemy.com/course/time-management-productivity-decision-making-tools-aids/?couponCode=22NDDEC26",
-    "image": "https://img-c.udemycdn.com/course/240x135/4821416_6f9d_2.jpg",
-    "category": "Business",
-    "coupon": "22NDDEC26",
-    "instructor": "Baba Oyewole",
-    "originalPrice": "$39.99",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 53537,
-    "reviews": 652,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 33,
-    "quota": 100,
-    "remainingSlots": 67,
-    "description": "Tools, aids, tips and kits to help improve personal productivity",
-    "expiryDate": "27/12/2026 0:31:33"
-  },
-  {
-    "id": "course-3",
-    "slug": "economics-for-everyone-in-a-digital-first-world",
-    "title": "Economics for Everyone in a Digital First World",
-    "url": "https://www.udemy.com/course/economics-for-everyone-in-a-digital-first-world/?couponCode=22NDDEC26",
-    "image": "https://img-c.udemycdn.com/course/240x135/5852304_6ea0_2.jpg",
-    "category": "Business",
-    "coupon": "22NDDEC26",
-    "instructor": "Baba Oyewole, Timothy Oyewole",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.6",
-    "subscribers": 1792,
-    "reviews": 40,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 49,
-    "quota": 100,
-    "remainingSlots": 51,
-    "description": "Learn everything You need to about the fundamentals of Economics in a Digital focused world and ways to adapt.",
-    "expiryDate": "27/12/2026 0:31:33"
   },
   {
     "id": "course-4",
@@ -243,28 +199,6 @@
   },
   {
     "id": "course-14",
-    "slug": "php-master-class-the-complete-php-developer-course",
-    "title": "PHP Master Class - The Complete PHP Developer Course",
-    "url": "https://www.udemy.com/course/php-master-class-the-complete-php-developer-course/?couponCode=36751BBDBD28A48E7AD0",
-    "image": "https://img-c.udemycdn.com/course/240x135/5636472_7921.jpg",
-    "category": "Development",
-    "coupon": "36751BBDBD28A48E7AD0",
-    "instructor": "Sara Academy",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.2",
-    "subscribers": 37093,
-    "reviews": 277,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 87,
-    "quota": 100,
-    "remainingSlots": 13,
-    "description": "Learn Everything You Need to Become a Professional PHP Developer . A true PHP for Beginners Course",
-    "expiryDate": "26/12/2026 16:36:42"
-  },
-  {
-    "id": "course-15",
     "slug": "emotional-intelligence-in-leadership",
     "title": "Emotional Intelligence in Leadership",
     "url": "https://www.udemy.com/course/emotional-intelligence-in-leadership-y/?couponCode=08THDEC",
@@ -286,7 +220,7 @@
     "expiryDate": "26/12/2026 7:59:55"
   },
   {
-    "id": "course-16",
+    "id": "course-15",
     "slug": "quantum-computing-for-decision-makers-executive-essentials",
     "title": "Quantum Computing for Decision Makers: Executive Essentials",
     "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE01",
@@ -308,7 +242,7 @@
     "expiryDate": "26/12/2026 1:32:53"
   },
   {
-    "id": "course-21",
+    "id": "course-19",
     "slug": "how-to-add-value-in-the-project-management-role",
     "title": "How to Add Value in the Project Management Role",
     "url": "https://www.udemy.com/course/how-to-add-value-in-the-project-management-role/?couponCode=CHRISTMASDAY",
@@ -330,7 +264,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-22",
+    "id": "course-20",
     "slug": "ai-for-learning-design-training-that-adapts-230-tools",
     "title": "AI for Learning Design: Training That Adapts, 230+ Tools",
     "url": "https://www.udemy.com/course/gamification-in-hr-boost-engagement-recruitment-culture/?couponCode=PAPAHR_DEC_992230",
@@ -352,7 +286,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-23",
+    "id": "course-21",
     "slug": "social-recruiting-linkedin-recruiter-github-230-tools",
     "title": "Social Recruiting: LinkedIn Recruiter, GitHub, 230+ Tools",
     "url": "https://www.udemy.com/course/social-media-recruitment-from-linkedin-to-facebook-github/?couponCode=PAPAHR_DEC_902640",
@@ -374,7 +308,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-24",
+    "id": "course-22",
     "slug": "cross-cultural-communication-when-yes-means-no-400-tools",
     "title": "Cross-Cultural Communication: When Yes Means No, 400 Tools",
     "url": "https://www.udemy.com/course/mastering-cross-cultural-communication-in-global-teams/?couponCode=PAPAHR_DEC_655329",
@@ -396,7 +330,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-25",
+    "id": "course-23",
     "slug": "coaching-skills-for-hr-google-approach-icf-ecf-model-en",
     "title": "Coaching Skills for HR Google Approach ICF ECF Model [EN]",
     "url": "https://www.udemy.com/course/coaching-skills-for-hr-google-approach-icf-ecf-model/?couponCode=PAPAHR_DEC_799187",
@@ -418,7 +352,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-26",
+    "id": "course-24",
     "slug": "gen-z-hr-mastery-hire-engage-retain-zoomers-en",
     "title": "Gen Z HR Mastery: Hire, Engage, Retain Zoomers  [EN]",
     "url": "https://www.udemy.com/course/gen-z-hr-mastery-hire-engage-retain-zoomers-generation/?couponCode=PAPAHR_DEC_457313",
@@ -440,7 +374,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-27",
+    "id": "course-25",
     "slug": "facilitation-for-trainers-make-the-group-do-the-work",
     "title": "Facilitation for Trainers: Make the Group Do the Work",
     "url": "https://www.udemy.com/course/hr-bots-ru/?couponCode=PAPAHR_DEC_812486",
@@ -462,7 +396,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-28",
+    "id": "course-26",
     "slug": "how-to-become-a-player-productivity-checklist-for-hipo-en",
     "title": "How to become A-player: Productivity Checklist for HiPo [EN]",
     "url": "https://www.udemy.com/course/a-player-employee-training-personal-effectiveness/?couponCode=PAPAHR_DEC_931450",
@@ -484,7 +418,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-29",
+    "id": "course-27",
     "slug": "cipd-level-3-course-uk-hr-certification-prep-400-tools",
     "title": "CIPD Level 3 Course: UK HR Certification Prep, 400+ Tools",
     "url": "https://www.udemy.com/course/cipd-level-3-complete-preparation-for-hr-certification-en/?couponCode=PAPAHR_DEC_661073",
@@ -506,7 +440,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-31",
+    "id": "course-29",
     "slug": "revenue-recognition-under-ifrs-15-asc-606",
     "title": "Revenue Recognition under IFRS 15 & ASC 606",
     "url": "https://www.udemy.com/course/revenue-recognition-under-ifrs-15-asc-606/?couponCode=373BAA62498B83D513E4",
@@ -528,7 +462,7 @@
     "expiryDate": "24/12/2026 8:15:51"
   },
   {
-    "id": "course-32",
+    "id": "course-30",
     "slug": "financial-services-overview-of-retail-banking",
     "title": "Financial Services - Overview of Retail Banking",
     "url": "https://www.udemy.com/course/financial-services-overview-of-retail-banking/?couponCode=08THDEC",
@@ -550,7 +484,7 @@
     "expiryDate": "24/12/2026 3:30:17"
   },
   {
-    "id": "course-33",
+    "id": "course-31",
     "slug": "workplace-productivity-coping-with-the-anxiety-of-leadership",
     "title": "Workplace Productivity-Coping with the Anxiety of Leadership",
     "url": "https://www.udemy.com/course/workplace-productivity-coping-with-the-anxiety-of-leadership/?couponCode=08THDEC",
@@ -572,7 +506,7 @@
     "expiryDate": "24/12/2026 3:30:17"
   },
   {
-    "id": "course-34",
+    "id": "course-32",
     "slug": "financial-services-basics-of-business-corporate-banking",
     "title": "Financial Services - Basics of Business & Corporate Banking",
     "url": "https://www.udemy.com/course/financial-services-basics-of-business-corporate-banking/?couponCode=08THDEC",
@@ -594,7 +528,7 @@
     "expiryDate": "24/12/2026 3:30:17"
   },
   {
-    "id": "course-35",
+    "id": "course-33",
     "slug": "financial-services-funds-flow-optimization-concepts",
     "title": "Financial Services - Funds Flow Optimization Concepts",
     "url": "https://www.udemy.com/course/financial-services-funds-flow-optimization-concepts/?couponCode=08THDEC",
@@ -614,6 +548,50 @@
     "remainingSlots": 74,
     "description": "Introductions to the Considerations/Theories for an Efficient (cost-effective) and Effective Funds Flow",
     "expiryDate": "24/12/2026 3:30:17"
+  },
+  {
+    "id": "course-1",
+    "slug": "school-of-ai-certified-solutions-architect-associate",
+    "title": "School of AI Certified Solutions Architect (Associate)",
+    "url": "https://www.udemy.com/course/school-of-ai-certified-solutions-architect-associate/?couponCode=DECFREE01",
+    "image": "https://img-c.udemycdn.com/course/240x135/6839495_bb9f_2.jpg",
+    "category": "Development",
+    "coupon": "DECFREE01",
+    "instructor": "School of AI",
+    "originalPrice": "$19.99",
+    "discountPrice": "$19.99",
+    "rating": "4.6",
+    "subscribers": 10089,
+    "reviews": 25,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Master AWS cloud design, high availability, and secure architectures to become a certified Solutions Architect",
+    "expiryDate": "27/12/2026 12:05:49"
+  },
+  {
+    "id": "course-2",
+    "slug": "claude-certified-architect-cca-f-zero-to-certification",
+    "title": "Claude Certified Architect (CCA-F): Zero to Certification",
+    "url": "https://www.udemy.com/course/claude-certified-architect-cca-f-zero-to-certification/?couponCode=Decfree27",
+    "image": "https://img-c.udemycdn.com/course/240x135/7505783_05f7_2.jpg",
+    "category": "Development",
+    "coupon": "Decfree27",
+    "instructor": "Happy Bots Future of AI, Learning Technologies [130000+ Students worldwide]",
+    "originalPrice": "$19.99",
+    "discountPrice": "$19.99",
+    "rating": "4.2",
+    "subscribers": 1258,
+    "reviews": 23,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Claude AI Architecture, Agentic Workflows, Claude Code, MCP Integration, Tool Design, Context Engineering & Exam Prep",
+    "expiryDate": "27/12/2026 12:05:49"
   },
   {
     "id": "course-10",
@@ -660,29 +638,7 @@
     "expiryDate": "26/12/2026 16:36:42"
   },
   {
-    "id": "course-17",
-    "slug": "claude-certified-architect-cca-f-zero-to-certification",
-    "title": "Claude Certified Architect (CCA-F): Zero to Certification",
-    "url": "https://www.udemy.com/course/claude-certified-architect-cca-f-zero-to-certification/?couponCode=Decfree25",
-    "image": "https://img-c.udemycdn.com/course/240x135/7505783_05f7_2.jpg",
-    "category": "Development",
-    "coupon": "Decfree25",
-    "instructor": "Happy Bots Future of AI, Learning Technologies [130000+ Students worldwide]",
-    "originalPrice": "Free",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 1122,
-    "reviews": 11,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Claude AI Architecture, Agentic Workflows, Claude Code, MCP Integration, Tool Design, Context Engineering & Exam Prep",
-    "expiryDate": "26/12/2026 1:32:53"
-  },
-  {
-    "id": "course-18",
+    "id": "course-16",
     "slug": "machine-learning-project-using-google-teachable-machine",
     "title": "Machine Learning Project Using : Google Teachable Machine",
     "url": "https://www.udemy.com/course/complete-machine-learning-advanced-course-teachable-machine/",
@@ -704,7 +660,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-19",
+    "id": "course-17",
     "slug": "ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo",
     "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
     "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=Decfree25",
@@ -726,7 +682,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-20",
+    "id": "course-18",
     "slug": "become-master-in-uipath-world",
     "title": "Become Master in UiPath World",
     "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=Decfree25",
@@ -748,7 +704,7 @@
     "expiryDate": "25/12/2026 17:02:58"
   },
   {
-    "id": "course-30",
+    "id": "course-28",
     "slug": "forward-deployed-engineer-fde-crash-course-2027-28",
     "title": "Forward Deployed Engineer (FDE) Crash course 2027-28",
     "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=NOVFREE03",

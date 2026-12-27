@@ -59522,5 +59522,23 @@
       "rem": 42,
       "end": "2027-01-26T18:08:00Z"
     }
+  },
+  "school-of-ai-certified-solutions-architect-associate_DECFREE01": {
+    "subscribers": 10089,
+    "reviews": 25,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "School of AI",
+    "campaign": null
+  },
+  "claude-certified-architect-cca-f-zero-to-certification_Decfree27": {
+    "subscribers": 1258,
+    "reviews": 23,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Happy Bots Future of AI, Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
   }
 }
