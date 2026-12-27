@@ -1,6 +1,6 @@
 [
   {
-    "id": "course-3",
+    "id": "course-4",
     "slug": "american-english-vowels-for-chinese-professionals",
     "title": "American English Vowels for Chinese Professionals",
     "url": "https://www.udemy.com/course/vowels-for-advanced-chinese-learners-of-american-english/?couponCode=REALDISCDEC26",
@@ -20,28 +20,6 @@
     "remainingSlots": 42,
     "description": "American Vowels for Advanced Students with a Chinese Language Background",
     "expiryDate": "27/12/2026 4:34:49"
-  },
-  {
-    "id": "course-4",
-    "slug": "financial-services-private-banking-wealth-management",
-    "title": "Financial Services: Private Banking & Wealth Management",
-    "url": "https://www.udemy.com/course/financial-services-private-banking-wealth-management/?couponCode=22NDDEC26",
-    "image": "https://img-c.udemycdn.com/course/240x135/7213225_1199.jpg",
-    "category": "Business",
-    "coupon": "22NDDEC26",
-    "instructor": "Baba Oyewole",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.2",
-    "subscribers": 1896,
-    "reviews": 58,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 39,
-    "quota": 100,
-    "remainingSlots": 61,
-    "description": "An introductory course to two sectors of Financial Services not often understood.",
-    "expiryDate": "27/12/2026 0:31:33"
   },
   {
     "id": "course-5",
@@ -551,6 +529,28 @@
   },
   {
     "id": "course-1",
+    "slug": "iso-9001-2026-foundation-the-standard-clause-by-clause",
+    "title": "ISO 9001:2026 Foundation: The Standard Clause by Clause",
+    "url": "https://www.udemy.com/course/iso-90012026-foundation-the-standard-clause-by-clause/?couponCode=2E7F353E066E78D27555",
+    "image": "https://img-c.udemycdn.com/course/240x135/7343031_62cf_2.jpg",
+    "category": "Development",
+    "coupon": "2E7F353E066E78D27555",
+    "instructor": "Dr. Amar Massoud",
+    "originalPrice": "$39.99",
+    "discountPrice": "$39.99",
+    "rating": "4.3",
+    "subscribers": 217,
+    "reviews": 4,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Read and understand the new sixth edition of ISO 9001 — every clause, every 2026 change, exam-ready.",
+    "expiryDate": "27/12/2026 19:54:56"
+  },
+  {
+    "id": "course-2",
     "slug": "school-of-ai-certified-solutions-architect-associate",
     "title": "School of AI Certified Solutions Architect (Associate)",
     "url": "https://www.udemy.com/course/school-of-ai-certified-solutions-architect-associate/?couponCode=DECFREE01",
@@ -572,7 +572,7 @@
     "expiryDate": "27/12/2026 12:05:49"
   },
   {
-    "id": "course-2",
+    "id": "course-3",
     "slug": "claude-certified-architect-cca-f-zero-to-certification",
     "title": "Claude Certified Architect (CCA-F): Zero to Certification",
     "url": "https://www.udemy.com/course/claude-certified-architect-cca-f-zero-to-certification/?couponCode=Decfree27",
