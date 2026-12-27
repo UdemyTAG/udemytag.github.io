@@ -59509,5 +59509,18 @@
     "isFree": false,
     "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
     "campaign": null
+  },
+  "vowels-for-advanced-chinese-learners-of-american-english_REALDISCDEC26": {
+    "subscribers": 10907,
+    "reviews": 85,
+    "rating": "4.7",
+    "price": "$69.99",
+    "isFree": true,
+    "instructors": "Sheila Lebedenko",
+    "campaign": {
+      "max": 100,
+      "rem": 42,
+      "end": "2027-01-26T18:08:00Z"
+    }
   }
 }
