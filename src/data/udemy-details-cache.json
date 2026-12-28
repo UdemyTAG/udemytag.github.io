@@ -59558,5 +59558,31 @@
     "isFree": false,
     "instructors": "Hassan Shafiq",
     "campaign": null
+  },
+  "professional-diploma-in-procurement-management_2DF653EC5452AD80AB74": {
+    "subscribers": 3845,
+    "reviews": 35,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "officeadministrationmanagement_66CB64ECC2C1D468B1F8": {
+    "subscribers": 2666,
+    "reviews": 160,
+    "rating": "3.5",
+    "price": "$59.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
   }
 }
