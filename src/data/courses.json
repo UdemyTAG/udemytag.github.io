@@ -1,6 +1,6 @@
 [
   {
-    "id": "course-4",
+    "id": "course-5",
     "slug": "american-english-vowels-for-chinese-professionals",
     "title": "American English Vowels for Chinese Professionals",
     "url": "https://www.udemy.com/course/vowels-for-advanced-chinese-learners-of-american-english/?couponCode=REALDISCDEC26",
@@ -20,28 +20,6 @@
     "remainingSlots": 42,
     "description": "American Vowels for Advanced Students with a Chinese Language Background",
     "expiryDate": "27/12/2026 4:34:49"
-  },
-  {
-    "id": "course-5",
-    "slug": "introduction-to-financial-products-services",
-    "title": "Introduction to Financial Products & Services",
-    "url": "https://www.udemy.com/course/introduction-to-financial-products-services-i/?couponCode=08THDEC",
-    "image": "https://img-c.udemycdn.com/course/240x135/5878864_c0b0_3.jpg",
-    "category": "Development",
-    "coupon": "08THDEC",
-    "instructor": "Baba Oyewole, Timothy Oyewole",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.5",
-    "subscribers": 29632,
-    "reviews": 678,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 28,
-    "quota": 100,
-    "remainingSlots": 72,
-    "description": "Learn about various Financial Services segments, products, services, definition, examples, risks and benefits",
-    "expiryDate": "27/12/2026 0:31:33"
   },
   {
     "id": "course-6",
@@ -529,6 +507,28 @@
   },
   {
     "id": "course-1",
+    "slug": "cracking-microsoft-office-files-passwords-ethical-hacking",
+    "title": "Cracking Microsoft Office files Passwords | Ethical Hacking",
+    "url": "https://www.udemy.com/course/office-password-cracking/?couponCode=D56E6E87B5C7DDA0044F",
+    "image": "https://img-c.udemycdn.com/course/240x135/4847822_81cd.jpg",
+    "category": "IT & Software",
+    "coupon": "D56E6E87B5C7DDA0044F",
+    "instructor": "Hassan Shafiq",
+    "originalPrice": "$39.99",
+    "discountPrice": "$39.99",
+    "rating": "3.9",
+    "subscribers": 76000,
+    "reviews": 521,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Learn to crack passwords for Word, Excel and PowerPoint files on Windows and on Kali Linux",
+    "expiryDate": "28/12/2026 2:30:50"
+  },
+  {
+    "id": "course-2",
     "slug": "iso-9001-2026-foundation-the-standard-clause-by-clause",
     "title": "ISO 9001:2026 Foundation: The Standard Clause by Clause",
     "url": "https://www.udemy.com/course/iso-90012026-foundation-the-standard-clause-by-clause/?couponCode=2E7F353E066E78D27555",
@@ -550,7 +550,7 @@
     "expiryDate": "27/12/2026 19:54:56"
   },
   {
-    "id": "course-2",
+    "id": "course-3",
     "slug": "school-of-ai-certified-solutions-architect-associate",
     "title": "School of AI Certified Solutions Architect (Associate)",
     "url": "https://www.udemy.com/course/school-of-ai-certified-solutions-architect-associate/?couponCode=DECFREE01",
@@ -572,7 +572,7 @@
     "expiryDate": "27/12/2026 12:05:49"
   },
   {
-    "id": "course-3",
+    "id": "course-4",
     "slug": "claude-certified-architect-cca-f-zero-to-certification",
     "title": "Claude Certified Architect (CCA-F): Zero to Certification",
     "url": "https://www.udemy.com/course/claude-certified-architect-cca-f-zero-to-certification/?couponCode=Decfree27",
