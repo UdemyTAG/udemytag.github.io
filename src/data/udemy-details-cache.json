@@ -59593,5 +59593,166 @@
     "isFree": false,
     "instructors": "Abul Hossain",
     "campaign": null
+  },
+  "revenue-operations-intelligence-revops-roi-blueprint_E7291600354B63D7BDB3": {
+    "subscribers": 2599,
+    "reviews": 17,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Academy of Genius Graduates",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "bootcamp-az-900-microsoft-azure-fundamentals_C11E7F7101185CF45E67": {
+    "subscribers": 9787,
+    "reviews": 207,
+    "rating": "4.4",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "php-codeigniter-4-for-beginners-2023-build-full-blog-system_CIBLOG89": {
+    "subscribers": 14423,
+    "reviews": 57,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-28T08:45:00Z"
+    }
+  },
+  "how-to-transform-your-life-practical-ways_22NDDEC26": {
+    "subscribers": 34323,
+    "reviews": 121,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "fundamentals-of-successful-leadership-leading-with-impact_22NDDEC26": {
+    "subscribers": 58228,
+    "reviews": 2701,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "personal-growth-affirmations-and-taking-action_22NDDEC26": {
+    "subscribers": 34525,
+    "reviews": 165,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "strategic-hr-management-people-analytics-with-ai_82F5526ED1222AFA2074": {
+    "subscribers": 100,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Prashant Zambre",
+    "campaign": null
+  },
+  "leadership-leading-a-community_22NDDEC26": {
+    "subscribers": 51993,
+    "reviews": 981,
+    "rating": "4.0",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "vigilant-leadership_22NDDEC26": {
+    "subscribers": 39970,
+    "reviews": 1035,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Helen Hicks",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "purpose-driven-leadership-t_22NDDEC26": {
+    "subscribers": 29100,
+    "reviews": 167,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Timothy Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 77,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "leadership-through-tough-times_22NDDEC26": {
+    "subscribers": 28698,
+    "reviews": 218,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole",
+    "campaign": {
+      "max": 100,
+      "rem": 72,
+      "end": "2027-01-22T08:00:00Z"
+    }
+  },
+  "pgd-in-scom_54F71A7DCF2D6BC9D621": {
+    "subscribers": 3278,
+    "reviews": 59,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "ai-tools-for-non-tech-creators_E3908D09355C42DAD9AD": {
+    "subscribers": 3751,
+    "reviews": 8,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
   }
 }
