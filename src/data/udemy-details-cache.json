@@ -59754,5 +59754,478 @@
       "rem": null,
       "end": "2026-12-31T08:00:00Z"
     }
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree29": {
+    "subscribers": 7002,
+    "reviews": 87,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "python-and-django-for-beginners_38B7FA87921A5C1A4431": {
+    "subscribers": 314423,
+    "reviews": 2948,
+    "rating": "4.4",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Horizon Tech",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "become-master-in-uipath-world_Decfree29": {
+    "subscribers": 3903,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "excel-formulas-functions-beginner-to-expert-course_CEC756F9DD412616A0CC": {
+    "subscribers": 75618,
+    "reviews": 1009,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Web Oral",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "chatgpt-make-money-with-chatgpt-as-a-new-freelancer_4036E78ABE5D61F01C79": {
+    "subscribers": 55292,
+    "reviews": 737,
+    "rating": "4.0",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Web Oral",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "adobe-illustrator-for-graphic-designers-and-freelancers_62EA7069E9E3A096F7D6": {
+    "subscribers": 2707,
+    "reviews": 5,
+    "rating": "3.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "adobe-premiere-pro-for-content-creators-and-youtubers_BAD989C5A98F0A2734AA": {
+    "subscribers": 2627,
+    "reviews": 7,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": 100,
+      "rem": 10,
+      "end": "2027-01-11T04:18:00Z"
+    }
+  },
+  "java-programming-masterclass-from-beginner-to-expert-i_ECB80C48A9576ED092CB": {
+    "subscribers": 1844,
+    "reviews": 11,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "mastering-c-plus-language-c-programming-for-beginners_9E7F69853CE724690DD2": {
+    "subscribers": 32590,
+    "reviews": 375,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-14T04:40:00Z"
+    }
+  },
+  "capcut-for-social-media-video-editing-beginner-to-pro_46437AD9CC4CDF84EAFF": {
+    "subscribers": 16238,
+    "reviews": 101,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "numpy-scipy-matplotlib-pandas-a-z-machine-learning_DA0AC65A7406F33317B9": {
+    "subscribers": 52499,
+    "reviews": 571,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "the-complete-python-bootcamp-from-zero-to-expert_2D07D00DB5E73EB71B67": {
+    "subscribers": 60322,
+    "reviews": 766,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "microsoft-office-training-master-excel-powerpoint-word_8A913E710A9CAAD32E88": {
+    "subscribers": 15013,
+    "reviews": 209,
+    "rating": "4.3",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "google-sheets-the-complete-google-sheets-course_D4E6246DF9EE7BF0658E": {
+    "subscribers": 26014,
+    "reviews": 210,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "azure-data-engineering-masters_4D9088F9B83835A82F04": {
+    "subscribers": 11082,
+    "reviews": 468,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Satyajit Pattnaik, Praveen Kumar",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "data-science-ai-masters-from-python-to-gen-ai_D4307CB357096CBFBE21": {
+    "subscribers": 37490,
+    "reviews": 2989,
+    "rating": "4.7",
+    "price": "$84.99",
+    "isFree": false,
+    "instructors": "Dr. Satyajit Pattnaik, Satyajit Pattnaik",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "microsoft-power-bi-complete-guide-2022-edition_8656F435AF6BF508B109": {
+    "subscribers": 8067,
+    "reviews": 428,
+    "rating": "4.7",
+    "price": "$74.99",
+    "isFree": false,
+    "instructors": "Dr. Satyajit Pattnaik",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "mastering-generative-ai_C2A21FCB92D8823F62C7": {
+    "subscribers": 31963,
+    "reviews": 1938,
+    "rating": "4.6",
+    "price": "$79.99",
+    "isFree": false,
+    "instructors": "Dr. Satyajit Pattnaik, Satyajit Pattnaik",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "data-analytics-masters-basics-to-advanced_ABA3CD7E8889B5B6C856": {
+    "subscribers": 42694,
+    "reviews": 4255,
+    "rating": "4.5",
+    "price": "$79.99",
+    "isFree": false,
+    "instructors": "Dr. Satyajit Pattnaik, Satyajit Pattnaik",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "learn-salesforce-admin-developer-with-lwc-live-project_5C2AF6F8CD75E4F89D65": {
+    "subscribers": 27436,
+    "reviews": 1345,
+    "rating": "4.7",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Parag Jambhulkar",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "salesforce-lwc-lightning-web-component-with-live-project_D777372E5211ACBF867F": {
+    "subscribers": 16873,
+    "reviews": 391,
+    "rating": "4.8",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Parag Jambhulkar",
+    "campaign": {
+      "max": 100,
+      "rem": 49,
+      "end": "2027-01-02T08:00:00Z"
+    }
+  },
+  "learn-cpp-programming-beginner-to-advanced_5B2D7E06ADD6DB98DC95": {
+    "subscribers": 18920,
+    "reviews": 419,
+    "rating": "4.8",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Parag Jambhulkar",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-02T08:00:00Z"
+    }
+  },
+  "linkedin-ads-masterclass-2023-all-campaigns-features_6C3DC1F649CD29024D52": {
+    "subscribers": 27264,
+    "reviews": 723,
+    "rating": "4.7",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "full-ai-course-chatgpt-google-gemini-midjourney-firefly_62799E9A1454EF9BCF7A": {
+    "subscribers": 23464,
+    "reviews": 756,
+    "rating": "4.6",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "sell-digital-products-2025-online-business-mastery-guide_433EA5FCE025965AC8E8": {
+    "subscribers": 4471,
+    "reviews": 86,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Digital School",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "the-shopify-dropshipping-course-start-selling-online-today_B0BBD86F228F61DC67BA": {
+    "subscribers": 12463,
+    "reviews": 291,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "the-ultimate-google-tag-manager-course-beginner-to-advanced_C928F5B2742CA43CAB71": {
+    "subscribers": 16567,
+    "reviews": 434,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-02T11:05:00Z"
+    }
+  },
+  "chatgpt-advanced-course-learn-chatgpt-gemini-more_6A4F839AC00E9E6F3396": {
+    "subscribers": 16423,
+    "reviews": 393,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "google-ads-masterclass-2021-all-campaign-creations_772D2DCE6104A28D2E39": {
+    "subscribers": 32350,
+    "reviews": 875,
+    "rating": "4.7",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "facebook-ads-masterclass-2023-all-campaigns-features_29A1D47522938493443D": {
+    "subscribers": 31889,
+    "reviews": 692,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "google-ads-masterclass-2025-all-features-campaign-setups_968D653CF4B6CE314578": {
+    "subscribers": 10586,
+    "reviews": 305,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Digital School",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "master-11-ad-platforms-2025-the-ultimate-paid-ads-course_08DCE5FC226474815388": {
+    "subscribers": 10005,
+    "reviews": 196,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Digital School",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "full-digital-marketing-course-2025-ppc-seo-smm-gtm-ga4_EEBA13DB4B00545532D3": {
+    "subscribers": 13477,
+    "reviews": 555,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Digital School",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "mastering-web-performance-optimization_E8B42480E2EDDA6E121F": {
+    "subscribers": 12118,
+    "reviews": 738,
+    "rating": "4.7",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "Vitor Fonseca",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "complete-power-bi-course-for-beginners-to-intermediate_C82379B9E5E17E396B33": {
+    "subscribers": 11835,
+    "reviews": 202,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "frontend-architecture-and-patterns_2EDFBD1351FBB73B5F2D": {
+    "subscribers": 10111,
+    "reviews": 561,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Vitor Fonseca",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "complete-face-recognition-attendance-system-using-knn_30508BFE0820B9A18E16": {
+    "subscribers": 8036,
+    "reviews": 77,
+    "rating": "3.8",
+    "price": "$27.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
   }
 }
