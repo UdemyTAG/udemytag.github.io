@@ -60227,5 +60227,44 @@
       "rem": null,
       "end": "2026-12-31T08:00:00Z"
     }
+  },
+  "php-laravel-2023-build-coffee-shop-management-system_LARAVECOFFEE75": {
+    "subscribers": 24402,
+    "reviews": 146,
+    "rating": "4.6",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "responsive-web-design-with-css-a-complete-css-guide_20442C05C58617075140": {
+    "subscribers": 8699,
+    "reviews": 56,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sheikh Coding Institute",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "php-codeigniter-4-build-restaurant-management-system-2025_CIRESTURANT66": {
+    "subscribers": 2928,
+    "reviews": 12,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
   }
 }
