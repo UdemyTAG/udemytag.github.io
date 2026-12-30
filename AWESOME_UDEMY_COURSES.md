@@ -38,35 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
-| 2 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
-| 3 | **Love After Baby: Reconnecting as a Couple Post-Parenthood** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/love-after-baby-reconnecting-as-a-couple-post-parenthood/) |
-| 4 | **Postgraduate Diploma in Fire Safety & Risk Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/postgraduate-diploma-in-fire-safety-risk-management/) |
-| 5 | **Fundamentals of Financial Services** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fundamentals-of-financial-services/) |
-| 6 | **American English Vowels for Chinese Professionals** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/american-english-vowels-for-chinese-professionals/) |
-| 7 | **Adobe Premiere Pro for Content Creators and YouTubers** | `Marketing` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-for-content-creators-and-youtubers/) |
-| 8 | **Mastering C++ Language - C++ Programming For Beginners** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-c-language-c-programming-for-beginners/) |
-| 9 | **Salesforce LWC (Lightning Web Component) with Live Project** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/salesforce-lwc-lightning-web-component-with-live-project/) |
-| 10 | **The Ultimate Google Tag Manager Course: Beginner to Advanced** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-google-tag-manager-course-beginner-to-advanced/) |
-| 11 | **PHP CodeIgniter 4 for Beginners: Build Full Blog System** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-codeigniter-4-for-beginners-build-full-blog-system/) |
-| 12 | **How to Transform Your Life - practical ways** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-transform-your-life-practical-ways/) |
-| 13 | **Fundamentals of  Successful Leadership - Leading with Impact** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fundamentals-of-successful-leadership-leading-with-impact/) |
-| 14 | **Personal Growth - Affirmations and Taking Action** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/personal-growth-affirmations-and-taking-action/) |
-| 15 | **Leadership - Leading a Community** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-leading-a-community/) |
-| 16 | **Self Discipline will Change Your life for GOOD** | `Personal Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/self-discipline-will-change-your-life-for-good/) |
-| 17 | **Vigilant Leadership** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/vigilant-leadership/) |
-| 18 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
-| 19 | **Purpose Driven Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/purpose-driven-leadership/) |
-| 20 | **Leadership Through Tough Times** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-through-tough-times/) |
-| 21 | **Become Master in UiPath World** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-master-in-uipath-world/) |
-| 22 | **PGD in Fire Safety and Emergency Management** | `Business` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/pgd-in-fire-safety-and-emergency-management/) |
-| 23 | **User Stories+User Story Writing: Agile Scrum & Product Owner** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/user-stories-user-story-writing-agile-scrum-product-owner/) |
-| 24 | **MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/) |
-| 25 | **Machine Learning Project Using : Google Teachable Machine** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/machine-learning-project-using-google-teachable-machine/) |
-| 26 | **Mastering Procurement and Supply Chain Management** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-procurement-and-supply-chain-management/) |
-| 27 | **Bootcamp AZ-900: Microsoft Azure Fundamentals Course** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/bootcamp-az-900-microsoft-azure-fundamentals-course/) |
-| 28 | **Masterclass YouTube UI/UX Design: Create Stunning Design** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/masterclass-youtube-ui-ux-design-create-stunning-design/) |
-| 29 | **Complete Object Detection Using YOLOv7 Project From Scratch** | `Development` | ⭐ 3.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-object-detection-using-yolov7-project-from-scratch/) |
-| 30 | **Revenue Operations & Intelligence (RevOps & RO&I) Blueprint** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/revenue-operations-intelligence-revops-ro-i-blueprint/) |
+| 1 | **PHP CodeIgniter 4 for Beginners: Build Full Blog System** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-codeigniter-4-for-beginners-build-full-blog-system/) |
+| 2 | **How to Transform Your Life - practical ways** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/how-to-transform-your-life-practical-ways/) |
+| 3 | **Personal Growth - Affirmations and Taking Action** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/personal-growth-affirmations-and-taking-action/) |
+| 4 | **Professional Diploma in Logistics Management** | `Business` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-logistics-management/) |
+| 5 | **Designated Safeguarding Lead (DSL) Training for Schools** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/designated-safeguarding-lead-dsl-training-for-schools/) |
+| 6 | **Certification in Child Psychology and Child Development** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/certification-in-child-psychology-and-child-development/) |
+| 7 | **Principles of Effective Communication** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/principles-of-effective-communication/) |
+| 8 | **Audit Administration - Audit Sampling** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-audit-sampling/) |
+| 9 | **Project Management: Post Mortems** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-management-post-mortems/) |
+| 10 | **Organizational Influences & Project Management Lifecycle** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-influences-project-management-lifecycle/) |
+| 11 | **Constructive Debates In the Workplace** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/constructive-debates-in-the-workplace/) |
+| 12 | **Financial Services: Overview of Commodities** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-commodities/) |
+| 13 | **Financial Services: Financial Wellbeing for Employees** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/) |
+| 14 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
+| 15 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
+| 16 | **Financial Services: Sovereign Wealth & National Funds** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-sovereign-wealth-national-funds/) |
+| 17 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
+| 18 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
+| 19 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
+| 20 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
+| 21 | **Love After Baby: Reconnecting as a Couple Post-Parenthood** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/love-after-baby-reconnecting-as-a-couple-post-parenthood/) |
+| 22 | **Mastering C++ Language - C++ Programming For Beginners** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-c-language-c-programming-for-beginners/) |
+| 23 | **Salesforce LWC (Lightning Web Component) with Live Project** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/salesforce-lwc-lightning-web-component-with-live-project/) |
+| 24 | **The Ultimate Google Tag Manager Course: Beginner to Advanced** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-ultimate-google-tag-manager-course-beginner-to-advanced/) |
+| 25 | **Fundamentals of  Successful Leadership - Leading with Impact** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/fundamentals-of-successful-leadership-leading-with-impact/) |
+| 26 | **Leadership - Leading a Community** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-leading-a-community/) |
+| 27 | **Self Discipline will Change Your life for GOOD** | `Personal Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/self-discipline-will-change-your-life-for-good/) |
+| 28 | **Vigilant Leadership** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/vigilant-leadership/) |
+| 29 | **Investing in Africa - Key factors for Investors to consider** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/investing-in-africa-key-factors-for-investors-to-consider/) |
+| 30 | **Purpose Driven Leadership** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/purpose-driven-leadership/) |
+| 31 | **Leadership Through Tough Times** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/leadership-through-tough-times/) |
+| 32 | **Complete Windows Password Cracking Course - Practical Guide** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/complete-windows-password-cracking-course-practical-guide/) |
+| 33 | **Totally Unauthorized Guide to Peikoffian Grammar** | `Design` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/totally-unauthorized-guide-to-peikoffian-grammar/) |
+| 34 | **Passive Earn with AI Tools: Unlock Automated Income Streams** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/passive-earn-with-ai-tools-unlock-automated-income-streams/) |
+| 35 | **C, C++ and PHP: Comprehensive Programming Bootcamp** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/c-c-and-php-comprehensive-programming-bootcamp/) |
+| 36 | **CodeIgniter 4: Build Real Estate Management System** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/codeigniter-4-build-real-estate-management-system/) |
+| 37 | **Bootcamp AZ-900: Microsoft Azure Fundamentals Course** | `IT & Software` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/bootcamp-az-900-microsoft-azure-fundamentals-course/) |
+| 38 | **Retail Management 101** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/retail-management-101/) |
+| 39 | **Claude Certified Architect Professional(CCAR-P) Exam Prep 27** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/claude-certified-architect-professional-ccar-p-exam-prep-27/) |
+| 40 | **Financial Services - Government Bonds, Notes & Treasuries** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-government-bonds-notes-treasuries/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
