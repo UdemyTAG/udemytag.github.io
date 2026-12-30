@@ -60266,5 +60266,31 @@
       "rem": null,
       "end": "2026-12-31T08:00:00Z"
     }
+  },
+  "procurementandscm_FBFF2814239BD16B5822": {
+    "subscribers": 2867,
+    "reviews": 99,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": null,
+      "rem": null,
+      "end": "2026-12-31T08:00:00Z"
+    }
+  },
+  "fire-safety-and-risk-management_CF7A876EF8A1D43DD8C7": {
+    "subscribers": 1042,
+    "reviews": 8,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 16,
+      "end": "2027-01-29T19:21:00Z"
+    }
   }
 }
