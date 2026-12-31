@@ -60790,5 +60790,224 @@
       "rem": 25,
       "end": "2027-01-11T04:18:00Z"
     }
+  },
+  "mastering-chatgpt-prompt-engineering-beginner-to-advanced_LEARNFREE1230": {
+    "subscribers": 21680,
+    "reviews": 347,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "master-notion-build-your-all-in-one-productivity-system_LEARNFREE1230": {
+    "subscribers": 16796,
+    "reviews": 156,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "ai-chatbots-247-appointment-booking-made-easy_LEARNFREE1230": {
+    "subscribers": 15061,
+    "reviews": 83,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "ai-mastery-chatgpt-prompts-midjourney-image-creation_LEARNFREE1230": {
+    "subscribers": 15173,
+    "reviews": 44,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari, Arbaz Khan",
+    "campaign": null
+  },
+  "mastering-advanced-chatgpt-prompt-engineering_LEARNFREE1230": {
+    "subscribers": 19938,
+    "reviews": 128,
+    "rating": "3.9",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "the-complete-guide-to-chatgpt-ai-prompts-dall-e-more_LEARNFREE1230": {
+    "subscribers": 44525,
+    "reviews": 403,
+    "rating": "4.1",
+    "price": "$22.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "videoscribe-whiteboard-animations-masterclass-with-project_LEARNFREE1230": {
+    "subscribers": 96467,
+    "reviews": 444,
+    "rating": "4.4",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "chatgpt-masterclass-the-ultimate-beginners-guide_LEARNFREE1230": {
+    "subscribers": 60268,
+    "reviews": 572,
+    "rating": "3.8",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "best-online-video-editor-invideo-5-real-world-projects_LEARNFREE1230": {
+    "subscribers": 49590,
+    "reviews": 179,
+    "rating": "4.0",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 13,
+      "end": "2027-01-31T05:31:00Z"
+    }
+  },
+  "adobe-premiere-pro-cc-video-editing-for-beginners_LEARNFREE1230": {
+    "subscribers": 113450,
+    "reviews": 861,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Chetan Pujari",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-01-31T05:32:00Z"
+    }
+  },
+  "canva-masterclass-for-social-media-and-content-creation_LEARNFREE1230": {
+    "subscribers": 68574,
+    "reviews": 1247,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "php-laravel-2023-build-amazing-restaurant-management-system_LARAVELRESTAURANT75": {
+    "subscribers": 21933,
+    "reviews": 149,
+    "rating": "4.7",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Web Coding",
+    "campaign": {
+      "max": 100,
+      "rem": 2,
+      "end": "2027-01-31T08:21:00Z"
+    }
+  },
+  "filmora9-complete-video-editing-tutorial-for-beginners-2020_LEARNFREE1230": {
+    "subscribers": 97600,
+    "reviews": 598,
+    "rating": "4.2",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Chetan Pujari",
+    "campaign": null
+  },
+  "advanced-level-technical-test-analyst-ctal-tta-exams_95A27D93ABCA02732D7B": {
+    "subscribers": 165,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Dr. Amar Massoud",
+    "campaign": null
+  },
+  "ai-agents-copilot-studio-azure-foundry-microsoft-foundry_Decfree31": {
+    "subscribers": 7064,
+    "reviews": 87,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "sports-nutrition-coaching-techniques-for-athlete-success_9998B4E9846101F98444": {
+    "subscribers": 642,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Dr Kazi Mamur .MD",
+    "campaign": null
+  },
+  "become-master-in-uipath-world_Decfree31": {
+    "subscribers": 3921,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Learning Technologies [130000+ Students worldwide]",
+    "campaign": null
+  },
+  "timeboxing-for-boosting-productivity-efficiency_824E212B42F4C111999F": {
+    "subscribers": 10704,
+    "reviews": 199,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Green Courses",
+    "campaign": null
+  },
+  "implementation-of-occupational-health-and-safety-in-industry_DE4E7B7EBCE26AE1D4AB": {
+    "subscribers": 10567,
+    "reviews": 419,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "SARMAD YAHYA ASP®",
+    "campaign": null
+  },
+  "medical-receptionist-training-legal-record-call-skills_0A77F638655A8E148726": {
+    "subscribers": 1049,
+    "reviews": 8,
+    "rating": "4.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Dr Kazi Mamur .MD",
+    "campaign": null
+  },
+  "fundamentals-of-cloud-computing-a_04C2C04BF08857D56725": {
+    "subscribers": 59359,
+    "reviews": 1311,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
+    "campaign": null
+  },
+  "introduction-to-occupational-health-and-safety-professional_C09E2EA3736BBAA1B5B5": {
+    "subscribers": 5690,
+    "reviews": 155,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "SARMAD YAHYA ASP®",
+    "campaign": null
+  },
+  "master-your-problem-solving-and-critical-thinking-skills_94EA264AFC09193E7DEE": {
+    "subscribers": 2269,
+    "reviews": 18,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Empower UK Employment Training",
+    "campaign": null
   }
 }
