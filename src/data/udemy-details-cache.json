@@ -60636,5 +60636,159 @@
       "rem": null,
       "end": "2026-12-31T08:00:00Z"
     }
+  },
+  "css-javascript-and-python-complete-course_F2F5D8EBBFCE5CF0A979": {
+    "subscribers": 129202,
+    "reviews": 1474,
+    "rating": "4.6",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "PROPER DOT INSTITUTE",
+    "campaign": null
+  },
+  "no-oil-cooking-recipes-no-cholesterol-fat-free-food_DEC2026FREE01": {
+    "subscribers": 68758,
+    "reviews": 187,
+    "rating": "4.1",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Susmita Dutta, Ash Akshay Goel",
+    "campaign": null
+  },
+  "the-ultimate-sql-bootcamp-go-from-zero-to-hero_EB72986E30CB0F153340": {
+    "subscribers": 51454,
+    "reviews": 701,
+    "rating": "3.8",
+    "price": "$29.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 22,
+      "end": "2027-01-14T04:40:00Z"
+    }
+  },
+  "the-complete-c-and-c-plus-programming-course-mastering-c-and-c-plus_3083DD8E0A31206808DF": {
+    "subscribers": 43899,
+    "reviews": 486,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-01-14T04:38:00Z"
+    }
+  },
+  "javascript-jquery-typescript-full-stack-web-development_DB65B9DFEA32F7C8C6B3": {
+    "subscribers": 27609,
+    "reviews": 201,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "machine-learning-fundamental-of-python-machine-learning_A872AAAC0627084E22C6": {
+    "subscribers": 57095,
+    "reviews": 741,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "excel-data-analysis-from-beginner-to-advanced-techniques_67615591CB6D6BFBBF1E": {
+    "subscribers": 1432,
+    "reviews": 14,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "master-microsoft-word-for-business-and-career-success_15C8DE19BBDEB6E33CCB": {
+    "subscribers": 1507,
+    "reviews": 7,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-11T04:19:00Z"
+    }
+  },
+  "excel-formulas-functions-basic-to-advanced_7ED719CC7429ED333687": {
+    "subscribers": 26884,
+    "reviews": 386,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": null
+  },
+  "excel-excel-essential-with-tips-trick-and-job-success_203AFAE46F7C72251E79": {
+    "subscribers": 22774,
+    "reviews": 289,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 30,
+      "end": "2027-01-10T09:29:00Z"
+    }
+  },
+  "microsoft-excel-pivot-tables-the-pivot-table-masterclass_C09F669F1C9C99F78C87": {
+    "subscribers": 12529,
+    "reviews": 78,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 9,
+      "end": "2027-01-10T09:31:00Z"
+    }
+  },
+  "mastering-google-docs-complete-google-docs-course_FB49D9FF6065BD1269E6": {
+    "subscribers": 18622,
+    "reviews": 131,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Click Learning",
+    "campaign": {
+      "max": 100,
+      "rem": 12,
+      "end": "2027-01-10T09:28:00Z"
+    }
+  },
+  "claude-ai-masterclass-build-automate-scale-with-ai_01D82A23EC1AAB3397A0": {
+    "subscribers": 1014,
+    "reviews": 15,
+    "rating": "3.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "adobe-photoshop-ultimate-guide-to-photo-editing-and-design_8F8CDBAA092959F692FC": {
+    "subscribers": 1862,
+    "reviews": 3,
+    "rating": "1.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": {
+      "max": 100,
+      "rem": 25,
+      "end": "2027-01-11T04:18:00Z"
+    }
   }
 }
