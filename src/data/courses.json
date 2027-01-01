@@ -1,6 +1,28 @@
 [
   {
-    "id": "course-9",
+    "id": "course-1",
+    "slug": "unleash-your-full-potential-learn-english-now",
+    "title": "Unleash Your Full Potential: Learn English Now!",
+    "url": "https://www.udemy.com/course/unleash-your-full-potential-learn-english-now/?couponCode=B21B7DB8CC3031C03A22",
+    "image": "https://img-c.udemycdn.com/course/240x135/6289829_fdcb_6.jpg",
+    "category": "Development",
+    "coupon": "B21B7DB8CC3031C03A22",
+    "instructor": "Ahd Muthana",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "3.9",
+    "subscribers": 18125,
+    "reviews": 148,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 46,
+    "quota": 100,
+    "remainingSlots": 54,
+    "description": "Your Journey to English Fluency Starts Here I Interchange Fifth Edition Unofficial",
+    "expiryDate": "01/01/2027 4:16:00"
+  },
+  {
+    "id": "course-10",
     "slug": "best-online-video-editor-invideo-5-real-world-projects",
     "title": "Best Online Video Editor InVideo : 5+ Real World Projects",
     "url": "https://www.udemy.com/course/best-online-video-editor-invideo-5-real-world-projects/?couponCode=LEARNFREE1230",
@@ -22,7 +44,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-10",
+    "id": "course-11",
     "slug": "adobe-premiere-pro-cc-video-editing-for-beginners",
     "title": "Adobe Premiere Pro CC: Video Editing for Beginners",
     "url": "https://www.udemy.com/course/adobe-premiere-pro-cc-video-editing-for-beginners/?couponCode=LEARNFREE1230",
@@ -66,29 +88,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-24",
-    "slug": "the-ultimate-sql-bootcamp-go-from-zero-to-hero",
-    "title": "The Ultimate SQL Bootcamp : Go From Zero to Hero",
-    "url": "https://www.udemy.com/course/the-ultimate-sql-bootcamp-go-from-zero-to-hero/?couponCode=EB72986E30CB0F153340",
-    "image": "https://img-c.udemycdn.com/course/240x135/5634496_f8b0_4.jpg",
-    "category": "Development",
-    "coupon": "EB72986E30CB0F153340",
-    "instructor": "Sara Academy",
-    "originalPrice": "$29.99",
-    "discountPrice": "Free",
-    "rating": "3.8",
-    "subscribers": 51454,
-    "reviews": 701,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 78,
-    "quota": 100,
-    "remainingSlots": 22,
-    "description": "Become an In-Demand SQL Professional! Master SQL, Work With Complex Databases, Build Reports, Analysis and More!",
-    "expiryDate": "31/12/2026 12:45:24"
-  },
-  {
-    "id": "course-25",
+    "id": "course-18",
     "slug": "the-complete-c-c-programming-course-mastering-c-c",
     "title": "The Complete C & C++ Programming Course - Mastering  C & C++",
     "url": "https://www.udemy.com/course/the-complete-c-and-c-plus-programming-course-mastering-c-and-c-plus/?couponCode=3083DD8E0A31206808DF",
@@ -110,7 +110,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-27",
+    "id": "course-20",
     "slug": "master-microsoft-word-for-business-and-career-success",
     "title": "Master Microsoft Word for Business and Career Success",
     "url": "https://www.udemy.com/course/master-microsoft-word-for-business-and-career-success/?couponCode=15C8DE19BBDEB6E33CCB",
@@ -132,7 +132,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-29",
+    "id": "course-22",
     "slug": "excel-excel-essential-with-tips-trick-and-job-success",
     "title": "Excel - Excel Essential With Tips Trick and Job Success",
     "url": "https://www.udemy.com/course/excel-excel-essential-with-tips-trick-and-job-success/?couponCode=203AFAE46F7C72251E79",
@@ -154,29 +154,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-30",
-    "slug": "microsoft-excel-pivot-tables-the-pivot-table-masterclass",
-    "title": "Microsoft Excel Pivot Tables: The Pivot Table Masterclass",
-    "url": "https://www.udemy.com/course/microsoft-excel-pivot-tables-the-pivot-table-masterclass/?couponCode=C09F669F1C9C99F78C87",
-    "image": "https://img-c.udemycdn.com/course/240x135/5990836_ab6f_3.jpg",
-    "category": "Business",
-    "coupon": "C09F669F1C9C99F78C87",
-    "instructor": "Click Learning",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.2",
-    "subscribers": 12529,
-    "reviews": 78,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 91,
-    "quota": 100,
-    "remainingSlots": 9,
-    "description": "Learn How to Use Microsoft Excel Pivot Tables in Simple Step-by-Step Tutorials",
-    "expiryDate": "31/12/2026 12:45:24"
-  },
-  {
-    "id": "course-31",
+    "id": "course-23",
     "slug": "mastering-google-docs-complete-google-docs-course",
     "title": "Mastering Google Docs - Complete Google Docs Course",
     "url": "https://www.udemy.com/course/mastering-google-docs-complete-google-docs-course/?couponCode=FB49D9FF6065BD1269E6",
@@ -198,7 +176,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-32",
+    "id": "course-24",
     "slug": "adobe-photoshop-ultimate-guide-to-photo-editing-and-design",
     "title": "Adobe Photoshop: Ultimate Guide to Photo Editing and Design",
     "url": "https://www.udemy.com/course/adobe-photoshop-ultimate-guide-to-photo-editing-and-design/?couponCode=8F8CDBAA092959F692FC",
@@ -220,7 +198,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-33",
+    "id": "course-25",
     "slug": "professional-diploma-in-logistics-management",
     "title": "Professional Diploma in Logistics Management",
     "url": "https://www.udemy.com/course/logisticsmanagement/?couponCode=15AB87B6626B52F0284E",
@@ -242,7 +220,7 @@
     "expiryDate": "31/12/2026 4:08:41"
   },
   {
-    "id": "course-37",
+    "id": "course-29",
     "slug": "designated-safeguarding-lead-dsl-training-for-schools",
     "title": "Designated Safeguarding Lead (DSL) Training for Schools",
     "url": "https://www.udemy.com/course/designated-safeguarding-lead-dsl-training/?couponCode=00DD5FE49BCFDDB4BCF3",
@@ -264,7 +242,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-38",
+    "id": "course-30",
     "slug": "certification-in-child-psychology-and-child-development",
     "title": "Certification in Child Psychology and Child Development",
     "url": "https://www.udemy.com/course/certification-in-child-psychology-and-child-development/?couponCode=E92FEBEA83BB9270531C",
@@ -286,7 +264,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-39",
+    "id": "course-31",
     "slug": "principles-of-effective-communication",
     "title": "Principles of Effective Communication",
     "url": "https://www.udemy.com/course/principles-of-effective-communication/?couponCode=12THDEC",
@@ -308,7 +286,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-40",
+    "id": "course-32",
     "slug": "audit-administration-audit-sampling",
     "title": "Audit Administration - Audit Sampling",
     "url": "https://www.udemy.com/course/audit-administration-audit-sampling/?couponCode=12THDEC",
@@ -330,7 +308,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-42",
+    "id": "course-34",
     "slug": "project-management-post-mortems",
     "title": "Project Management: Post Mortems",
     "url": "https://www.udemy.com/course/project-management-post-mortems-x/?couponCode=12THDEC",
@@ -352,7 +330,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-43",
+    "id": "course-35",
     "slug": "organizational-influences-project-management-lifecycle",
     "title": "Organizational Influences & Project Management Lifecycle",
     "url": "https://www.udemy.com/course/organizational-influences-project-management-lifecycle-qi/?couponCode=12THDEC",
@@ -374,7 +352,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-44",
+    "id": "course-36",
     "slug": "constructive-debates-in-the-workplace",
     "title": "Constructive Debates In the Workplace",
     "url": "https://www.udemy.com/course/constructive-debates-in-the-workplace-j/?couponCode=12THDEC",
@@ -396,7 +374,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-46",
+    "id": "course-38",
     "slug": "financial-services-overview-of-commodities",
     "title": "Financial Services: Overview of Commodities",
     "url": "https://www.udemy.com/course/financial-services-overview-of-commodities/?couponCode=12THDEC",
@@ -418,7 +396,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-47",
+    "id": "course-39",
     "slug": "financial-services-financial-wellbeing-for-employees",
     "title": "Financial Services: Financial Wellbeing for Employees",
     "url": "https://www.udemy.com/course/financial-services-financial-wellbeing-for-employees/?couponCode=12THDEC",
@@ -440,7 +418,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-48",
+    "id": "course-40",
     "slug": "audit-administration-effective-communication-in-audit",
     "title": "Audit Administration - Effective Communication in Audit",
     "url": "https://www.udemy.com/course/audit-administration-effective-communication-in-audit/?couponCode=12THDEC",
@@ -462,7 +440,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-49",
+    "id": "course-41",
     "slug": "employee-wellbeing-toolkit",
     "title": "Employee Wellbeing Toolkit",
     "url": "https://www.udemy.com/course/employee-wellbeing-toolkit/?couponCode=12THDEC",
@@ -484,7 +462,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-50",
+    "id": "course-42",
     "slug": "financial-services-sovereign-wealth-national-funds",
     "title": "Financial Services: Sovereign Wealth & National Funds",
     "url": "https://www.udemy.com/course/financial-services-sovereign-wealth-national-funds/?couponCode=12THDEC",
@@ -506,7 +484,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-51",
+    "id": "course-43",
     "slug": "financial-services-overview-of-retail-banking",
     "title": "Financial Services - Overview of Retail Banking",
     "url": "https://www.udemy.com/course/financial-services-overview-of-retail-banking/?couponCode=10THDEC",
@@ -528,7 +506,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-52",
+    "id": "course-44",
     "slug": "workplace-productivity-coping-with-the-anxiety-of-leadership",
     "title": "Workplace Productivity-Coping with the Anxiety of Leadership",
     "url": "https://www.udemy.com/course/workplace-productivity-coping-with-the-anxiety-of-leadership/?couponCode=10THDEC",
@@ -550,7 +528,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-53",
+    "id": "course-45",
     "slug": "financial-services-basics-of-business-corporate-banking",
     "title": "Financial Services - Basics of Business & Corporate Banking",
     "url": "https://www.udemy.com/course/financial-services-basics-of-business-corporate-banking/?couponCode=10THDEC",
@@ -572,7 +550,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-55",
+    "id": "course-47",
     "slug": "financial-services-funds-flow-optimization-concepts",
     "title": "Financial Services - Funds Flow Optimization Concepts",
     "url": "https://www.udemy.com/course/financial-services-funds-flow-optimization-concepts/?couponCode=10THDEC",
@@ -594,7 +572,29 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-1",
+    "id": "course-2",
+    "slug": "object-oriented-programming-in-c",
+    "title": "Object Oriented Programming in C++",
+    "url": "https://www.udemy.com/course/cracking-cpp-interview/?couponCode=31485DC771C789329B8A",
+    "image": "https://img-c.udemycdn.com/course/240x135/4202336_b8f3_5.jpg",
+    "category": "Development",
+    "coupon": "31485DC771C789329B8A",
+    "instructor": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar",
+    "originalPrice": "Free",
+    "discountPrice": "Free",
+    "rating": "4.6",
+    "subscribers": 201402,
+    "reviews": 2799,
+    "isFree": false,
+    "isExpired": true,
+    "claimedCount": 100,
+    "quota": 100,
+    "remainingSlots": 0,
+    "description": "Introduction to OOP in C++ | Latest Beginner Friendly Course",
+    "expiryDate": "01/01/2027 4:16:00"
+  },
+  {
+    "id": "course-3",
     "slug": "mastering-chatgpt-prompt-engineering-beginner-to-advanced",
     "title": "Mastering ChatGPT Prompt Engineering: Beginner to Advanced",
     "url": "https://www.udemy.com/course/mastering-chatgpt-prompt-engineering-beginner-to-advanced/?couponCode=LEARNFREE1230",
@@ -616,7 +616,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-2",
+    "id": "course-4",
     "slug": "master-notion-build-your-all-in-one-productivity-system",
     "title": "Master Notion: Build Your All-in-One Productivity System.",
     "url": "https://www.udemy.com/course/master-notion-build-your-all-in-one-productivity-system/?couponCode=LEARNFREE1230",
@@ -638,29 +638,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-3",
-    "slug": "ai-chatbots-24-7-appointment-booking-made-easy",
-    "title": "AI Chatbots & 24/7 Appointment Booking Made Easy",
-    "url": "https://www.udemy.com/course/ai-chatbots-247-appointment-booking-made-easy/?couponCode=LEARNFREE1230",
-    "image": "https://img-c.udemycdn.com/course/240x135/6354657_127d.jpg",
-    "category": "Development",
-    "coupon": "LEARNFREE1230",
-    "instructor": "Chetan Pujari",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.2",
-    "subscribers": 15061,
-    "reviews": 83,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Build SMS Bots | Automate Appointments | Lead Capture | No-Code CRM & AI Integration",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-4",
+    "id": "course-5",
     "slug": "ai-mastery-chatgpt-prompts-midjourney-image-creation",
     "title": "AI Mastery: ChatGPT Prompts & MidJourney Image Creation",
     "url": "https://www.udemy.com/course/ai-mastery-chatgpt-prompts-midjourney-image-creation/?couponCode=LEARNFREE1230",
@@ -682,7 +660,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-5",
+    "id": "course-6",
     "slug": "mastering-advanced-chatgpt-prompt-engineering",
     "title": "Mastering Advanced ChatGPT Prompt Engineering",
     "url": "https://www.udemy.com/course/mastering-advanced-chatgpt-prompt-engineering/?couponCode=LEARNFREE1230",
@@ -704,7 +682,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-6",
+    "id": "course-7",
     "slug": "chatgpt-masterclass-navigating-ai-and-prompt-engineering",
     "title": "ChatGPT Masterclass: Navigating AI and Prompt Engineering",
     "url": "https://www.udemy.com/course/the-complete-guide-to-chatgpt-ai-prompts-dall-e-more/?couponCode=LEARNFREE1230",
@@ -726,7 +704,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-7",
+    "id": "course-8",
     "slug": "videoscribe-whiteboard-animations-masterclass-with-project",
     "title": "Videoscribe Whiteboard Animations : MasterClass With Project",
     "url": "https://www.udemy.com/course/videoscribe-whiteboard-animations-masterclass-with-project/?couponCode=LEARNFREE1230",
@@ -748,7 +726,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-8",
+    "id": "course-9",
     "slug": "chatgpt-masterclass-the-ultimate-beginner-s-guide",
     "title": "ChatGPT Masterclass: The Ultimate Beginner's Guide!",
     "url": "https://www.udemy.com/course/chatgpt-masterclass-the-ultimate-beginners-guide/?couponCode=LEARNFREE1230",
@@ -767,28 +745,6 @@
     "quota": 100,
     "remainingSlots": 0,
     "description": "ChatGPT: Your New Secret Weapon for Productivity, Passive Income, and Personal Growth",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-11",
-    "slug": "canva-masterclass-for-social-media-and-content-creation",
-    "title": "Canva Masterclass For Social Media And Content Creation",
-    "url": "https://www.udemy.com/course/canva-masterclass-for-social-media-and-content-creation/?couponCode=LEARNFREE1230",
-    "image": "https://img-c.udemycdn.com/course/240x135/5125734_2c09_2.jpg",
-    "category": "Design",
-    "coupon": "LEARNFREE1230",
-    "instructor": "Chetan Pujari",
-    "originalPrice": "$54.99",
-    "discountPrice": "$54.99",
-    "rating": "4.3",
-    "subscribers": 68574,
-    "reviews": 1247,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn how to design incredible graphics, social media posts, and more in Canva. Create your brand and grow your business",
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
@@ -815,28 +771,6 @@
   },
   {
     "id": "course-14",
-    "slug": "advanced-level-technical-test-analyst-ctal-tta-exams",
-    "title": "Advanced Level Technical Test Analyst (CTAL-TTA) Exams",
-    "url": "https://www.udemy.com/course/advanced-level-technical-test-analyst-ctal-tta-exams/?couponCode=95A27D93ABCA02732D7B",
-    "image": "https://img-c.udemycdn.com/course/240x135/6472403_0dc3_3.jpg",
-    "category": "Development",
-    "coupon": "95A27D93ABCA02732D7B",
-    "instructor": "Dr. Amar Massoud",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "5.0",
-    "subscribers": 165,
-    "reviews": 1,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master test design, automation, performance testing, and risk-based testing with realistic CTAL-TTA practice examsTotal:",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-15",
     "slug": "ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo",
     "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
     "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=Decfree31",
@@ -858,29 +792,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-16",
-    "slug": "sports-nutrition-coaching-techniques-for-athlete-success",
-    "title": "Sports Nutrition & Coaching Techniques for Athlete Success",
-    "url": "https://www.udemy.com/course/sports-nutrition-coaching-techniques-for-athlete-success/?couponCode=9998B4E9846101F98444",
-    "image": "https://img-c.udemycdn.com/course/240x135/7249113_db4d.jpg",
-    "category": "Development",
-    "coupon": "9998B4E9846101F98444",
-    "instructor": "Dr Kazi Mamur .MD",
-    "originalPrice": "$44.99",
-    "discountPrice": "$44.99",
-    "rating": "5.0",
-    "subscribers": 642,
-    "reviews": 2,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Sports Nutrition Fundamentals | Sports Coaching Techniques | Maximize Athlete Health and PerformanceTotal:",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-17",
+    "id": "course-15",
     "slug": "become-master-in-uipath-world",
     "title": "Become Master in UiPath World",
     "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=Decfree31",
@@ -902,7 +814,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-18",
+    "id": "course-16",
     "slug": "timeboxing-a-short-and-practical-guide",
     "title": "Timeboxing: A Short and Practical Guide",
     "url": "https://www.udemy.com/course/timeboxing-for-boosting-productivity-efficiency/?couponCode=824E212B42F4C111999F",
@@ -924,7 +836,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-19",
+    "id": "course-17",
     "slug": "implementation-of-occupational-health-and-safety-in-industry",
     "title": "Implementation of Occupational Health and Safety in Industry",
     "url": "https://www.udemy.com/course/implementation-of-occupational-health-and-safety-in-industry/?couponCode=DE4E7B7EBCE26AE1D4AB",
@@ -946,95 +858,7 @@
     "expiryDate": "31/12/2026 21:09:05"
   },
   {
-    "id": "course-20",
-    "slug": "medical-receptionist-training-legal-record-call-skills",
-    "title": "Medical Receptionist Training: Legal, Record & Call Skills",
-    "url": "https://www.udemy.com/course/medical-receptionist-training-legal-record-call-skills/?couponCode=0A77F638655A8E148726",
-    "image": "https://img-c.udemycdn.com/course/240x135/7087219_747f.jpg",
-    "category": "Development",
-    "coupon": "0A77F638655A8E148726",
-    "instructor": "Dr Kazi Mamur .MD",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.8",
-    "subscribers": 1049,
-    "reviews": 8,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Medical Law | Records Management | Telephone Handling | Enhance Receptionist Performance and Patient Communication",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-21",
-    "slug": "basics-of-cloud-computing-fundamentals-of-cloud-computing",
-    "title": "Basics of Cloud Computing | Fundamentals of Cloud Computing",
-    "url": "https://www.udemy.com/course/fundamentals-of-cloud-computing-a/?couponCode=04C2C04BF08857D56725",
-    "image": "https://img-c.udemycdn.com/course/240x135/5840638_98b7_4.jpg",
-    "category": "IT & Software",
-    "coupon": "04C2C04BF08857D56725",
-    "instructor": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar, Vedika Singh",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "4.4",
-    "subscribers": 59359,
-    "reviews": 1311,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Embark on a transformative journey into the world of Cloud Computing with our comprehensive course",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-22",
-    "slug": "introduction-to-occupational-health-and-safety-professional",
-    "title": "Introduction to Occupational Health and Safety Professional",
-    "url": "https://www.udemy.com/course/introduction-to-occupational-health-and-safety-professional/?couponCode=C09E2EA3736BBAA1B5B5",
-    "image": "https://img-c.udemycdn.com/course/240x135/6314837_9642_3.jpg",
-    "category": "Personal Development",
-    "coupon": "C09E2EA3736BBAA1B5B5",
-    "instructor": "SARMAD YAHYA ASP®",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.6",
-    "subscribers": 5690,
-    "reviews": 155,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Occupational Health and Safety",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-23",
-    "slug": "master-your-problem-solving-and-critical-thinking-skills",
-    "title": "Master your Problem Solving and Critical Thinking Skills",
-    "url": "https://www.udemy.com/course/master-your-problem-solving-and-critical-thinking-skills/?couponCode=94EA264AFC09193E7DEE",
-    "image": "https://img-c.udemycdn.com/course/240x135/6939691_c7b7_2.jpg",
-    "category": "Development",
-    "coupon": "94EA264AFC09193E7DEE",
-    "instructor": "Empower UK Employment Training",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "3.8",
-    "subscribers": 2269,
-    "reviews": 18,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Critical Thinking Strategies for Better Decisions: Boost Emotional Intelligence for Leaders, Managers, and Everyone!",
-    "expiryDate": "31/12/2026 21:09:05"
-  },
-  {
-    "id": "course-26",
+    "id": "course-19",
     "slug": "javascript-jquery-typescript-full-stack-web-development",
     "title": "JavaScript, jQuery & TypeScript: Full-Stack Web Development",
     "url": "https://www.udemy.com/course/javascript-jquery-typescript-full-stack-web-development/?couponCode=DB65B9DFEA32F7C8C6B3",
@@ -1056,7 +880,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-28",
+    "id": "course-21",
     "slug": "excel-formulas-functions-basic-to-advanced",
     "title": "Excel Formulas & Functions Basic to Advanced",
     "url": "https://www.udemy.com/course/excel-formulas-functions-basic-to-advanced/?couponCode=7ED719CC7429ED333687",
@@ -1078,7 +902,7 @@
     "expiryDate": "31/12/2026 12:45:24"
   },
   {
-    "id": "course-34",
+    "id": "course-26",
     "slug": "totally-unauthorized-guide-to-peikoffian-grammar",
     "title": "Totally Unauthorized Guide to Peikoffian Grammar",
     "url": "https://www.udemy.com/course/totally-unauthorized-guide-to-peikoffian-grammar/",
@@ -1100,7 +924,7 @@
     "expiryDate": "31/12/2026 4:08:41"
   },
   {
-    "id": "course-35",
+    "id": "course-27",
     "slug": "bootcamp-az-900-microsoft-azure-fundamentals-course",
     "title": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course",
     "url": "https://www.udemy.com/course/bootcamp-az-900-microsoft-azure-fundamentals/?couponCode=C11E7F7101885CF49E67",
@@ -1122,7 +946,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-36",
+    "id": "course-28",
     "slug": "retail-management-101",
     "title": "Retail Management 101",
     "url": "https://www.udemy.com/course/retail-management-101/?couponCode=6F218863F1922CCC5BCB",
@@ -1144,7 +968,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-41",
+    "id": "course-33",
     "slug": "claude-certified-architect-professional-ccar-p-exam-prep-27",
     "title": "Claude Certified Architect Professional(CCAR-P) Exam Prep 27",
     "url": "https://www.udemy.com/course/ccar-p-exam-prep-27/",
@@ -1166,7 +990,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-45",
+    "id": "course-37",
     "slug": "financial-services-government-bonds-notes-treasuries",
     "title": "Financial Services - Government Bonds, Notes & Treasuries",
     "url": "https://www.udemy.com/course/financial-services-government-bonds-notes-treasuries/?couponCode=12THDEC",
@@ -1188,7 +1012,7 @@
     "expiryDate": "30/12/2026 20:55:13"
   },
   {
-    "id": "course-54",
+    "id": "course-46",
     "slug": "technology-for-non-technology-decision-makers-with-ai",
     "title": "Technology for Non Technology Decision Makers with AI",
     "url": "https://www.udemy.com/course/technology-for-non-technology-decision-makers-with-ai/?couponCode=12THDEC",

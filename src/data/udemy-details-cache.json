@@ -61009,5 +61009,27 @@
     "isFree": false,
     "instructors": "Empower UK Employment Training",
     "campaign": null
+  },
+  "unleash-your-full-potential-learn-english-now_B21B7DB8CC3031C03A22": {
+    "subscribers": 18125,
+    "reviews": 148,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Ahd Muthana",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-01-25T14:09:00Z"
+    }
+  },
+  "cracking-cpp-interview_31485DC771C789329B8A": {
+    "subscribers": 201402,
+    "reviews": 2799,
+    "rating": "4.6",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar",
+    "campaign": null
   }
 }
