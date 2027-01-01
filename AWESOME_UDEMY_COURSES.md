@@ -38,10 +38,10 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **Unleash Your Full Potential: Learn English Now!** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/unleash-your-full-potential-learn-english-now/) |
-| 2 | **Best Online Video Editor InVideo : 5+ Real World Projects** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/best-online-video-editor-invideo-5-real-world-projects/) |
-| 3 | **Adobe Premiere Pro CC: Video Editing for Beginners** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-for-beginners/) |
-| 4 | **PHP Laravel: Build Amazing Restaurant Management System** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/php-laravel-build-amazing-restaurant-management-system/) |
+| 1 | **CSS - The Complete Guide to CSS for Beginners** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/css-the-complete-guide-to-css-for-beginners/) |
+| 2 | **Unleash Your Full Potential: Learn English Now!** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/unleash-your-full-potential-learn-english-now/) |
+| 3 | **Best Online Video Editor InVideo : 5+ Real World Projects** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/best-online-video-editor-invideo-5-real-world-projects/) |
+| 4 | **Adobe Premiere Pro CC: Video Editing for Beginners** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-for-beginners/) |
 | 5 | **The Complete C & C++ Programming Course - Mastering  C & C++** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-c-c-programming-course-mastering-c-c/) |
 | 6 | **Master Microsoft Word for Business and Career Success** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-microsoft-word-for-business-and-career-success/) |
 | 7 | **Excel - Excel Essential With Tips Trick and Job Success** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-excel-essential-with-tips-trick-and-job-success/) |
@@ -64,19 +64,19 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 | 24 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
 | 25 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
 | 26 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
-| 27 | **Object Oriented Programming in C++** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/object-oriented-programming-in-c/) |
-| 28 | **Mastering ChatGPT Prompt Engineering: Beginner to Advanced** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-chatgpt-prompt-engineering-beginner-to-advanced/) |
-| 29 | **Master Notion: Build Your All-in-One Productivity System.** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-notion-build-your-all-in-one-productivity-system/) |
-| 30 | **AI Mastery: ChatGPT Prompts & MidJourney Image Creation** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-mastery-chatgpt-prompts-midjourney-image-creation/) |
-| 31 | **Mastering Advanced ChatGPT Prompt Engineering** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-advanced-chatgpt-prompt-engineering/) |
-| 32 | **ChatGPT Masterclass: Navigating AI and Prompt Engineering** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-masterclass-navigating-ai-and-prompt-engineering/) |
-| 33 | **Videoscribe Whiteboard Animations : MasterClass With Project** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/videoscribe-whiteboard-animations-masterclass-with-project/) |
-| 34 | **ChatGPT Masterclass: The Ultimate Beginner's Guide!** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-masterclass-the-ultimate-beginner-s-guide/) |
-| 35 | **Filmora 11/X/9:  Zero to Hero in Video Editing** | `Design` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/filmora-11-x-9-zero-to-hero-in-video-editing/) |
-| 36 | **MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/ms-copilot-studio-ms-foundry-claude-code-ccao-f-demo/) |
-| 37 | **Become Master in UiPath World** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/become-master-in-uipath-world/) |
-| 38 | **Timeboxing: A Short and Practical Guide** | `Design` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/timeboxing-a-short-and-practical-guide/) |
-| 39 | **Implementation of Occupational Health and Safety in Industry** | `Personal Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/implementation-of-occupational-health-and-safety-in-industry/) |
-| 40 | **JavaScript, jQuery & TypeScript: Full-Stack Web Development** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/javascript-jquery-typescript-full-stack-web-development/) |
+| 27 | **Healthy living with "No Oil" Recipes - Non Vegetarian** | `Personal Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/healthy-living-with-no-oil-recipes-non-vegetarian/) |
+| 28 | **Python Programming: Python Bootcamp For Beginners** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-programming-python-bootcamp-for-beginners/) |
+| 29 | **Kotlin Mastering: Complete Kotlin Web Development Course** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/kotlin-mastering-complete-kotlin-web-development-course/) |
+| 30 | **Learn AngularJS Course for Beginners to Advanced** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-angularjs-course-for-beginners-to-advanced/) |
+| 31 | **Excel Data Analysis for Professionals and Analysts** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-analysis-for-professionals-and-analysts/) |
+| 32 | **Data Structures And Algorithms In Practice: Learn by Coding** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-structures-and-algorithms-in-practice-learn-by-coding/) |
+| 33 | **Object Oriented Programming in C++** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/object-oriented-programming-in-c/) |
+| 34 | **Mastering ChatGPT Prompt Engineering: Beginner to Advanced** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-chatgpt-prompt-engineering-beginner-to-advanced/) |
+| 35 | **Master Notion: Build Your All-in-One Productivity System.** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-notion-build-your-all-in-one-productivity-system/) |
+| 36 | **AI Mastery: ChatGPT Prompts & MidJourney Image Creation** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-mastery-chatgpt-prompts-midjourney-image-creation/) |
+| 37 | **Mastering Advanced ChatGPT Prompt Engineering** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-advanced-chatgpt-prompt-engineering/) |
+| 38 | **ChatGPT Masterclass: Navigating AI and Prompt Engineering** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-masterclass-navigating-ai-and-prompt-engineering/) |
+| 39 | **Videoscribe Whiteboard Animations : MasterClass With Project** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/videoscribe-whiteboard-animations-masterclass-with-project/) |
+| 40 | **ChatGPT Masterclass: The Ultimate Beginner's Guide!** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-masterclass-the-ultimate-beginner-s-guide/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
