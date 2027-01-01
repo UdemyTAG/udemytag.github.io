@@ -61098,5 +61098,871 @@
     "isFree": false,
     "instructors": "Muhammad Riaz Uddin",
     "campaign": null
+  },
+  "become-better-people-manager-with-these-50-tools_PAPAHR_JAN_804788": {
+    "subscribers": 14359,
+    "reviews": 76,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "train-the-trainer-master-corporate-learning-facilitation_PAPAHR_JAN_980842": {
+    "subscribers": 8724,
+    "reviews": 87,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 53,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "hybrid-work-environments-manage-remote-hybrid-teams_PAPAHR_JAN_857414": {
+    "subscribers": 10684,
+    "reviews": 24,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "hiring-software-developers_PAPAHR_JAN_435311": {
+    "subscribers": 3209,
+    "reviews": 6,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 28,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "kpi-development_PAPAHR_JAN_579369": {
+    "subscribers": 3089,
+    "reviews": 1,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 48,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "linkedin-boolean-x-ray-ai_PAPAHR_JAN_791422": {
+    "subscribers": 3270,
+    "reviews": 4,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 63,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "prompt-engineering-for-hr-chatgpt-claude-ai-agents-en_PAPAHR_JAN_584963": {
+    "subscribers": 747,
+    "reviews": 4,
+    "rating": "3.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "claude-ai-cb-total-rewards-hr-ru_PAPAHR_JAN_348610": {
+    "subscribers": 654,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": null
+  },
+  "hr-strategy-guide-and-checklist-with-174-lines-xlsx-en_PAPAHR_JAN_681127": {
+    "subscribers": 930,
+    "reviews": 4,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 56,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "accredited-neuromarketing-consumer-psychology-masterclass_1A0BB654EA6EF4B249E7": {
+    "subscribers": 380,
+    "reviews": 2,
+    "rating": "5.0",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": null
+  },
+  "digital-marketing-mastery-20_35FCB4C445FC40E1F1AF": {
+    "subscribers": 6059,
+    "reviews": 16,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": null
+  },
+  "google-analytics-4-fundamentals_30840FFACE870ABC30B3": {
+    "subscribers": 8566,
+    "reviews": 31,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": null
+  },
+  "marketing-analytics-for-beginners_357D1A5E8DEC10E691A3": {
+    "subscribers": 9184,
+    "reviews": 48,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Ritu Singh",
+    "campaign": null
+  },
+  "bestseller-udemy-course-creation-masterclass-unofficial_430392E570583032C9BE": {
+    "subscribers": 8632,
+    "reviews": 15,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Ritu Singh",
+    "campaign": {
+      "max": 100,
+      "rem": 52,
+      "end": "2027-02-01T08:57:00Z"
+    }
+  },
+  "learn-jquery-from-beginning-to-advanced_JQDEC26": {
+    "subscribers": 186875,
+    "reviews": 1485,
+    "rating": "4.4",
+    "price": "$39.99",
+    "isFree": false,
+    "instructors": "Creative Online School",
+    "campaign": null
+  },
+  "the-complete-proofreading-course-editing-and-proofreading_F0839DDFDEAC409102F5": {
+    "subscribers": 29925,
+    "reviews": 696,
+    "rating": "4.1",
+    "price": "$74.99",
+    "isFree": false,
+    "instructors": "TJ Walker, Alex Zimny, Media Training Worldwide Digital",
+    "campaign": null
+  },
+  "build-your-personal-website-using-chatgpt_253E720DAA10A0733050": {
+    "subscribers": 17321,
+    "reviews": 329,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Mubarok Hossen Kamil",
+    "campaign": {
+      "max": 100,
+      "rem": 21,
+      "end": "2027-02-01T10:57:00Z"
+    }
+  },
+  "diploma-in-office-management_2BA2226425F3B205B273": {
+    "subscribers": 3152,
+    "reviews": 30,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Md. Aliful Islam",
+    "campaign": {
+      "max": 100,
+      "rem": 76,
+      "end": "2027-02-01T13:04:00Z"
+    }
+  },
+  "pgdinscem_D0B40C281F937CA2D26D": {
+    "subscribers": 3605,
+    "reviews": 36,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Md. Aliful Islam",
+    "campaign": null
+  },
+  "deep-learning-all-models-explained-for-beginners_3712BCD44E4008843203": {
+    "subscribers": 5044,
+    "reviews": 45,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "complete-siem-course-master-wazuh-splunk_90A4ABE21D9325CB8049": {
+    "subscribers": 1222,
+    "reviews": 10,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "safe-scaled-agile-framework-overview_JANFREE": {
+    "subscribers": 1169,
+    "reviews": 62,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "ai-for-product-managers-z_JANFREE": {
+    "subscribers": 1158,
+    "reviews": 49,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 89,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "agile-trainer-certification-i_JANFREE": {
+    "subscribers": 320,
+    "reviews": 2,
+    "rating": "1.8",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "advanced-certified-scrum-master_JANFREE": {
+    "subscribers": 37915,
+    "reviews": 3183,
+    "rating": "4.6",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 96,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "master-agile-scrum-basics-j_JANFREE": {
+    "subscribers": 110,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 54,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "build-product-management-deliverable-portfolio-using-chatgpt-aec_JANFREE": {
+    "subscribers": 21446,
+    "reviews": 222,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "presentations-with-chatgpt-aec_JANFREE": {
+    "subscribers": 21321,
+    "reviews": 193,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "a-csm-advanced-certified-scrum-master_JANFREE": {
+    "subscribers": 20732,
+    "reviews": 921,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 95,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "agile-coach-certification-aec_JANFREE": {
+    "subscribers": 13347,
+    "reviews": 296,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 96,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "chatgpt-for-product-management-innovation-h_JANFREE": {
+    "subscribers": 24003,
+    "reviews": 277,
+    "rating": "4.2",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "safe-general-overview-course_JANFREE": {
+    "subscribers": 12980,
+    "reviews": 293,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 98,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "ai-for-product-management-innovation-r_JANFREE": {
+    "subscribers": 7869,
+    "reviews": 258,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "agile-trainer-certification-aec_JANFREE": {
+    "subscribers": 12335,
+    "reviews": 156,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "chatgpt-for-product-owners_JANFREE": {
+    "subscribers": 10229,
+    "reviews": 105,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "ai-for-business-analysts-z_JANFREE": {
+    "subscribers": 4837,
+    "reviews": 148,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "safe-product-owner_JANFREE": {
+    "subscribers": 1819,
+    "reviews": 143,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "ai-for-scrum-masters_JANFREE": {
+    "subscribers": 1647,
+    "reviews": 105,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 83,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "cv-for-developers-using-chatgpt_JANFREE": {
+    "subscribers": 1187,
+    "reviews": 35,
+    "rating": "5.0",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 69,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "leading-safe_JANFREE": {
+    "subscribers": 2181,
+    "reviews": 178,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "safe-product-management_JANFREE": {
+    "subscribers": 1222,
+    "reviews": 32,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "safe-rte_JANFREE": {
+    "subscribers": 1215,
+    "reviews": 41,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "presentation-expert-ai-gpt-pitch-decks-business-speech_JANFREE": {
+    "subscribers": 22660,
+    "reviews": 127,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 87,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "powerpoint-business-presentations-with-chatgpt-generative-ai_JANFREE": {
+    "subscribers": 25367,
+    "reviews": 412,
+    "rating": "4.4",
+    "price": "$27.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "scrum-master-certification-exam-prep_JANFREE": {
+    "subscribers": 14553,
+    "reviews": 92,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 95,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "chatgpt-for-product-management-innovation-aece_JANFREE": {
+    "subscribers": 20942,
+    "reviews": 388,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 91,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "presentations-with-chatgpt-aece_JANFREE": {
+    "subscribers": 19610,
+    "reviews": 164,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 95,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "master-scrum-basics_JANFREE": {
+    "subscribers": 29261,
+    "reviews": 227,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Agile Enterprise Coach London",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:07:00Z"
+    }
+  },
+  "ai-for-product-management-innovation_JANFREE": {
+    "subscribers": 17681,
+    "reviews": 852,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "ai-for-business-analysts_JANFREE": {
+    "subscribers": 11740,
+    "reviews": 274,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "the-complete-cv-writing-tailoring-masterclass_JANFREE": {
+    "subscribers": 14230,
+    "reviews": 95,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 84,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "interview-cv-mastery-from-cv-to-job-offer_JANFREE": {
+    "subscribers": 11488,
+    "reviews": 77,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "interview-resume-mastery-from-resume-to-job-offer_JANFREE": {
+    "subscribers": 9999,
+    "reviews": 34,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 81,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "chatgpt-for-product-managers_JANFREE": {
+    "subscribers": 9658,
+    "reviews": 57,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "build-product-management-deliverable-portfolio-using-chatgpt-o_JANFREE": {
+    "subscribers": 5160,
+    "reviews": 40,
+    "rating": "4.9",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 93,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "complete-resume-masterclass-for-developers-using-chatgpt_JANFREE": {
+    "subscribers": 1426,
+    "reviews": 25,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Codestars • over 2.7 million students worldwide!, Tony McBride, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 66,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "product-management-using-chatgpt_JANFREE": {
+    "subscribers": 14738,
+    "reviews": 361,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "safe-general-overview-course-aece_JANFREE": {
+    "subscribers": 9939,
+    "reviews": 367,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Agile Enterprise Coach Europe, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 99,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "interview-mastery-land-the-offer_JANFREE": {
+    "subscribers": 8866,
+    "reviews": 39,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, Tony McBride",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "chatgpt-and-generative-ai-in-business-management-marketing_JANFREE": {
+    "subscribers": 43111,
+    "reviews": 450,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 90,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "professional-certificate-in-agile-and-scrum_JANFREE": {
+    "subscribers": 40499,
+    "reviews": 814,
+    "rating": "4.4",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "MTF Institute of Management, Technology and Finance, Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "chatgpt-for-product-management-innovation-aec_JANFREE": {
+    "subscribers": 39892,
+    "reviews": 418,
+    "rating": "4.7",
+    "price": "$49.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 88,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "build-product-management-deliverable-portfolio-using-chatgpt_JANFREE": {
+    "subscribers": 42539,
+    "reviews": 557,
+    "rating": "4.6",
+    "price": "$24.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 89,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "presentations-with-chatgpt_JANFREE": {
+    "subscribers": 24289,
+    "reviews": 477,
+    "rating": "4.5",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "agile-coach-certification_JANFREE": {
+    "subscribers": 15893,
+    "reviews": 200,
+    "rating": "4.3",
+    "price": "$54.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 96,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "agile-trainer-certification_JANFREE": {
+    "subscribers": 15469,
+    "reviews": 140,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "agile-fundamentals-certification_JANFREE": {
+    "subscribers": 26547,
+    "reviews": 282,
+    "rating": "4.6",
+    "price": "$59.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 96,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "professional-diploma-in-agile-and-scrum_JANFREE": {
+    "subscribers": 28408,
+    "reviews": 388,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach, MTF Institute of Management, Technology and Finance",
+    "campaign": {
+      "max": 100,
+      "rem": 92,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "chatgpt-for-product-management_JANFREE": {
+    "subscribers": 39841,
+    "reviews": 527,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 94,
+      "end": "2027-02-01T14:09:00Z"
+    }
+  },
+  "overview-agile-framework_JANFREE": {
+    "subscribers": 23762,
+    "reviews": 871,
+    "rating": "4.5",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
+    "campaign": {
+      "max": 100,
+      "rem": 97,
+      "end": "2027-02-01T14:09:00Z"
+    }
   }
 }
