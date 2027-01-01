@@ -38,45 +38,45 @@ Koleksi kupon diskon 100% kursus Udemy resmi bersertifikat kelulusan (*Certifica
 
 | No | Judul Kursus | Kategori | Rating | Tautan Langsung Web |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | **CSS - The Complete Guide to CSS for Beginners** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/css-the-complete-guide-to-css-for-beginners/) |
-| 2 | **Unleash Your Full Potential: Learn English Now!** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/unleash-your-full-potential-learn-english-now/) |
-| 3 | **Best Online Video Editor InVideo : 5+ Real World Projects** | `Design` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/best-online-video-editor-invideo-5-real-world-projects/) |
-| 4 | **Adobe Premiere Pro CC: Video Editing for Beginners** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-premiere-pro-cc-video-editing-for-beginners/) |
-| 5 | **The Complete C & C++ Programming Course - Mastering  C & C++** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-c-c-programming-course-mastering-c-c/) |
-| 6 | **Master Microsoft Word for Business and Career Success** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-microsoft-word-for-business-and-career-success/) |
-| 7 | **Excel - Excel Essential With Tips Trick and Job Success** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-excel-essential-with-tips-trick-and-job-success/) |
-| 8 | **Mastering Google Docs - Complete Google Docs Course** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-google-docs-complete-google-docs-course/) |
-| 9 | **Adobe Photoshop: Ultimate Guide to Photo Editing and Design** | `Design` | ⭐ 1.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/adobe-photoshop-ultimate-guide-to-photo-editing-and-design/) |
-| 10 | **Professional Diploma in Logistics Management** | `Business` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-logistics-management/) |
-| 11 | **Designated Safeguarding Lead (DSL) Training for Schools** | `Design` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/designated-safeguarding-lead-dsl-training-for-schools/) |
-| 12 | **Certification in Child Psychology and Child Development** | `Personal Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/certification-in-child-psychology-and-child-development/) |
-| 13 | **Principles of Effective Communication** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/principles-of-effective-communication/) |
-| 14 | **Audit Administration - Audit Sampling** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-audit-sampling/) |
-| 15 | **Project Management: Post Mortems** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-management-post-mortems/) |
-| 16 | **Organizational Influences & Project Management Lifecycle** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/organizational-influences-project-management-lifecycle/) |
-| 17 | **Constructive Debates In the Workplace** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/constructive-debates-in-the-workplace/) |
-| 18 | **Financial Services: Overview of Commodities** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-commodities/) |
-| 19 | **Financial Services: Financial Wellbeing for Employees** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-financial-wellbeing-for-employees/) |
-| 20 | **Audit Administration - Effective Communication in Audit** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/audit-administration-effective-communication-in-audit/) |
-| 21 | **Employee Wellbeing Toolkit** | `Development` | ⭐ 4.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/employee-wellbeing-toolkit/) |
-| 22 | **Financial Services: Sovereign Wealth & National Funds** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-sovereign-wealth-national-funds/) |
-| 23 | **Financial Services - Overview of Retail Banking** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-overview-of-retail-banking/) |
-| 24 | **Workplace Productivity-Coping with the Anxiety of Leadership** | `Personal Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/workplace-productivity-coping-with-the-anxiety-of-leadership/) |
-| 25 | **Financial Services - Basics of Business & Corporate Banking** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-basics-of-business-corporate-banking/) |
-| 26 | **Financial Services - Funds Flow Optimization Concepts** | `Development` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/financial-services-funds-flow-optimization-concepts/) |
-| 27 | **Healthy living with "No Oil" Recipes - Non Vegetarian** | `Personal Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/healthy-living-with-no-oil-recipes-non-vegetarian/) |
-| 28 | **Python Programming: Python Bootcamp For Beginners** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/python-programming-python-bootcamp-for-beginners/) |
-| 29 | **Kotlin Mastering: Complete Kotlin Web Development Course** | `Development` | ⭐ 4.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/kotlin-mastering-complete-kotlin-web-development-course/) |
-| 30 | **Learn AngularJS Course for Beginners to Advanced** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/learn-angularjs-course-for-beginners-to-advanced/) |
-| 31 | **Excel Data Analysis for Professionals and Analysts** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/excel-data-analysis-for-professionals-and-analysts/) |
-| 32 | **Data Structures And Algorithms In Practice: Learn by Coding** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-structures-and-algorithms-in-practice-learn-by-coding/) |
-| 33 | **Object Oriented Programming in C++** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/object-oriented-programming-in-c/) |
-| 34 | **Mastering ChatGPT Prompt Engineering: Beginner to Advanced** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-chatgpt-prompt-engineering-beginner-to-advanced/) |
-| 35 | **Master Notion: Build Your All-in-One Productivity System.** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-notion-build-your-all-in-one-productivity-system/) |
-| 36 | **AI Mastery: ChatGPT Prompts & MidJourney Image Creation** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-mastery-chatgpt-prompts-midjourney-image-creation/) |
-| 37 | **Mastering Advanced ChatGPT Prompt Engineering** | `Development` | ⭐ 3.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/mastering-advanced-chatgpt-prompt-engineering/) |
-| 38 | **ChatGPT Masterclass: Navigating AI and Prompt Engineering** | `Development` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-masterclass-navigating-ai-and-prompt-engineering/) |
-| 39 | **Videoscribe Whiteboard Animations : MasterClass With Project** | `Design` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/videoscribe-whiteboard-animations-masterclass-with-project/) |
-| 40 | **ChatGPT Masterclass: The Ultimate Beginner's Guide!** | `Design` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-masterclass-the-ultimate-beginner-s-guide/) |
+| 1 | **People Management Course: Team Manager Leadership 350+ Tools** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/people-management-course-team-manager-leadership-350-tools/) |
+| 2 | **Train the Trainer: Master Corporate Learning & Facilitation** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/train-the-trainer-master-corporate-learning-facilitation/) |
+| 3 | **Remote Work, Hybrid Team Management: Leadership, 270+ Tools** | `Business` | ⭐ 4.9 | [Buka di UdemyTAG](https://udemytag.github.io/course/remote-work-hybrid-team-management-leadership-270-tools/) |
+| 4 | **Lean Process Improvement: Waste, Root Cause and Flow** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/lean-process-improvement-waste-root-cause-and-flow/) |
+| 5 | **Data-Driven Management: KPIs, Analytics and Decisions** | `Business` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/data-driven-management-kpis-analytics-and-decisions/) |
+| 6 | **Project Manager Interview: Beat the Scorecard, 320+ Tools** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/project-manager-interview-beat-the-scorecard-320-tools/) |
+| 7 | **HR Strategy Playbook: Answer the CEO in Week One, 380+ Tools** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/hr-strategy-playbook-answer-the-ceo-in-week-one-380-tools/) |
+| 8 | **Bestseller Udemy Course Creation  Masterclass (Unofficial)** | `Development` | ⭐ 3.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/bestseller-udemy-course-creation-masterclass-unofficial/) |
+| 9 | **Build your Personal Website using ChatGPT** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/build-your-personal-website-using-chatgpt/) |
+| 10 | **Professional Diploma in Office Management (PDOM)** | `Business` | ⭐ 4.1 | [Buka di UdemyTAG](https://udemytag.github.io/course/professional-diploma-in-office-management-pdom/) |
+| 11 | **SAFe (Scaled Agile Framework) Overview** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-scaled-agile-framework-overview/) |
+| 12 | **AI for Product Managers** | `Development` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-product-managers/) |
+| 13 | **Agile Trainer Certification** | `Business` | ⭐ 1.8 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-trainer-certification/) |
+| 14 | **A-CSM (Advanced Certified Scrum Master)** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/a-csm-advanced-certified-scrum-master/) |
+| 15 | **Master Agile & Scrum Basics** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-agile-scrum-basics/) |
+| 16 | **ChatGPT for Business Analysts** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-for-business-analysts/) |
+| 17 | **Presentations with ChatGPT** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/presentations-with-chatgpt/) |
+| 18 | **Product Owner Certification** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/product-owner-certification/) |
+| 19 | **Agile Coach Certification** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-coach-certification/) |
+| 20 | **ChatGPT for Product Owners** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-for-product-owners/) |
+| 21 | **SAFe®: Scrum Master** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-scrum-master/) |
+| 22 | **AI for Product Management & Innovation** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-product-management-innovation/) |
+| 23 | **Agile Trainer Certification** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/agile-trainer-certification-2/) |
+| 24 | **ChatGPT for Product Management** | `Business` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/chatgpt-for-product-management/) |
+| 25 | **AI for Business Analysts** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-business-analysts/) |
+| 26 | **SAFe Product Owner** | `Development` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-product-owner/) |
+| 27 | **AI for Scrum Masters** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-scrum-masters/) |
+| 28 | **CV for Developers using ChatGPT: Land Your Next Tech Job** | `Development` | ⭐ 5.0 | [Buka di UdemyTAG](https://udemytag.github.io/course/cv-for-developers-using-chatgpt-land-your-next-tech-job/) |
+| 29 | **Leading SAFe** | `Development` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/leading-safe/) |
+| 30 | **SAFe Product Management** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-product-management/) |
+| 31 | **SAFe RTE** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/safe-rte/) |
+| 32 | **Presentation Expert: AI & GPT, Pitch Decks, Business Speech** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/presentation-expert-ai-gpt-pitch-decks-business-speech/) |
+| 33 | **PowerPoint Business Presentations with ChatGPT Generative AI** | `Business` | ⭐ 4.4 | [Buka di UdemyTAG](https://udemytag.github.io/course/powerpoint-business-presentations-with-chatgpt-generative-ai/) |
+| 34 | **Scrum Master Certification Prep** | `Business` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/scrum-master-certification-prep/) |
+| 35 | **AI for Scrum Masters** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-scrum-masters-2/) |
+| 36 | **Presentations with AI** | `Development` | ⭐ 4.5 | [Buka di UdemyTAG](https://udemytag.github.io/course/presentations-with-ai/) |
+| 37 | **Master Scrum Basics** | `Business` | ⭐ 4.7 | [Buka di UdemyTAG](https://udemytag.github.io/course/master-scrum-basics/) |
+| 38 | **AI for Product Management & Innovation** | `Business` | ⭐ 4.2 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-product-management-innovation-2/) |
+| 39 | **AI for Business Analysts** | `Business` | ⭐ 4.3 | [Buka di UdemyTAG](https://udemytag.github.io/course/ai-for-business-analysts-2/) |
+| 40 | **The Complete CV Writing & Tailoring Masterclass** | `Development` | ⭐ 4.6 | [Buka di UdemyTAG](https://udemytag.github.io/course/the-complete-cv-writing-tailoring-masterclass/) |
 
 *Diperbarui secara otomatis setiap siklus build via GitHub Actions & UdemyTAG Pipeline.*
