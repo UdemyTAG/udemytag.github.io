@@ -61031,5 +61031,72 @@
     "isFree": false,
     "instructors": "Codaming • 300k+ Learners Worldwide, Dinesh Kumar",
     "campaign": null
+  },
+  "no-oil-cooking-meat-recipes-no-cholesterol-fat-free-food_23C1DFA5945FB0930F7C": {
+    "subscribers": 47029,
+    "reviews": 155,
+    "rating": "4.2",
+    "price": "$69.99",
+    "isFree": false,
+    "instructors": "Susmita Dutta, Ash Akshay Goel",
+    "campaign": null
+  },
+  "python-programming-python-bootcamp-for-beginners_B0B2F758088B327F4B27": {
+    "subscribers": 48634,
+    "reviews": 925,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "css-the-complete-guide-to-css-zero-to-hero_6CED83ACDD44BFECA808": {
+    "subscribers": 29869,
+    "reviews": 313,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 57,
+      "end": "2027-01-14T04:39:00Z"
+    }
+  },
+  "kotlin-mastering-complete-kotlin-web-development-course_E79B414052D851336E25": {
+    "subscribers": 30003,
+    "reviews": 132,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Knowledge Nest",
+    "campaign": null
+  },
+  "learn-angular-js-course-zero-to-hero_82536EDC5F67C8DF59EF": {
+    "subscribers": 31723,
+    "reviews": 153,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Knowledge Nest",
+    "campaign": null
+  },
+  "excel-data-analysis-for-professionals-and-analysts_FA9D4ED3E331ED2108C3": {
+    "subscribers": 2828,
+    "reviews": 36,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "data-structures-and-algorithms-in-practice-learn-by-coding_512C0F178574D145834D": {
+    "subscribers": 4473,
+    "reviews": 14,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
   }
 }
