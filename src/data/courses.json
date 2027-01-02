@@ -1,6 +1,138 @@
 [
   {
     "id": "course-1",
+    "slug": "target-operating-model-structure-process-kpis-370-tools",
+    "title": "Target Operating Model: Structure, Process, KPIs, 370+ Tools",
+    "url": "https://www.udemy.com/course/org-design/?couponCode=PAPAHR_JAN_937756",
+    "image": "https://img-c.udemycdn.com/course/240x135/6627527_cf98_4.jpg",
+    "category": "Development",
+    "coupon": "PAPAHR_JAN_937756",
+    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "3.5",
+    "subscribers": 3176,
+    "reviews": 7,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 40,
+    "quota": 100,
+    "remainingSlots": 60,
+    "description": "Reorganised and nothing changed? Align org structure, business processes, roles, KPIs and workforce planning in a model",
+    "expiryDate": "02/01/2027 6:25:49"
+  },
+  {
+    "id": "course-2",
+    "slug": "succession-planning-talent-pools-in-human-resources-en",
+    "title": "Succession Planning & Talent Pools in Human Resources [EN]",
+    "url": "https://www.udemy.com/course/succession-planning-talent-pools-in-human-resources/?couponCode=PAPAHR_JAN_828899",
+    "image": "https://img-c.udemycdn.com/course/240x135/6669117_31a6.jpg",
+    "category": "Development",
+    "coupon": "PAPAHR_JAN_828899",
+    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.6",
+    "subscribers": 3831,
+    "reviews": 56,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 39,
+    "quota": 100,
+    "remainingSlots": 61,
+    "description": "Succession planning strategies | Talent pool development | AI tools for HR | Leadership pipeline | HR risk management",
+    "expiryDate": "02/01/2027 6:25:49"
+  },
+  {
+    "id": "course-3",
+    "slug": "performance-review-playbook-evaluation-forms-270-tools",
+    "title": "Performance Review Playbook: Evaluation Forms, 270+ Tools",
+    "url": "https://www.udemy.com/course/performance-review-playbook-evaluation-forms-en/?couponCode=PAPAHR_JAN_024352",
+    "image": "https://img-c.udemycdn.com/course/240x135/7176328_df05.jpg",
+    "category": "Development",
+    "coupon": "PAPAHR_JAN_024352",
+    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.6",
+    "subscribers": 860,
+    "reviews": 0,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 63,
+    "quota": 100,
+    "remainingSlots": 37,
+    "description": "Reviews filled in five minutes before the deadline? Performance review forms, phrases, 360 feedback, calibration",
+    "expiryDate": "02/01/2027 6:25:49"
+  },
+  {
+    "id": "course-4",
+    "slug": "workplace-grievances-misconduct-discipline-for-hr",
+    "title": "Workplace Grievances, Misconduct, Discipline for HR",
+    "url": "https://www.udemy.com/course/modern-recruiter-ua/?couponCode=PAPAHR_JAN_026244",
+    "image": "https://img-c.udemycdn.com/course/240x135/6638761_eadf_3.jpg",
+    "category": "Development",
+    "coupon": "PAPAHR_JAN_026244",
+    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.5",
+    "subscribers": 2437,
+    "reviews": 3,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 26,
+    "quota": 100,
+    "remainingSlots": 74,
+    "description": "employee relations | workplace investigations | grievance handling | misconduct | discipline | PIP | conflict mediationTotal:",
+    "expiryDate": "02/01/2027 6:25:49"
+  },
+  {
+    "id": "course-5",
+    "slug": "pdp-master-70-20-10-development-plans-that-work-320-tools",
+    "title": "PDP Master: 70-20-10 Development Plans That Work, 320+ Tools",
+    "url": "https://www.udemy.com/course/pdp-master-70-20-10-employee-development-plan-en/?couponCode=PAPAHR_JAN_168909",
+    "image": "https://img-c.udemycdn.com/course/240x135/7160495_182f.jpg",
+    "category": "Development",
+    "coupon": "PAPAHR_JAN_168909",
+    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "originalPrice": "$19.99",
+    "discountPrice": "Free",
+    "rating": "4.6",
+    "subscribers": 860,
+    "reviews": 0,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 56,
+    "quota": 100,
+    "remainingSlots": 44,
+    "description": "Development plans for everyone by the quarter end? 70-20-10 PDP templates, coaching, competencies, succession",
+    "expiryDate": "02/01/2027 6:25:49"
+  },
+  {
+    "id": "course-6",
+    "slug": "eu-pay-transparency-gender-gap-salary-bands-40-tools",
+    "title": "EU Pay Transparency: Gender Gap, Salary Bands, 40+ Tools",
+    "url": "https://www.udemy.com/course/pay-transparency-pay-equity-eu-directive-compliance-en/?couponCode=PAPAHR_JAN_970409",
+    "image": "https://img-c.udemycdn.com/course/240x135/7337401_ba4e.jpg",
+    "category": "Development",
+    "coupon": "PAPAHR_JAN_970409",
+    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "originalPrice": "$39.99",
+    "discountPrice": "Free",
+    "rating": "4.6",
+    "subscribers": 452,
+    "reviews": 0,
+    "isFree": true,
+    "isExpired": false,
+    "claimedCount": 55,
+    "quota": 100,
+    "remainingSlots": 45,
+    "description": "Pay gap reports are due from June 2027. Calculate your gender pay gap, build publishable salary bands, train managers",
+    "expiryDate": "02/01/2027 6:25:49"
+  },
+  {
+    "id": "course-7",
     "slug": "people-management-course-team-manager-leadership-350-tools",
     "title": "People Management Course: Team Manager Leadership 350+ Tools",
     "url": "https://www.udemy.com/course/become-better-people-manager-with-these-50-tools/?couponCode=PAPAHR_JAN_804788",
@@ -22,7 +154,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-2",
+    "id": "course-8",
     "slug": "train-the-trainer-master-corporate-learning-facilitation",
     "title": "Train the Trainer: Master Corporate Learning & Facilitation",
     "url": "https://www.udemy.com/course/train-the-trainer-master-corporate-learning-facilitation/?couponCode=PAPAHR_JAN_980842",
@@ -44,7 +176,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-3",
+    "id": "course-9",
     "slug": "remote-work-hybrid-team-management-leadership-270-tools",
     "title": "Remote Work, Hybrid Team Management: Leadership, 270+ Tools",
     "url": "https://www.udemy.com/course/hybrid-work-environments-manage-remote-hybrid-teams/?couponCode=PAPAHR_JAN_857414",
@@ -66,7 +198,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-4",
+    "id": "course-10",
     "slug": "lean-process-improvement-waste-root-cause-and-flow",
     "title": "Lean Process Improvement: Waste, Root Cause and Flow",
     "url": "https://www.udemy.com/course/hiring-software-developers/?couponCode=PAPAHR_JAN_435311",
@@ -88,7 +220,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-5",
+    "id": "course-11",
     "slug": "data-driven-management-kpis-analytics-and-decisions",
     "title": "Data-Driven Management: KPIs, Analytics and Decisions",
     "url": "https://www.udemy.com/course/kpi-development/?couponCode=PAPAHR_JAN_579369",
@@ -110,7 +242,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-6",
+    "id": "course-12",
     "slug": "project-manager-interview-beat-the-scorecard-320-tools",
     "title": "Project Manager Interview: Beat the Scorecard, 320+ Tools",
     "url": "https://www.udemy.com/course/linkedin-boolean-x-ray-ai/?couponCode=PAPAHR_JAN_791422",
@@ -132,7 +264,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-9",
+    "id": "course-13",
     "slug": "hr-strategy-playbook-answer-the-ceo-in-week-one-380-tools",
     "title": "HR Strategy Playbook: Answer the CEO in Week One, 380+ Tools",
     "url": "https://www.udemy.com/course/hr-strategy-guide-and-checklist-with-174-lines-xlsx-en/?couponCode=PAPAHR_JAN_681127",
@@ -154,7 +286,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-15",
+    "id": "course-18",
     "slug": "bestseller-udemy-course-creation-masterclass-unofficial",
     "title": "Bestseller Udemy Course Creation  Masterclass (Unofficial)",
     "url": "https://www.udemy.com/course/bestseller-udemy-course-creation-masterclass-unofficial/?couponCode=430392E570583032C9BE",
@@ -176,7 +308,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-18",
+    "id": "course-19",
     "slug": "build-your-personal-website-using-chatgpt",
     "title": "Build your Personal Website using ChatGPT",
     "url": "https://www.udemy.com/course/build-your-personal-website-using-chatgpt/?couponCode=253E720DAA10A0733050",
@@ -198,7 +330,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-19",
+    "id": "course-20",
     "slug": "professional-diploma-in-office-management-pdom",
     "title": "Professional Diploma in Office Management (PDOM)",
     "url": "https://www.udemy.com/course/diploma-in-office-management/?couponCode=2BA2226425F3B205B273",
@@ -220,7 +352,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-23",
+    "id": "course-21",
     "slug": "safe-scaled-agile-framework-overview",
     "title": "SAFe (Scaled Agile Framework) Overview",
     "url": "https://www.udemy.com/course/safe-scaled-agile-framework-overview/?couponCode=JANFREE",
@@ -242,7 +374,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-24",
+    "id": "course-22",
     "slug": "ai-for-product-managers",
     "title": "AI for Product Managers",
     "url": "https://www.udemy.com/course/ai-for-product-managers-z/?couponCode=JANFREE",
@@ -264,7 +396,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-25",
+    "id": "course-23",
     "slug": "agile-trainer-certification",
     "title": "Agile Trainer Certification",
     "url": "https://www.udemy.com/course/agile-trainer-certification-i/?couponCode=JANFREE",
@@ -286,7 +418,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-26",
+    "id": "course-24",
     "slug": "a-csm-advanced-certified-scrum-master",
     "title": "A-CSM (Advanced Certified Scrum Master)",
     "url": "https://www.udemy.com/course/advanced-certified-scrum-master/?couponCode=JANFREE",
@@ -308,7 +440,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-27",
+    "id": "course-25",
     "slug": "master-agile-scrum-basics",
     "title": "Master Agile & Scrum Basics",
     "url": "https://www.udemy.com/course/master-agile-scrum-basics-j/?couponCode=JANFREE",
@@ -330,7 +462,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-28",
+    "id": "course-26",
     "slug": "chatgpt-for-business-analysts",
     "title": "ChatGPT for Business Analysts",
     "url": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt-aec/?couponCode=JANFREE",
@@ -352,7 +484,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-29",
+    "id": "course-27",
     "slug": "presentations-with-chatgpt",
     "title": "Presentations with ChatGPT",
     "url": "https://www.udemy.com/course/presentations-with-chatgpt-aec/?couponCode=JANFREE",
@@ -374,7 +506,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-30",
+    "id": "course-28",
     "slug": "product-owner-certification",
     "title": "Product Owner Certification",
     "url": "https://www.udemy.com/course/a-csm-advanced-certified-scrum-master/?couponCode=JANFREE",
@@ -396,7 +528,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-31",
+    "id": "course-29",
     "slug": "agile-coach-certification",
     "title": "Agile Coach Certification",
     "url": "https://www.udemy.com/course/agile-coach-certification-aec/?couponCode=JANFREE",
@@ -418,7 +550,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-32",
+    "id": "course-30",
     "slug": "chatgpt-for-product-owners",
     "title": "ChatGPT for Product Owners",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management-innovation-h/?couponCode=JANFREE",
@@ -440,7 +572,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-33",
+    "id": "course-31",
     "slug": "safe-scrum-master",
     "title": "SAFe®: Scrum Master",
     "url": "https://www.udemy.com/course/safe-general-overview-course/?couponCode=JANFREE",
@@ -462,7 +594,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-34",
+    "id": "course-32",
     "slug": "ai-for-product-management-innovation",
     "title": "AI for Product Management & Innovation",
     "url": "https://www.udemy.com/course/ai-for-product-management-innovation-r/?couponCode=JANFREE",
@@ -484,7 +616,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-35",
+    "id": "course-33",
     "slug": "agile-trainer-certification-2",
     "title": "Agile Trainer Certification",
     "url": "https://www.udemy.com/course/agile-trainer-certification-aec/?couponCode=JANFREE",
@@ -506,7 +638,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-36",
+    "id": "course-34",
     "slug": "chatgpt-for-product-management",
     "title": "ChatGPT for Product Management",
     "url": "https://www.udemy.com/course/chatgpt-for-product-owners/?couponCode=JANFREE",
@@ -528,7 +660,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-37",
+    "id": "course-35",
     "slug": "ai-for-business-analysts",
     "title": "AI for Business Analysts",
     "url": "https://www.udemy.com/course/ai-for-business-analysts-z/?couponCode=JANFREE",
@@ -550,7 +682,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-38",
+    "id": "course-36",
     "slug": "safe-product-owner",
     "title": "SAFe Product Owner",
     "url": "https://www.udemy.com/course/safe-product-owner/?couponCode=JANFREE",
@@ -572,7 +704,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-39",
+    "id": "course-37",
     "slug": "ai-for-scrum-masters",
     "title": "AI for Scrum Masters",
     "url": "https://www.udemy.com/course/ai-for-scrum-masters/?couponCode=JANFREE",
@@ -594,7 +726,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-40",
+    "id": "course-38",
     "slug": "cv-for-developers-using-chatgpt-land-your-next-tech-job",
     "title": "CV for Developers using ChatGPT: Land Your Next Tech Job",
     "url": "https://www.udemy.com/course/cv-for-developers-using-chatgpt/?couponCode=JANFREE",
@@ -616,7 +748,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-41",
+    "id": "course-39",
     "slug": "leading-safe",
     "title": "Leading SAFe",
     "url": "https://www.udemy.com/course/leading-safe/?couponCode=JANFREE",
@@ -638,7 +770,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-42",
+    "id": "course-40",
     "slug": "safe-product-management",
     "title": "SAFe Product Management",
     "url": "https://www.udemy.com/course/safe-product-management/?couponCode=JANFREE",
@@ -660,7 +792,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-43",
+    "id": "course-41",
     "slug": "safe-rte",
     "title": "SAFe RTE",
     "url": "https://www.udemy.com/course/safe-rte/?couponCode=JANFREE",
@@ -682,7 +814,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-44",
+    "id": "course-42",
     "slug": "presentation-expert-ai-gpt-pitch-decks-business-speech",
     "title": "Presentation Expert: AI & GPT, Pitch Decks, Business Speech",
     "url": "https://www.udemy.com/course/presentation-expert-ai-gpt-pitch-decks-business-speech/?couponCode=JANFREE",
@@ -704,7 +836,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-45",
+    "id": "course-43",
     "slug": "powerpoint-business-presentations-with-chatgpt-generative-ai",
     "title": "PowerPoint Business Presentations with ChatGPT Generative AI",
     "url": "https://www.udemy.com/course/powerpoint-business-presentations-with-chatgpt-generative-ai/?couponCode=JANFREE",
@@ -726,7 +858,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-46",
+    "id": "course-44",
     "slug": "scrum-master-certification-prep",
     "title": "Scrum Master Certification Prep",
     "url": "https://www.udemy.com/course/scrum-master-certification-exam-prep/?couponCode=JANFREE",
@@ -748,7 +880,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-47",
+    "id": "course-45",
     "slug": "ai-for-scrum-masters-2",
     "title": "AI for Scrum Masters",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management-innovation-aece/?couponCode=JANFREE",
@@ -770,7 +902,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-48",
+    "id": "course-46",
     "slug": "presentations-with-ai",
     "title": "Presentations with AI",
     "url": "https://www.udemy.com/course/presentations-with-chatgpt-aece/?couponCode=JANFREE",
@@ -792,7 +924,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-49",
+    "id": "course-47",
     "slug": "master-scrum-basics",
     "title": "Master Scrum Basics",
     "url": "https://www.udemy.com/course/master-scrum-basics/?couponCode=JANFREE",
@@ -814,7 +946,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-50",
+    "id": "course-48",
     "slug": "ai-for-product-management-innovation-2",
     "title": "AI for Product Management & Innovation",
     "url": "https://www.udemy.com/course/ai-for-product-management-innovation/?couponCode=JANFREE",
@@ -836,7 +968,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-51",
+    "id": "course-49",
     "slug": "ai-for-business-analysts-2",
     "title": "AI for Business Analysts",
     "url": "https://www.udemy.com/course/ai-for-business-analysts/?couponCode=JANFREE",
@@ -858,7 +990,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-52",
+    "id": "course-50",
     "slug": "the-complete-cv-writing-tailoring-masterclass",
     "title": "The Complete CV Writing & Tailoring Masterclass",
     "url": "https://www.udemy.com/course/the-complete-cv-writing-tailoring-masterclass/?couponCode=JANFREE",
@@ -880,7 +1012,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-53",
+    "id": "course-51",
     "slug": "interview-cv-mastery-from-cv-to-job-offer",
     "title": "Interview & CV Mastery: From CV to Job Offer",
     "url": "https://www.udemy.com/course/interview-cv-mastery-from-cv-to-job-offer/?couponCode=JANFREE",
@@ -902,7 +1034,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-54",
+    "id": "course-52",
     "slug": "interview-resume-mastery-from-resume-to-job-offer",
     "title": "Interview & Resume Mastery: From Resume to Job Offer",
     "url": "https://www.udemy.com/course/interview-resume-mastery-from-resume-to-job-offer/?couponCode=JANFREE",
@@ -924,7 +1056,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-55",
+    "id": "course-53",
     "slug": "chatgpt-for-product-owners-2",
     "title": "ChatGPT for Product Owners",
     "url": "https://www.udemy.com/course/chatgpt-for-product-managers/?couponCode=JANFREE",
@@ -946,7 +1078,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-56",
+    "id": "course-54",
     "slug": "build-product-management-deliverable-portfolio-using-chatgpt",
     "title": "Build Product Management deliverable portfolio using ChatGPT",
     "url": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt-o/?couponCode=JANFREE",
@@ -968,7 +1100,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-57",
+    "id": "course-55",
     "slug": "complete-resume-masterclass-for-developers-using-chatgpt",
     "title": "Complete Resume Masterclass for Developers Using ChatGPT",
     "url": "https://www.udemy.com/course/complete-resume-masterclass-for-developers-using-chatgpt/?couponCode=JANFREE",
@@ -990,7 +1122,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-58",
+    "id": "course-56",
     "slug": "ai-for-product-managers-2",
     "title": "AI for Product Managers",
     "url": "https://www.udemy.com/course/product-management-using-chatgpt/?couponCode=JANFREE",
@@ -1012,7 +1144,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-59",
+    "id": "course-57",
     "slug": "safe-6-0-fundamentals-scaled-agile-framework-safe-basics",
     "title": "SAFe 6.0 Fundamentals: Scaled Agile Framework (SAFe) Basics",
     "url": "https://www.udemy.com/course/safe-general-overview-course-aece/?couponCode=JANFREE",
@@ -1034,7 +1166,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-60",
+    "id": "course-58",
     "slug": "interview-mastery-land-the-offer",
     "title": "Interview Mastery: Land the Offer",
     "url": "https://www.udemy.com/course/interview-mastery-land-the-offer/?couponCode=JANFREE",
@@ -1056,7 +1188,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-61",
+    "id": "course-59",
     "slug": "chatgpt-and-generative-ai-in-business-management-marketing",
     "title": "ChatGPT and Generative AI in Business, Management, Marketing",
     "url": "https://www.udemy.com/course/chatgpt-and-generative-ai-in-business-management-marketing/?couponCode=JANFREE",
@@ -1078,7 +1210,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-62",
+    "id": "course-60",
     "slug": "professional-certificate-in-agile-and-scrum",
     "title": "Professional Certificate in Agile and SCRUM",
     "url": "https://www.udemy.com/course/professional-certificate-in-agile-and-scrum/?couponCode=JANFREE",
@@ -1100,7 +1232,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-63",
+    "id": "course-61",
     "slug": "chatgpt-for-product-management-innovation",
     "title": "ChatGPT for Product Management & Innovation",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management-innovation-aec/?couponCode=JANFREE",
@@ -1122,7 +1254,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-64",
+    "id": "course-62",
     "slug": "chatgpt-for-business-analysts-2",
     "title": "ChatGPT for Business Analysts",
     "url": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt/?couponCode=JANFREE",
@@ -1144,7 +1276,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-65",
+    "id": "course-63",
     "slug": "presentations-with-chatgpt-2",
     "title": "Presentations with ChatGPT",
     "url": "https://www.udemy.com/course/presentations-with-chatgpt/?couponCode=JANFREE",
@@ -1166,7 +1298,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-66",
+    "id": "course-64",
     "slug": "agile-coach-certification-2",
     "title": "Agile Coach Certification",
     "url": "https://www.udemy.com/course/agile-coach-certification/?couponCode=JANFREE",
@@ -1188,7 +1320,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-67",
+    "id": "course-65",
     "slug": "agile-trainer-certification-3",
     "title": "Agile Trainer Certification",
     "url": "https://www.udemy.com/course/agile-trainer-certification/?couponCode=JANFREE",
@@ -1210,29 +1342,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-68",
-    "slug": "product-owner-certification-2",
-    "title": "Product Owner Certification",
-    "url": "https://www.udemy.com/course/product-owner-certification-agileenterprisecoach/?couponCode=DECFREE",
-    "image": "https://img-c.udemycdn.com/course/240x135/6096223_19c1.jpg",
-    "category": "Development",
-    "coupon": "DECFREE",
-    "instructor": "Vipesh Singla, MBA, Certified SAFe Agile Coach",
-    "originalPrice": "$19.99",
-    "discountPrice": "Free",
-    "rating": "4.9",
-    "subscribers": 17083,
-    "reviews": 210,
-    "isFree": true,
-    "isExpired": false,
-    "claimedCount": 9,
-    "quota": 100,
-    "remainingSlots": 91,
-    "description": "Product Owner Certification by Agile Enterprise Coach and for preparation of Scrum exams by other institutes",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-69",
+    "id": "course-66",
     "slug": "agile-fundamentals-certification",
     "title": "Agile Fundamentals Certification",
     "url": "https://www.udemy.com/course/agile-fundamentals-certification/?couponCode=JANFREE",
@@ -1254,7 +1364,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-70",
+    "id": "course-67",
     "slug": "professional-diploma-in-agile-and-scrum",
     "title": "Professional Diploma in Agile and Scrum",
     "url": "https://www.udemy.com/course/professional-diploma-in-agile-and-scrum/?couponCode=JANFREE",
@@ -1276,7 +1386,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-71",
+    "id": "course-68",
     "slug": "product-owner-exam-prep",
     "title": "Product Owner Exam Prep",
     "url": "https://www.udemy.com/course/product-owner-certification-exam-prep/?couponCode=DECFREE",
@@ -1298,7 +1408,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-72",
+    "id": "course-69",
     "slug": "chatgpt-for-product-management-2",
     "title": "ChatGPT for Product Management",
     "url": "https://www.udemy.com/course/chatgpt-for-product-management/?couponCode=JANFREE",
@@ -1320,7 +1430,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-73",
+    "id": "course-70",
     "slug": "agile-overview",
     "title": "Agile Overview",
     "url": "https://www.udemy.com/course/overview-agile-framework/?couponCode=JANFREE",
@@ -1342,73 +1452,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-7",
-    "slug": "prompt-engineering-for-hr-chatgpt-claude-ai-agents-en",
-    "title": "Prompt Engineering for HR: ChatGPT, Claude, AI Agents [EN]",
-    "url": "https://www.udemy.com/course/prompt-engineering-for-hr-chatgpt-claude-ai-agents-en/?couponCode=PAPAHR_JAN_584963",
-    "image": "https://img-c.udemycdn.com/course/240x135/7213147_0d3b.jpg",
-    "category": "Development",
-    "coupon": "PAPAHR_JAN_584963",
-    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "3.6",
-    "subscribers": 747,
-    "reviews": 4,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "AI in HR | HR Prompts | ChatGPT | Claude | Gemini | AI Agents | n8n | RAG | HR Automation | Context Engineering",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-8",
-    "slug": "cost-leadership-run-lean-without-panic-cuts-390-tools",
-    "title": "Cost Leadership: Run Lean Without Panic Cuts, 390+ Tools",
-    "url": "https://www.udemy.com/course/claude-ai-cb-total-rewards-hr-ru/?couponCode=PAPAHR_JAN_348610",
-    "image": "https://img-c.udemycdn.com/course/240x135/7213065_34ea.jpg",
-    "category": "Development",
-    "coupon": "PAPAHR_JAN_348610",
-    "instructor": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.6",
-    "subscribers": 654,
-    "reviews": 0,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Cutting budgets in a bad quarter is not a strategy? Cost leadership: operating model, processes, optimisation, FinOps",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-10",
-    "slug": "accredited-neuromarketing-consumer-psychology-masterclass",
-    "title": "Accredited Neuromarketing & Consumer Psychology Masterclass",
-    "url": "https://www.udemy.com/course/accredited-neuromarketing-consumer-psychology-masterclass/?couponCode=1A0BB654EA6EF4B249E7",
-    "image": "https://img-c.udemycdn.com/course/240x135/7369031_9769_2.jpg",
-    "category": "Business",
-    "coupon": "1A0BB654EA6EF4B249E7",
-    "instructor": "Ritu Singh",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "5.0",
-    "subscribers": 380,
-    "reviews": 2,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Decode how the brain decides, triggers action, and ethically drives conversions.",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-11",
+    "id": "course-14",
     "slug": "digital-marketing-mastery-2-0",
     "title": "Digital Marketing Mastery 2.0",
     "url": "https://www.udemy.com/course/digital-marketing-mastery-20/?couponCode=35FCB4C445FC40E1F1AF",
@@ -1430,7 +1474,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-12",
+    "id": "course-15",
     "slug": "google-analytics-4-fundamentals",
     "title": "Google Analytics 4 Fundamentals",
     "url": "https://www.udemy.com/course/google-analytics-4-fundamentals/?couponCode=30840FFACE870ABC30B3",
@@ -1452,7 +1496,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-13",
+    "id": "course-16",
     "slug": "marketing-analytics-for-beginners",
     "title": "Marketing Analytics for Beginners",
     "url": "https://www.udemy.com/course/marketing-analytics-for-beginners/?couponCode=357D1A5E8DEC10E691A3",
@@ -1474,7 +1518,7 @@
     "expiryDate": "02/01/2027 0:13:06"
   },
   {
-    "id": "course-14",
+    "id": "course-17",
     "slug": "object-recognition-project-using-python-teachable-machine",
     "title": "Object Recognition Project Using Python & Teachable Machine",
     "url": "https://www.udemy.com/course/object-detection-and-recognition-using-tensorflow-and-python/?couponCode=C0289EC5EF2A7C5C15C6",
@@ -1493,116 +1537,6 @@
     "quota": 100,
     "remainingSlots": 0,
     "description": "Learn Object Detection And Recognition Using TensorFlow And Python From Scratch",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-16",
-    "slug": "jquery-for-absolute-beginners-from-beginning-to-advanced",
-    "title": "jQuery for Absolute Beginners : From Beginning to Advanced",
-    "url": "https://www.udemy.com/course/learn-jquery-from-beginning-to-advanced/?couponCode=JQDEC26",
-    "image": "https://img-c.udemycdn.com/course/240x135/1592856_b7b2.jpg",
-    "category": "Development",
-    "coupon": "JQDEC26",
-    "instructor": "Creative Online School",
-    "originalPrice": "$39.99",
-    "discountPrice": "$39.99",
-    "rating": "4.4",
-    "subscribers": 186875,
-    "reviews": 1485,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn jQuery : Client Side Web Development using jQuery through Step by Step Learning, JavaScript Library jQuery",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-17",
-    "slug": "the-complete-proofreading-course-editing-and-proofreading",
-    "title": "The Complete Proofreading Course: Editing and Proofreading",
-    "url": "https://www.udemy.com/course/the-complete-proofreading-course-editing-and-proofreading/?couponCode=F0839DDFDEAC409102F5",
-    "image": "https://img-c.udemycdn.com/course/240x135/3067876_bcff_3.jpg",
-    "category": "Development",
-    "coupon": "F0839DDFDEAC409102F5",
-    "instructor": "TJ Walker, Alex Zimny, Media Training Worldwide Digital",
-    "originalPrice": "$74.99",
-    "discountPrice": "$74.99",
-    "rating": "4.1",
-    "subscribers": 29925,
-    "reviews": 696,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn All Aspects of Proofreading Writing Editing Punctuation and Other Communication Strategies",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-20",
-    "slug": "postgraduate-diploma-in-supply-chain-engineering-management",
-    "title": "Postgraduate Diploma in Supply Chain Engineering Management",
-    "url": "https://www.udemy.com/course/pgdinscem/?couponCode=D0B40C281F937CA2D26D",
-    "image": "https://img-c.udemycdn.com/course/240x135/6669423_321e_2.jpg",
-    "category": "Business",
-    "coupon": "D0B40C281F937CA2D26D",
-    "instructor": "Md. Aliful Islam",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.4",
-    "subscribers": 3605,
-    "reviews": 36,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master Advanced Supply Chain Design, Logistics Engineering, Process Optimization, Analytics and Technology Integration",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-21",
-    "slug": "generative-ai-deep-learning-all-models-with-projects",
-    "title": "Generative AI & Deep Learning : All Models With Projects",
-    "url": "https://www.udemy.com/course/deep-learning-all-models-explained-for-beginners/?couponCode=3712BCD44E4008843203",
-    "image": "https://img-c.udemycdn.com/course/240x135/6860645_1681_3.jpg",
-    "category": "Development",
-    "coupon": "3712BCD44E4008843203",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$19.99",
-    "discountPrice": "$19.99",
-    "rating": "4.5",
-    "subscribers": 5044,
-    "reviews": 45,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Master Generative AI, Deep Learning Models, LLMs, CNN, RNN & Build Real-World AI Projects from ScratchTotal:",
-    "expiryDate": "02/01/2027 0:13:06"
-  },
-  {
-    "id": "course-22",
-    "slug": "complete-soc-siem-course-master-wazuh-splunk",
-    "title": "COMPLETE SOC SIEM COURSE : MASTER WAZUH & SPLUNK",
-    "url": "https://www.udemy.com/course/complete-siem-course-master-wazuh-splunk/?couponCode=90A4ABE21D9325CB8049",
-    "image": "https://img-c.udemycdn.com/course/240x135/7340285_1d34.jpg",
-    "category": "Development",
-    "coupon": "90A4ABE21D9325CB8049",
-    "instructor": "ARUNNACHALAM SHANMUGARAAJAN",
-    "originalPrice": "$34.99",
-    "discountPrice": "$34.99",
-    "rating": "4.6",
-    "subscribers": 1222,
-    "reviews": 10,
-    "isFree": false,
-    "isExpired": true,
-    "claimedCount": 100,
-    "quota": 100,
-    "remainingSlots": 0,
-    "description": "Learn SOC and SIEM From Scratch with Wazuh and Splunk, Master Security Monitoring, Log Analysis, SOC Fundamentals",
     "expiryDate": "02/01/2027 0:13:06"
   }
 ]

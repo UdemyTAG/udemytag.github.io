@@ -61964,5 +61964,83 @@
       "rem": 97,
       "end": "2027-02-01T14:09:00Z"
     }
+  },
+  "org-design_PAPAHR_JAN_937756": {
+    "subscribers": 3176,
+    "reviews": 7,
+    "rating": "3.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 60,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "succession-planning-talent-pools-in-human-resources_PAPAHR_JAN_828899": {
+    "subscribers": 3831,
+    "reviews": 56,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 61,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "performance-review-playbook-evaluation-forms-en_PAPAHR_JAN_024352": {
+    "subscribers": 860,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 37,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "modern-recruiter-ua_PAPAHR_JAN_026244": {
+    "subscribers": 2437,
+    "reviews": 3,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 74,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "pdp-master-70-20-10-employee-development-plan-en_PAPAHR_JAN_168909": {
+    "subscribers": 860,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 44,
+      "end": "2027-02-01T08:05:00Z"
+    }
+  },
+  "pay-transparency-pay-equity-eu-directive-compliance-en_PAPAHR_JAN_970409": {
+    "subscribers": 452,
+    "reviews": 0,
+    "rating": "4.6",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "PapaHR ★ 190K students: Human Resources, HR Management, SHRM, AI Analytics, Recruitment, Payroll, Certification, CIPD, Claude",
+    "campaign": {
+      "max": 100,
+      "rem": 45,
+      "end": "2027-02-01T08:05:00Z"
+    }
   }
 }
