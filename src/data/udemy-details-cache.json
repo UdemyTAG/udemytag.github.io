@@ -62628,5 +62628,263 @@
       "rem": 36,
       "end": "2027-02-02T04:34:00Z"
     }
+  },
+  "vuejs-masterclass-build-interactive-web-apps-quickly_BC52AAFC9D1652889006": {
+    "subscribers": 3952,
+    "reviews": 3,
+    "rating": "3.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "flutter-for-web-mobile-build-fast-flexible-applications_EF54EBB238D5390A91AA": {
+    "subscribers": 5377,
+    "reviews": 16,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Muhammad Riaz Uddin",
+    "campaign": null
+  },
+  "chatgpt-make-money-with-chatgpt-as-a-new-freelancer_CCF926488C317E544443": {
+    "subscribers": 55304,
+    "reviews": 737,
+    "rating": "4.0",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Web Oral",
+    "campaign": null
+  },
+  "html-the-complete-guide-to-html-zero-to-hero_B1993E1E45DED57FF24D": {
+    "subscribers": 35747,
+    "reviews": 869,
+    "rating": "4.4",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 15,
+      "end": "2027-01-14T04:40:00Z"
+    }
+  },
+  "sql-mysql-postgresql-mongodb-all-in-one-database-course_BC9DEF805B709C986DB7": {
+    "subscribers": 40774,
+    "reviews": 412,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Sara Academy",
+    "campaign": null
+  },
+  "python-java-and-php-essentials-complete-coding-bootcamp_EF8F266D29E8204568C5": {
+    "subscribers": 19862,
+    "reviews": 135,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Sara Academy",
+    "campaign": {
+      "max": 100,
+      "rem": 14,
+      "end": "2027-01-14T04:26:00Z"
+    }
+  },
+  "the-ultimate-seo-course-2024-beginner-to-advanced-seo_D4D64CCBED625FE25B07": {
+    "subscribers": 24070,
+    "reviews": 664,
+    "rating": "4.5",
+    "price": "$64.99",
+    "isFree": false,
+    "instructors": "Tanmoy Das",
+    "campaign": null
+  },
+  "complete-video-editing-course-for-freelancers-from-scratch_F31DD420D63DA5AEF254": {
+    "subscribers": 10789,
+    "reviews": 48,
+    "rating": "4.0",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "ai-websites-every-professional-must-know-in-2025_2A7B58C5D7920D99D0F2": {
+    "subscribers": 6759,
+    "reviews": 35,
+    "rating": "4.5",
+    "price": "Free",
+    "isFree": false,
+    "instructors": "ARUNNACHALAM SHANMUGARAAJAN",
+    "campaign": null
+  },
+  "dvwa-for-ethical-hackers-master-web-app-attacks_4D37868C826422D2629B": {
+    "subscribers": 7419,
+    "reviews": 38,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "sqlmap-from-scratch-for-ethical-hackers_6E290449D3B0284B3B63": {
+    "subscribers": 32897,
+    "reviews": 380,
+    "rating": "4.3",
+    "price": "$27.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "hacking-the-human-mind-social-engineering-fundamentals_01D14E88A3403D8B1927": {
+    "subscribers": 28551,
+    "reviews": 316,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "recon-ninja-advanced-info-gathering-for-ethical-hackers_CCF74190A83846278B47": {
+    "subscribers": 25816,
+    "reviews": 412,
+    "rating": "4.0",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "become-a-hydra-expert-advanced-brute-forcing-techniques_0E2BDABE6CAFD2F428FC": {
+    "subscribers": 26204,
+    "reviews": 279,
+    "rating": "4.3",
+    "price": "$39.99",
+    "isFree": true,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": {
+      "max": 100,
+      "rem": 1,
+      "end": "2027-02-02T07:05:00Z"
+    }
+  },
+  "red-team-mastery-advanced-offensive-security_9A7BB5DD160EA22926A8": {
+    "subscribers": 18160,
+    "reviews": 214,
+    "rating": "3.8",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Cyber Twinkle, Zeronyte Security",
+    "campaign": null
+  },
+  "nextjs-build-dynamic-fast-scalable-web-applications_D677FF9AD247B8BB4A58": {
+    "subscribers": 9275,
+    "reviews": 33,
+    "rating": "3.9",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "the-modern-javascript-course-build-interactive-websites_E1A5C642D9D905DBA0EE": {
+    "subscribers": 6643,
+    "reviews": 39,
+    "rating": "4.1",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Brighter Futures Hub",
+    "campaign": null
+  },
+  "powerpoint-microsoft-powerpoint-from-basic-to-advanced_1C336100D98CDC35C9E7": {
+    "subscribers": 28361,
+    "reviews": 221,
+    "rating": "4.3",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Click Learning",
+    "campaign": null
+  },
+  "project-management-post-mortems-x_13THDEC": {
+    "subscribers": 2427,
+    "reviews": 59,
+    "rating": "4.7",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "Baba Oyewole, Oluseye Kolawole",
+    "campaign": {
+      "max": 100,
+      "rem": 64,
+      "end": "2027-01-13T08:00:00Z"
+    }
+  },
+  "introduction-to-occupational-health-and-safety-professional_B3D167F070B25FB466C5": {
+    "subscribers": 5706,
+    "reviews": 155,
+    "rating": "4.6",
+    "price": "$19.99",
+    "isFree": true,
+    "instructors": "SARMAD YAHYA ASP®",
+    "campaign": {
+      "max": 100,
+      "rem": 86,
+      "end": "2027-02-02T08:24:00Z"
+    }
+  },
+  "build-modern-php-api_518361C74F5F37743A99": {
+    "subscribers": 67753,
+    "reviews": 351,
+    "rating": "4.1",
+    "price": "$44.99",
+    "isFree": false,
+    "instructors": "Pierre-Henry Soria",
+    "campaign": null
+  },
+  "create-real-world-php-webapp-from-scratch_9FB333FF777E24216E60": {
+    "subscribers": 84754,
+    "reviews": 321,
+    "rating": "4.4",
+    "price": "$54.99",
+    "isFree": false,
+    "instructors": "Pierre-Henry Soria",
+    "campaign": null
+  },
+  "build-a-simple-react-app-from-scratch_DE86AEFD397113A732BF": {
+    "subscribers": 75178,
+    "reviews": 447,
+    "rating": "4.2",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "Pierre-Henry Soria",
+    "campaign": null
+  },
+  "implementation-of-occupational-health-and-safety-in-industry_3D0A4C32D2B2B08A6634": {
+    "subscribers": 10587,
+    "reviews": 420,
+    "rating": "4.6",
+    "price": "$34.99",
+    "isFree": true,
+    "instructors": "SARMAD YAHYA ASP®",
+    "campaign": {
+      "max": 100,
+      "rem": 78,
+      "end": "2027-02-02T08:23:00Z"
+    }
+  },
+  "salesforce-admin-training-from-basics-to-advanced-skills_SFDC012027": {
+    "subscribers": 9307,
+    "reviews": 86,
+    "rating": "4.5",
+    "price": "$19.99",
+    "isFree": false,
+    "instructors": "ZK Tutorials",
+    "campaign": null
+  },
+  "php-with-mysql-2023-build-complete-forum-with-admin-panel_PHPFORUM71": {
+    "subscribers": 36754,
+    "reviews": 212,
+    "rating": "4.5",
+    "price": "$49.99",
+    "isFree": false,
+    "instructors": "Web Coding",
+    "campaign": null
   }
 }
